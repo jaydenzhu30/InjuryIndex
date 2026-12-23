@@ -107,11 +107,13 @@ def build_labelled_games():
     data_end = report["date"].max().normalize()
     print(f"Injury absence dates: {len(absences):,}  ->  new injuries: {len(onsets):,}")
     print(f"Injury data ends {data_end.date()}; later games are unlabelled")
-    return add_labels(games, onsets, data_end)
+    games = add_labels(games, onsets, data_end)
+    # absences and onsets are returned too: the injury-history features need them
+    return games, absences, onsets
 
 
 if __name__ == "__main__":
-    games = build_labelled_games()
+    games, absences, onsets = build_labelled_games()
     labelled = games[games["injury_next_7d"].notna()]
     print(f"\nLabelled games: {len(labelled):,}  (unlabelled: {games['injury_next_7d'].isna().sum():,})")
     print("Positive rate by season (% of games followed by a new injury within 7 days):")
