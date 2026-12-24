@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InjuryIndex: NBA injury risk, next 7 days</title>
+<meta name="description" content="The chance each NBA player starts a new injury absence in the next 7 days, from a calibrated model tested on seasons it never saw.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="wordmark" href="#">InjuryIndex</a>
+    <nav>
+      <a href="#board">The board</a>
+      <a href="#meaning">What the % means</a>
+      <a href="#method">Method</a>
+    </nav>
+    <p class="edition">Season <span data-season>—</span> · Data through <span data-through>—</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="lede">
+    <h1>How likely is each NBA player to miss time through injury this week?</h1>
+    <p class="standfirst">
+      Each number is the probability that a player starts a <em>new</em> injury absence within
+      the next 7 days. It comes from a logistic regression trained on every regular-season game
+      since 2010, tested on seven seasons it never saw, and calibrated so that 10% means
+      roughly one in ten.
+    </p>
+    <div class="lede-figures">
+      <div class="figure figure-lead">
+        <span class="figure-label">Highest on the board</span>
+        <span class="figure-value accent" data-top-risk>—</span>
+        <span class="figure-note" data-top-name>—</span>
+      </div>
+      <div class="figure">
+        <span class="figure-label">League average</span>
+        <span class="figure-value" data-league>—</span>
+        <span class="figure-note">across <span data-count>—</span> players</span>
+      </div>
+    </div>
+    <a class="button" href="#board">See the board</a>
+  </section>
+
+  <section id="board" class="board">
+    <div class="section-head">
+      <h2>The board</h2>
+      <div class="controls">
+        <label>Find a player <input type="search" id="search" placeholder="e.g. Doncic" autocomplete="off"></label>
+        <label>Team
+          <select id="team"><option value="">All teams</option></select>
+        </label>
+      </div>
+    </div>
+    <table class="agate">
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th data-sort="name">Player</th>
+          <th data-sort="team" class="hide-sm">Team</th>
+          <th data-sort="risk" class="num sorted">7-day risk</th>
+          <th class="num hide-sm">vs league</th>
+          <th class="hide-sm">Biggest factor</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <button class="more" id="more">Show all players</button>
+  </section>
+
+  <section id="meaning" class="note">
+    <h2>What does this % mean?</h2>
+    <p>It is the chance that the player <strong>starts a new injury absence within the next 7 days</strong>,
+      meaning he misses at least one game because of injury or illness. Rest days, G League
+      assignments, suspensions and personal reasons don't count, and neither does a flare-up of an
+      injury he only just returned from.</p>
+    <p><strong>Why 7 days and not "tonight"?</strong> A single game gives very few injuries to learn from,
+      so estimates are noisy. Seven days gives three to four times as many examples, is the same length
+      of time for every player whatever the schedule, and matches how teams plan their week. The trade-off
+      is that the number is less precise about tonight's game in particular.</p>
+    <p><strong>How to read it:</strong> the league average is around <span data-league>—</span>.
+      A player at 15% is roughly three times as likely as average to miss time this week. Injuries are
+      still mostly random: even the highest-risk players usually stay healthy.</p>
+  </section>
+
+  <section id="method" class="method">
+    <h2>Method</h2>
+    <ol class="steps">
+      <li><h3>Data</h3><p>1.3 million player-games (Kaggle box scores) linked by player ID to injury
+        transaction logs and the official NBA injury report. Names are matched using name, team and season,
+        because about 300 players share a name with someone else.</p></li>
+      <li><h3>Features, all known before tip-off</h3><p>Recent minutes and workload spikes, rest and
+        back-to-backs, age on the game date, career games, and injury history. Automated tests check that
+        changing tonight's game can't change tonight's inputs.</p></li>
+      <li><h3>Honest testing</h3><p>Walk-forward: to score a season, the model is trained only on earlier
+        seasons. Settings are chosen on 2016–18 and the 2019–25 results are looked at once, at the end.</p></li>
+      <li><h3>Calibration</h3><p>Platt scaling fixes overconfidence at the extremes, and during a season the
+        overall level is updated towards the injury rate actually observed so far (a Bayesian blend worth
+        about 1,000 games of trust in the model).</p></li>
+    </ol>
+
+    <h3 class="table-title">Results on seasons the model never saw (2019–2025)</h3>
+    <table class="agate results">
+      <thead><tr><th>Model</th><th class="num">Log loss</th><th class="num">AUC</th></tr></thead>
+      <tbody>
+        <tr><td>Everyone gets the league average</td><td class="num">0.2762</td><td class="num">0.500</td></tr>
+        <tr><td>Injury history only</td><td class="num">0.2677</td><td class="num">0.633</td></tr>
+        <tr><td>Gradient boosting</td><td class="num">0.2633</td><td class="num">0.664</td></tr>
+        <tr class="strong"><td>This model, calibrated</td><td class="num">0.2629</td><td class="num">0.659</td></tr>
+      </tbody>
+    </table>
+    <p class="small">Lower log loss is better; AUC measures ranking only (0.5 = coin flip). The improvement
+      over injury history alone is real: 95% interval [0.0035, 0.0061], resampling players rather than games.</p>
+
+    <h3 class="table-title">Limitations</h3>
+    <ul class="plain">
+      <li>Some load management is reported as a minor injury and can't be filtered out.</li>
+      <li>Playoff injuries are barely recorded in the source data, so the model covers the regular season only.</li>
+      <li>It knows nothing about tonight's opponent, playing style, or anything a team doctor knows.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>Not medical advice. For analysis only. Updated <span data-generated>—</span>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
