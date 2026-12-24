@@ -21,15 +21,15 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from evaluate import (TARGET, TEST_SEASONS, injury_history_only, load_model_table,
-                      recency_weights, walk_forward)
+from evaluate import (TARGET, TEST_SEASONS, VALIDATION_SEASONS, injury_history_only,
+                      load_model_table, recency_weights, walk_forward)
 
 FEATURE_GROUPS = {
     "schedule": ["days_rest", "is_b2b", "games_last_7d"],
     "workload": ["mins_avg_3", "mins_avg_7", "mins_avg_15", "mins_7d", "mins_28d", "acwr"],
     "player": ["age", "career_games"],
     "injury history": ["injuries_365d", "injuries_career", "days_since_injury", "games_since_absence"],
-    "context": ["is_playoffs", "home"],
+    "context": ["home"],
 }
 # `season` is deliberately left out: a model can't learn anything about a future
 # season from its number. Changes in the overall injury level are handled by
@@ -62,14 +62,26 @@ def logistic(features, C=1.0):
     return fit_predict
 
 
-def boosting(features):
+BOOSTING_SETTINGS = [
+    # (learning rate, leaves per tree, min games per leaf, number of trees)
+    (0.05, 15, 200, 300),
+    (0.03, 7, 1000, 300),
+    (0.03, 4, 2000, 400),
+    (0.1, 31, 500, 100),
+]
+
+
+def boosting(features, settings=BOOSTING_SETTINGS[0]):
     """Gradient-boosted trees: many small decision trees, each fixing the last one's
     mistakes. Can learn curves and interactions a logistic regression can't.
-    Handles missing values by itself."""
+    Handles missing values by itself. Smaller trees and bigger leaves = less
+    flexible = less overfitting."""
+    lr, leaves, min_leaf, n_trees = settings
+
     def fit_predict(train, test, weights):
         model = HistGradientBoostingClassifier(
-            max_iter=300, learning_rate=0.05, max_leaf_nodes=15,
-            min_samples_leaf=200, l2_regularization=1.0, random_state=0)
+            max_iter=n_trees, learning_rate=lr, max_leaf_nodes=leaves,
+            min_samples_leaf=min_leaf, l2_regularization=1.0, random_state=0)
         model.fit(prepare(train, features), train[TARGET], sample_weight=weights)
         return model.predict_proba(prepare(test, features))[:, 1]
     return fit_predict
@@ -114,39 +126,54 @@ def headline(results):
 
 if __name__ == "__main__":
     df = load_model_table()
-    table = {}
+    print(f"{len(df):,} labelled regular-season games")
+    val = dict(test_seasons=VALIDATION_SEASONS)
 
-    table["injury history only (baseline)"] = headline(walk_forward(df, injury_history_only, half_life=2))
+    # 1. Choose the recency half-life on the VALIDATION seasons
+    print("\n1. Logistic regression: half-life chosen on validation seasons 2016-2018")
+    half_lives = (None, 4, 2, 1, 0.5)
+    val_scores = {hl: headline(walk_forward(df, logistic(ALL_FEATURES), hl, **val))["log_loss"]
+                  for hl in half_lives}
+    for hl, ll in val_scores.items():
+        print(f"   half-life {str(hl):>4}: validation log loss {ll:.4f}")
+    best_hl = min(val_scores, key=val_scores.get)
+    print(f"   -> chosen half-life: {best_hl}")
 
-    # 1. Recency weighting: which half-life works best?
-    print("1. Logistic regression, all features, different recency half-lives")
-    for hl in (None, 4, 2, 1, 0.5):
-        r = headline(walk_forward(df, logistic(ALL_FEATURES), half_life=hl))
-        table[f"logistic, half-life {hl}"] = r
-        print(f"   half-life {str(hl):>4}: log loss {r['log_loss']:.4f}  AUC {r['auc']:.3f}")
-    best_hl = min((None, 4, 2, 1, 0.5), key=lambda h: table[f"logistic, half-life {h}"]["log_loss"])
-    print(f"   -> best half-life: {best_hl}")
+    # 2. Tune gradient boosting on the VALIDATION seasons too (a fair rematch)
+    print("\n2. Gradient boosting: settings chosen on validation seasons")
+    boost_scores = {s: headline(walk_forward(df, boosting(ALL_FEATURES, s), best_hl, **val))["log_loss"]
+                    for s in BOOSTING_SETTINGS}
+    for s, ll in boost_scores.items():
+        print(f"   {s}: validation log loss {ll:.4f}")
+    best_boost = min(boost_scores, key=boost_scores.get)
 
-    # 2. Gradient boosting with the best half-life
-    table[f"boosting, half-life {best_hl}"] = headline(walk_forward(df, boosting(ALL_FEATURES), half_life=best_hl))
-
-    print("\nSummary (average over test seasons 2019-2025):")
+    # 3. Final scores on the TEST seasons (looked at once, after all choices are made)
+    candidates = {
+        "base rate": (lambda tr, te, w: np.full(len(te), np.average(tr[TARGET], weights=w)), best_hl),
+        "injury history only": (injury_history_only, best_hl),
+        "logistic, no recency weighting": (logistic(ALL_FEATURES), None),
+        f"logistic, half-life {best_hl}": (logistic(ALL_FEATURES), best_hl),
+        "boosting (tuned)": (boosting(ALL_FEATURES, best_boost), best_hl),
+    }
+    table = {name: headline(walk_forward(df, fn, hl)) for name, (fn, hl) in candidates.items()}
+    print("\n3. TEST seasons 2019-2025 (average):")
     print(pd.DataFrame(table).T.round(4).to_string())
 
-    # 3. Ablation: drop each feature group from the logistic model
-    print("\n3. Ablation: log loss change when a group is REMOVED (positive = the group helps)")
+    # 4. Ablation on the test seasons
+    print("\n4. Ablation: log loss change when a group is REMOVED (positive = the group helps)")
     full = table[f"logistic, half-life {best_hl}"]["log_loss"]
     for group, cols in FEATURE_GROUPS.items():
         kept = [f for f in ALL_FEATURES if f not in cols]
-        r = headline(walk_forward(df, logistic(kept), half_life=best_hl))
+        r = headline(walk_forward(df, logistic(kept), best_hl))
         print(f"   without {group:<15} {r['log_loss'] - full:+.5f}")
 
-    # 4. Is the best model's improvement over the baseline real?
-    best_name = min(table, key=lambda k: table[k]["log_loss"])
-    best_fn = boosting(ALL_FEATURES) if best_name.startswith("boosting") else logistic(ALL_FEATURES)
-    a = pooled_predictions(df, best_fn, best_hl)
+    # 5. Is the best model's improvement over the baseline real?
+    best_name = min((k for k in table if k not in ("base rate", "injury history only")),
+                    key=lambda k: table[k]["log_loss"])
+    best_fn, hl = candidates[best_name]
+    a = pooled_predictions(df, best_fn, hl)
     b = pooled_predictions(df, injury_history_only, best_hl)
     mean_diff, (lo, hi) = bootstrap_improvement(a, b)
-    print(f"\n4. {best_name} vs injury-history baseline")
+    print(f"\n5. {best_name} vs injury-history baseline")
     print(f"   log loss improvement {mean_diff:.5f}, 95% interval [{lo:.5f}, {hi:.5f}]")
     print("   (interval entirely above 0 = the improvement is very unlikely to be luck)")

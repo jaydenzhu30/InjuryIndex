@@ -5,7 +5,9 @@ For every game a player played, the label `injury_next_7d` answers:
 "Did this player START A NEW injury absence within the 7 days after this game?"
   1   = yes
   0   = no
-  NaN = we can't tell, because the injury data doesn't cover that whole window
+  NaN = we can't tell: either the injury data doesn't cover the whole window, or the
+        player's team has NO game in the next 7 days (end of season, knocked out of
+        the playoffs, a long break), so there was no game he could have missed
 
 See docs/DECISIONS.md for why each rule below was chosen.
 """
@@ -69,11 +71,29 @@ def new_injury_onsets(absences, games):
     return pd.concat(onsets, ignore_index=True)
 
 
+def team_plays_within_window(games):
+    """True for games where the player's team has another game within 7 days.
+
+    Only those games are "at risk": you can only miss a game through injury if
+    there is a game to miss. Without this, every team's last game of the season
+    (and every game of a team about to be knocked out) would count as "no injury"
+    just because the season ended.
+    """
+    team = games["playerteamCity"] + " " + games["playerteamName"]
+    team_days = pd.DataFrame({"team": team, "day": games["day"]}).drop_duplicates()
+    team_days = team_days.sort_values(["team", "day"])
+    team_days["next_team_game"] = team_days.groupby("team")["day"].shift(-1)
+    nxt = pd.DataFrame({"team": team, "day": games["day"]}).merge(
+        team_days, on=["team", "day"], how="left")["next_team_game"]
+    return (nxt <= games["day"].values + pd.Timedelta(days=WINDOW_DAYS)).values
+
+
 def add_labels(games, onsets, data_end):
     """Add `injury_next_7d` to the games table.
 
     A game on day g is labelled 1 if a new injury onset falls in (g, g + 7 days].
-    Games whose window ends after `data_end` (last day we have injury data) get NaN.
+    Games whose window ends after `data_end` (last day we have injury data) get NaN,
+    and so do games where the team has no game in the window (nothing to miss).
     """
     games = games.copy()
     games["injury_next_7d"] = 0.0
@@ -92,6 +112,7 @@ def add_labels(games, onsets, data_end):
         games.loc[idx, "injury_next_7d"] = hit.astype(float)
 
     games.loc[games["day"] + pd.Timedelta(days=WINDOW_DAYS) > data_end, "injury_next_7d"] = np.nan
+    games.loc[~team_plays_within_window(games), "injury_next_7d"] = np.nan
     return games
 
 

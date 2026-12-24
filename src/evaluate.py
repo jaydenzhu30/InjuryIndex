@@ -26,13 +26,20 @@ from sklearn.metrics import brier_score_loss, log_loss, roc_auc_score
 MODEL_TABLE = "data/processed/model_table.pkl"
 TARGET = "injury_next_7d"
 FIRST_SEASON = 2010          # injury records are patchy before this
+# Settings (recency half-life, model tuning) are CHOSEN on the validation seasons,
+# and the final score is REPORTED on the test seasons. Choosing settings by looking
+# at the test seasons would quietly overfit to them ("data snooping").
+VALIDATION_SEASONS = range(2016, 2019)
 TEST_SEASONS = range(2019, 2026)
+# Playoff injuries are barely recorded in the transaction logs (IL moves almost stop
+# after April), so playoff labels are unreliable. The model covers the regular season.
+GAME_TYPES = ["Regular Season", "NBA Cup"]
 
 
 def load_model_table(path=MODEL_TABLE):
-    """Only games with a label, from seasons with decent injury coverage."""
+    """Only labelled regular-season games, from seasons with decent injury coverage."""
     df = pd.read_pickle(path)
-    df = df[(df["season"] >= FIRST_SEASON) & df[TARGET].notna()]
+    df = df[(df["season"] >= FIRST_SEASON) & df[TARGET].notna() & df["gameType"].isin(GAME_TYPES)]
     return df.reset_index(drop=True)
 
 

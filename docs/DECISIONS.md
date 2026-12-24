@@ -61,29 +61,68 @@ Useful for the README, for interviews, and for the website's "How it works" page
 - **Baselines every model must beat:** base rate, last season's rate, and an
   injury-history-only logistic regression.
 
-## Models (Stage 5) - first results
+## Models (Stage 5)
 
-Walk-forward, test seasons 2019-2025, average log loss (lower is better):
+**Label fix first.** A game is only labelled if the player's team has another game within
+7 days. With no game left to miss (season over, knocked out, long break), "no injury"
+says nothing about risk. This is the at-risk set idea.
+
+**Playoffs excluded.** Playoff games had a far lower label rate (1.9% vs 6.9%), and the
+label fix barely changed that. The cause is the data: IL moves in the transaction logs
+almost stop after April, so playoff injuries are mostly unrecorded. The model covers
+the regular season (including NBA Cup games).
+
+**No data snooping.** The recency half-life and the boosting settings are chosen on
+validation seasons 2016-2018. Test seasons 2019-2025 are only scored once, after every
+choice is made.
+
+Test seasons 2019-2025, average (lower log loss is better):
 
 | Model | Log loss | AUC |
 |---|---|---|
-| Base rate (all seasons) | 0.2705 | 0.500 |
-| Injury history only | 0.2571 | 0.628 |
-| Logistic regression, all features, no recency weighting | 0.2527 | 0.670 |
-| **Logistic regression, all features, half-life 1 season** | **0.2502** | **0.677** |
-| Gradient boosting, half-life 1 season | 0.2525 | 0.672 |
+| Base rate | 0.2762 | 0.500 |
+| Injury history only | 0.2677 | 0.633 |
+| Logistic regression, no recency weighting | 0.2664 | 0.659 |
+| **Logistic regression, half-life 0.5 seasons** | **0.2635** | **0.664** |
+| Gradient boosting (tuned on validation seasons) | 0.2633 | 0.664 |
 
-- **Recency weighting helps**, and a half-life of about 1 season works best
-  (0.5 is no better). Recent seasons matter most for the overall injury level.
-- **The simpler model wins.** Gradient boosting did worse than logistic regression,
-  so the extra flexibility mostly fits noise here.
+- **Recency weighting helps**, and a short half-life (0.5 to 1 season) is best.
+- **Logistic regression and tuned boosting tie.** Untuned, boosting was worse; tuned
+  toward small trees, it matches but doesn't beat the simpler model.
 - **Ablation (log loss worse by, when a group is removed):** injury history +0.0068,
-  context +0.0027, workload +0.0008, schedule +0.0002, player +0.0002.
+  workload +0.0009, schedule +0.0003, player +0.0002, home/away +0.0000.
+  Before the playoff fix, "context" looked useful (+0.0027): it was learning the
+  playoff data artifact, not anything real.
+- **Chosen model: logistic regression** (half-life 0.5 seasons). It ties boosting on
+  accuracy, and every feature's effect can be explained on the site and in interviews.
 - **The improvement is real.** Best model vs injury-history baseline: log loss better by
-  0.0074, 95% cluster-bootstrap interval [0.0061, 0.0087] (resampling players, not games).
-- **To investigate:** playoff games have a much lower label rate (1.7% vs 6.8%).
-  Part of this may be a data artifact (eliminated teams stop appearing in injury data)
-  rather than real physiology.
+  0.0048, 95% cluster-bootstrap interval [0.0035, 0.0061] (resampling players, not games).
+
+## Calibration (Stage 6)
+
+Goal: when the model says 8%, it should happen about 8% of the time. Two fixes,
+both walk-forward (nothing is fitted on the season being scored):
+
+1. **Shape: Platt scaling**, fitted each season on earlier seasons' out-of-sample
+   predictions. Pulls the overconfident extremes back in (top 10% of games:
+   predicted 22.4% vs actual 19.1% before; 20.5% vs 19.0% after).
+2. **Level: in-season Bayesian updating.** As a season goes on, blend the model's
+   rate with the rate observed so far:
+   `corrected = (injuries so far + k * model rate) / (games so far + k)`.
+   Only games whose 7-day window has closed are used. k = 1000 games, chosen on
+   validation seasons 2016-2018.
+
+Test seasons 2019-2025, average:
+
+| Version | Log loss | Brier |
+|---|---|---|
+| Raw model | 0.26354 | 0.07066 |
+| + shape fix | 0.26322 | 0.07055 |
+| + shape fix + in-season update | **0.26294** | **0.07049** |
+
+The season-level error shrinks a lot (e.g. 2022: predicted 9.9% vs actual 8.6% before,
+8.8% after; 2025: 8.3% vs 5.5% before, 6.7% after). AUC dips slightly (0.664 to 0.659)
+because the level shift changes during a season; ranking within a single day is unchanged.
 
 ## Planned add-on (Stage 8): mock injury-prop market
 
