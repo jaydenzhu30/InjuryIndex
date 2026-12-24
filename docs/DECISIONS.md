@@ -45,6 +45,57 @@ Useful for the README, for interviews, and for the website's "How it works" page
 > **TODO (website):** add a short "What does this % mean?" note on the site that explains
 > the 7-day window using the points above.
 
+## Validation (Stage 4)
+
+- **Walk-forward testing by season.** For each test season from 2019 to 2025, train on
+  every earlier season and predict that one. This mimics real use (only ever predicting
+  unseen seasons) and gives 7 scores, showing whether the model holds up across eras.
+  No random shuffling: neighbouring games are near-identical, so a random split leaks.
+- **Training data starts in 2010**, where injury records are reasonably complete.
+- **Recency weighting is tested, not assumed.** Older seasons can be down-weighted
+  with a half-life; the half-life is chosen by walk-forward results.
+- **Main metric: log loss** (lower is better). The site shows a % and the Stage 8 market
+  prices from it, so the size of the probability must be right, not just the ranking.
+  Log loss also punishes confident wrong predictions hardest. AUC (ranking) and Brier
+  score are reported alongside.
+- **Baselines every model must beat:** base rate, last season's rate, and an
+  injury-history-only logistic regression.
+
+## Models (Stage 5) - first results
+
+Walk-forward, test seasons 2019-2025, average log loss (lower is better):
+
+| Model | Log loss | AUC |
+|---|---|---|
+| Base rate (all seasons) | 0.2705 | 0.500 |
+| Injury history only | 0.2571 | 0.628 |
+| Logistic regression, all features, no recency weighting | 0.2527 | 0.670 |
+| **Logistic regression, all features, half-life 1 season** | **0.2502** | **0.677** |
+| Gradient boosting, half-life 1 season | 0.2525 | 0.672 |
+
+- **Recency weighting helps**, and a half-life of about 1 season works best
+  (0.5 is no better). Recent seasons matter most for the overall injury level.
+- **The simpler model wins.** Gradient boosting did worse than logistic regression,
+  so the extra flexibility mostly fits noise here.
+- **Ablation (log loss worse by, when a group is removed):** injury history +0.0068,
+  context +0.0027, workload +0.0008, schedule +0.0002, player +0.0002.
+- **The improvement is real.** Best model vs injury-history baseline: log loss better by
+  0.0074, 95% cluster-bootstrap interval [0.0061, 0.0087] (resampling players, not games).
+- **To investigate:** playoff games have a much lower label rate (1.7% vs 6.8%).
+  Part of this may be a data artifact (eliminated teams stop appearing in injury data)
+  rather than real physiology.
+
+## Planned add-on (Stage 8): mock injury-prop market
+
+- Price props such as "misses at least 1 game in the next 10" and
+  "over/under games missed this season" from the model's probabilities
+  (needs a second model for how long absences last, built from placed/activated dates).
+- Market making: quote bid/ask around fair value, wider when the model is less certain;
+  simulate counterparties; track P&L, inventory and adverse selection; backtest on
+  unseen seasons.
+- Fantasy insights: expected games available, risk-adjusted player value.
+- Depends on calibrated probabilities (Stage 6): mispriced probabilities lose money.
+
 ## Known limitations
 
 - **Label noise:** some load management is reported as a minor injury ("sore knee")
