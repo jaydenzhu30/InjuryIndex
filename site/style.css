@@ -24,7 +24,9 @@ a { color: inherit; }
 /* Masthead: newspaper-style, thick rule over thin rule */
 .masthead { border-bottom: 3px double var(--rule); padding: 18px 0 12px; }
 .masthead-row { display: flex; align-items: baseline; gap: 32px; flex-wrap: wrap; }
-.wordmark { font-weight: 700; font-size: 26px; letter-spacing: -0.02em; text-decoration: none; }
+.wordmark { font-weight: 700; font-size: 26px; letter-spacing: -0.02em; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 10px; }
+.wordmark .mark { width: 30px; height: 30px; flex: none; }
 nav { display: flex; gap: 22px; font-size: 15px; }
 nav a { text-decoration: none; border-bottom: 1px solid transparent; }
 nav a:hover { border-bottom-color: var(--ink); }
