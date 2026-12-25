@@ -1,5 +1,5 @@
 # Packages the daily GitHub Actions job needs (Linux, Python 3.13).
-# requirements.txt is your full Windows environment and includes Windows-only packages.
+# requirements-windows.txt is your full Windows environment and includes Windows-only packages.
 pandas==3.1.2
 numpy==2.5.5
 scikit-learn==1.10.0
