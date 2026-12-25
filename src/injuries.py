@@ -165,7 +165,8 @@ def load_injury_report(roster):
         frames.append(pd.read_csv(LIVE_REPORT_FILE))
     df = pd.concat(frames, ignore_index=True).drop_duplicates(["PLAYER", "DATE", "STATUS"])
     df["player_name"] = df["PLAYER"].map(flip_last_first)
-    df["date"] = pd.to_datetime(df["DATE"], format="%m/%d/%Y")
+    df["date"] = pd.to_datetime(df["DATE"], format="%m/%d/%Y", errors="coerce")
+    df = df.dropna(subset=["date"]).copy()   # rows with no usable date can't be placed in time
     df["season"] = season_start_year(df["date"])
     df["team_full"] = df["TEAM"]
     df["status"] = df["STATUS"]

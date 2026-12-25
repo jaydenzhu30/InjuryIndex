@@ -54,7 +54,10 @@ def report_for_day(day):
         "REASON": raw["Reason"],
         "TEAM": raw["Team"],
         "GAME": raw["Matchup"],
-        "DATE": pd.to_datetime(raw["Game Date"]).dt.strftime("%m/%d/%Y"),
+        # The PDF only prints the game date on the first row of each game, so
+        # carry it down; any row still missing gets the report's own date.
+        "DATE": (pd.to_datetime(raw["Game Date"], errors="coerce").ffill()
+                 .fillna(pd.Timestamp(day)).dt.strftime("%m/%d/%Y")),
     })
     return out.dropna(subset=["PLAYER"])
 
