@@ -32,6 +32,7 @@ from models import ALL_FEATURES, prepare
 
 MODEL_TABLE = "data/processed/model_table.pkl"
 OUTPUT = "site/data/players.json"
+RISK_LOG = "data/live/risk_log.csv"   # every number the site has shown, one row per player per day
 K = 1000                      # in-season update strength, chosen in Stage 6
 MIN_GAMES_THIS_SEASON = 5
 
@@ -93,6 +94,32 @@ def recent_injuries(person_id, transactions, report, n=5):
     return out
 
 
+def update_risk_log(latest, data_through):
+    """Append today's risk for every player to the log and return the whole log.
+    Keyed by (personId, game_date): a re-run on the same data replaces, never duplicates."""
+    today = pd.DataFrame({
+        "as_of": data_through.strftime("%Y-%m-%d"),
+        "personId": latest["personId"].astype(int).values,
+        "game_date": latest["date"].dt.strftime("%Y-%m-%d").values,
+        "risk": (latest["risk"] * 100).round(1).values,
+    })
+    if os.path.exists(RISK_LOG):
+        today = pd.concat([pd.read_csv(RISK_LOG), today], ignore_index=True)
+    # keep the FIRST number shown for each game: later runs must not rewrite history
+    log = today.drop_duplicates(["personId", "game_date"], keep="first")
+    os.makedirs(os.path.dirname(RISK_LOG), exist_ok=True)
+    log.to_csv(RISK_LOG, index=False)
+    return log
+
+
+def history_point(person_id, date, risk, mins, injured, logged):
+    key = (int(person_id), date.strftime("%Y-%m-%d"))
+    live = key in logged
+    return {"date": key[1], "risk": float(logged[key]) if live else round(float(risk) * 100, 1),
+            "live": live, "mins": round(float(mins)),
+            "injured": None if pd.isna(injured) else int(injured)}
+
+
 def main():
     everything = pd.read_pickle(MODEL_TABLE)
     df = load_model_table()
@@ -124,13 +151,23 @@ def main():
     transactions, report = load_transactions(roster), load_injury_report(roster)
     league_rate = float(np.mean(risk))
 
+    # Risk at every game this season for the chart on the site. Uses today's model and
+    # today's in-season level, so it shows how the player's risk moved, not what the
+    # site said on each of those days.
+    season_rows = this_season[this_season["personId"].isin(latest["personId"])].sort_values("date").copy()
+    season_rows["risk"] = sigmoid(logit(predict(season_rows)) + shift)
+
+    # Record today's numbers before anything else, so the chart can show what the site
+    # actually said on each day (a live track record), not just today's recalculation.
+    log = update_risk_log(latest, this_season["date"].max())
+    logged = {(int(r.personId), r.game_date): r.risk for r in log.itertuples()}
+
     players = []
     X_all = prepare(latest, ALL_FEATURES)
-    history = this_season.sort_values("date").groupby("personId").tail(15)
     for (_, row), (_, x) in zip(latest.iterrows(), X_all.iterrows()):
         contrib = contributions(model, x.to_frame().T)
         drivers = sorted(contrib.items(), key=lambda kv: -abs(kv[1]))[:4]
-        h = history[history["personId"] == row["personId"]]
+        h = season_rows[season_rows["personId"] == row["personId"]]
         players.append({
             "id": int(row["personId"]),
             "name": f"{row['firstName']} {row['lastName']}",
@@ -143,7 +180,12 @@ def main():
             "days_rest": None if pd.isna(row["days_rest"]) else int(row["days_rest"]),
             "injuries_365d": int(row["injuries_365d"]),
             "drivers": [{"feature": FEATURE_LABELS.get(f, f), "effect": round(float(v), 3)} for f, v in drivers],
-            "minutes_history": [round(float(m), 1) for m in h["minutes"]],
+            # one point per game: date, risk %, minutes played, and whether a new injury
+            # absence began within 7 days (1 / 0, or None while that window is still open)
+            # live = True: the risk the site really showed after that game (from the log);
+            # live = False: recalculated with today's model (games before logging began).
+            "risk_history": [history_point(row["personId"], d, r, m, y, logged)
+                             for d, r, m, y in zip(h["date"], h["risk"], h["minutes"], h[TARGET])],
             "injuries": recent_injuries(row["personId"], transactions, report),
         })
 

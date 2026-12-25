@@ -97,9 +97,29 @@ input:focus, select:focus { outline: none; border-bottom-width: 2px; }
 .injuries { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
 .injuries li { padding: 3px 0; }
 .injuries time { font: 13px var(--mono); color: var(--muted); margin-right: 8px; }
-svg.spark { display: block; margin-top: 14px; color: var(--ink); }
-.spark-base { stroke: var(--hair); }
-.spark-label { font: 11px var(--mono); fill: var(--muted); }
+.risk-chart { margin: 26px 0 0; border-top: 1px solid var(--hair); padding-top: 16px; }
+.risk-chart figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; align-items: baseline; }
+.risk-chart h4 { margin: 0; }
+.risk-chart .key { font: 12px var(--mono); color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.key i { display: inline-block; margin-left: 8px; }
+.k-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ink); }
+.k-hit { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.k-avg { width: 16px; border-top: 1px dashed var(--muted); }
+.risk-chart svg { display: block; width: 100%; height: auto; margin-top: 8px; overflow: visible; }
+.risk-chart .grid { stroke: var(--hair); }
+.risk-chart .axis { font: 11px var(--mono); fill: var(--muted); }
+.risk-chart .avg { stroke: var(--muted); stroke-dasharray: 4 4; }
+.risk-line { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.dot { fill: var(--ink); cursor: pointer; }
+.dot.hit { fill: var(--accent); }
+.dot.recalc { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.dot.hit.recalc { fill: var(--paper); stroke: var(--accent); stroke-width: 2; }
+.k-recalc { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.dot:hover, .dot:focus { stroke: var(--ink); stroke-width: 6; stroke-opacity: .2; outline: none; }
+.chart-note { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+.chart-tip { position: absolute; transform: translate(-50%, -100%); background: var(--ink); color: var(--paper);
+  font: 12px var(--mono); padding: 6px 9px; pointer-events: none; white-space: nowrap; z-index: 10; }
+.chart-tip[hidden] { display: none; }
 
 .more { margin-top: 18px; font: 600 15px var(--serif); background: none; border: 1px solid var(--ink);
   padding: 9px 16px; cursor: pointer; color: var(--ink); }

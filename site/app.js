@@ -89,23 +89,68 @@ function detail(p) {
           <dt>Injuries, past year</dt><dd>${p.injuries_365d}</dd>
           <dt>Riskier than</dt><dd>${p.percentile}% of players</dd>
         </dl>
-        ${spark(p.minutes_history)}
       </div>
       <div><h4>Injury history</h4><ul class="injuries">${injuries}</ul></div>
-    </div></td></tr>`;
+    </div>${riskChart(p.risk_history)}</td></tr>`;
 }
 
-function spark(values) {
-  if (!values.length) return "";
-  const w = 220, h = 44, max = 48;
-  const step = w / Math.max(values.length - 1, 1);
-  const pts = values.map((v, i) => `${(i * step).toFixed(1)},${(h - (v / max) * h).toFixed(1)}`).join(" ");
-  return `<svg class="spark" width="${w}" height="${h + 16}" role="img" aria-label="Minutes in last ${values.length} games">
-    <line class="spark-base" x1="0" y1="${h}" x2="${w}" y2="${h}"/>
-    <polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="1.5"/>
-    <text x="0" y="${h + 14}" font-size="11" class="spark-label">minutes, last ${values.length} games</text>
-  </svg>`;
+function riskChart(points) {
+  if (!points || points.length < 2) return "";
+  const small = window.innerWidth < 640;                           // phones get a narrower drawing
+  const W = small ? 360 : 760, H = small ? 190 : 200, L = 44, R = 12, T = 12, B = 30;
+  const peak = Math.max(...points.map((q) => q.risk), state.league) * 1.1;
+  const top = Math.max(10, Math.ceil(peak / 10) * 10);               // 10, 20, 30... so ticks are round
+  const x = (i) => L + (i / (points.length - 1)) * (W - L - R);
+  const y = (v) => T + (1 - v / top) * (H - T - B);
+  const ticks = [0, top / 2, top].map((v) => `
+    <line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>
+    <text class="axis" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`).join("");
+  const mid = Math.floor((points.length - 1) / 2);
+  const dates = [0, mid, points.length - 1].map((i, k) => `
+    <text class="axis" x="${x(i)}" y="${H - 8}" text-anchor="${["start", "middle", "end"][k]}">${fmtShort(points[i].date)}</text>`).join("");
+  const line = points.map((q, i) => `${x(i).toFixed(1)},${y(q.risk).toFixed(1)}`).join(" ");
+  const dots = points.map((q, i) => {
+    const what = q.injured === 1 ? "Injury absence began within 7 days"
+      : q.injured === 0 ? "No new injury within 7 days" : "7-day window still open";
+    const tip = `${fmtDate(q.date)} · ${q.risk.toFixed(1)}%${q.live ? "" : " (recalculated)"} · played ${q.mins} min · ${what}`;
+    return `<circle class="dot${q.injured === 1 ? " hit" : ""}${q.live ? "" : " recalc"}" cx="${x(i).toFixed(1)}" cy="${y(q.risk).toFixed(1)}"
+      r="${q.injured === 1 ? 5 : 3.5}" tabindex="0" data-tip="${esc(tip)}"><title>${esc(tip)}</title></circle>`;
+  }).join("");
+  return `<figure class="risk-chart">
+    <figcaption><h4>Risk at each game this season</h4>
+      <span class="key"><i class="k-dot"></i>as shown that day <i class="k-recalc"></i>recalculated <i class="k-hit"></i>injury within 7 days <i class="k-avg"></i>league avg</span></figcaption>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Injury risk at each of ${points.length} games this season">
+      ${ticks}${dates}
+      <line class="avg" x1="${L}" x2="${W - R}" y1="${y(state.league)}" y2="${y(state.league)}"/>
+      <polyline class="risk-line" points="${line}"/>
+      ${dots}
+    </svg>
+    <p class="chart-note">Filled dots are the risk this site published after that game. Hollow dots are games from before daily records began, recalculated with today's model.</p>
+  </figure>`;
 }
+
+const fmtShort = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short" });
+
+// Hover (or keyboard focus) on a dot shows its numbers.
+const tipEl = document.createElement("div");
+tipEl.className = "chart-tip";
+tipEl.hidden = true;
+document.body.appendChild(tipEl);
+function showTip(e) {
+  const dot = e.target.closest("circle[data-tip]");
+  if (!dot) return;
+  tipEl.textContent = dot.dataset.tip;
+  tipEl.hidden = false;
+  const b = dot.getBoundingClientRect();
+  tipEl.style.left = `${Math.min(window.scrollX + b.left + b.width / 2, window.scrollX + document.documentElement.clientWidth - tipEl.offsetWidth / 2 - 8)}px`;
+  tipEl.style.top = `${window.scrollY + b.top - 10}px`;
+}
+const hideTip = (e) => { if (e.target.closest("circle[data-tip]")) tipEl.hidden = true; };
+const rowsEl = document.getElementById("rows");
+rowsEl.addEventListener("mouseover", showTip);
+rowsEl.addEventListener("focusin", showTip);
+rowsEl.addEventListener("mouseout", hideTip);
+rowsEl.addEventListener("focusout", hideTip);
 
 document.getElementById("rows").addEventListener("click", (e) => {
   const tr = e.target.closest("tr.player");
