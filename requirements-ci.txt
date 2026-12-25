@@ -1,7 +1,14 @@
-# Packages the daily GitHub Actions job needs (Linux).
+# Packages the daily GitHub Actions job needs (Linux, Python 3.13).
 # requirements.txt is your full Windows environment and includes Windows-only packages.
 pandas==3.1.2
 numpy==2.5.5
 scikit-learn==1.10.0
 kagglehub
-nbainjuries==1.1.1
+# nbainjuries itself is installed separately with --no-deps (see the workflow),
+# because it pins pandas<3 even though it works fine with pandas 3.
+# These are its real dependencies:
+PyPDF2>=3.0.1,<4
+aiohttp>=3.9.3,<4
+jpype1>=1.5.2,<1.6
+requests>=2.32.3,<3
+tabula-py>=2.9.0,<3
