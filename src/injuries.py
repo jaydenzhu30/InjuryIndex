@@ -17,6 +17,7 @@ using the name AND the team AND the season, and we record how confident
 each match is in a `match_method` column.
 """
 
+import os
 import unicodedata
 
 import pandas as pd
@@ -28,6 +29,8 @@ TRANSACTION_FILES = [
     "data/raw/injury_data.csv",
 ]
 REPORT_FILE = "data/raw/data-956Jc.csv"
+# Newer injury reports, downloaded daily by src/update_data.py (same columns as REPORT_FILE).
+LIVE_REPORT_FILE = "data/live/injury_report_live.csv"
 
 # Team nicknames in the transaction logs that are spelled differently in the game logs.
 TEAM_FIXES = {"Blazers": "Trail Blazers", "Cavailers": "Cavaliers", "Sonics": "SuperSonics"}
@@ -157,7 +160,10 @@ def load_transactions(roster):
 
 def load_injury_report(roster):
     """The official NBA injury report, matched to personId."""
-    df = pd.read_csv(REPORT_FILE, encoding="utf-8-sig")  # utf-8-sig removes a hidden character at the start
+    frames = [pd.read_csv(REPORT_FILE, encoding="utf-8-sig")]  # utf-8-sig removes a hidden character at the start
+    if os.path.exists(LIVE_REPORT_FILE):
+        frames.append(pd.read_csv(LIVE_REPORT_FILE))
+    df = pd.concat(frames, ignore_index=True).drop_duplicates(["PLAYER", "DATE", "STATUS"])
     df["player_name"] = df["PLAYER"].map(flip_last_first)
     df["date"] = pd.to_datetime(df["DATE"], format="%m/%d/%Y")
     df["season"] = season_start_year(df["date"])

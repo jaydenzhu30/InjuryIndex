@@ -1,0 +1,57 @@
+# Every day: download new games and injury reports, rebuild the dataset,
+# refit and calibrate the model, export site/data/players.json, and commit it.
+# Netlify sees the new commit and republishes the site.
+name: Daily update
+ 
+on:
+  schedule:
+    - cron: "0 12 * * *"     # 12:00 UTC = 11 PM Sydney (summer) / 7 AM US Eastern
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+ 
+permissions:
+  contents: write             # needed to commit the new data
+ 
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120      # the first run back-fills a year of injury reports
+    steps:
+      - uses: actions/checkout@v4
+ 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+ 
+      - uses: actions/setup-java@v4    # nbainjuries reads the report PDFs with Java
+        with:
+          distribution: temurin
+          java-version: "17"
+ 
+      - run: pip install -r requirements-ci.txt
+ 
+      - name: Download new data
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: python src/update_data.py
+ 
+      - name: Rebuild dataset and export
+        run: |
+          python src/build_dataset.py
+          python src/export.py
+ 
+      - name: Run tests
+        run: |
+          pip install pytest
+          pytest -q
+ 
+      - name: Commit updated data
+        run: |
+          git config user.name "injuryindex-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data/players.json data/live/
+          git diff --cached --quiet || git commit -m "Daily data update $(date -u +%F)"
+          git push
+ 

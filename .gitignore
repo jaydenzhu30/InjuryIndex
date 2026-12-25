@@ -1,4 +1,9 @@
 .venv/
-data/raw/
 __pycache__/
 data/processed/
+# The two big raw files are downloaded fresh (PlayerStatistics.csv by the daily job).
+# The small raw files (injury logs, injury report, player birthdays) ARE committed,
+# because the daily job on GitHub needs them.
+data/raw/PlayerStatistics.csv
+data/raw/Games.csv
+design/*.mp4

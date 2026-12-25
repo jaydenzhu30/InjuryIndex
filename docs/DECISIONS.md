@@ -124,6 +124,19 @@ The season-level error shrinks a lot (e.g. 2022: predicted 9.9% vs actual 8.6% b
 8.8% after; 2025: 8.3% vs 5.5% before, 6.7% after). AUC dips slightly (0.664 to 0.659)
 because the level shift changes during a season; ranking within a single day is unchanged.
 
+## Live pipeline (Stage 7)
+
+- **Daily GitHub Actions job** (`.github/workflows/daily-update.yml`): downloads the
+  newest game logs from Kaggle and the official NBA injury reports (via `nbainjuries`),
+  rebuilds the dataset, refits and calibrates the model, runs the tests, exports
+  `site/data/players.json` and commits it. Netlify republishes on every commit.
+- **The model is refitted every day** with the same settings (half-life 0.5, k = 1000).
+  Settings are only re-chosen when the validation process is re-run by hand.
+- **Since Jan 2025, injuries come only from the official injury report**, as in the 2025
+  test season, so the live data matches what the model was evaluated on.
+- If a day's report is missing (no games, a format change), that day is skipped and
+  logged. A change in the NBA's report format would need `nbainjuries` to be updated.
+
 ## Planned add-on (Stage 8): mock injury-prop market
 
 - Price props such as "misses at least 1 game in the next 10" and
