@@ -23,7 +23,10 @@ KAGGLE_DATASET = "eoinamoore/historical-nba-data-and-player-box-scores"
 GAMES_FILE = "data/raw/PlayerStatistics.csv"
 LIVE_REPORT_FILE = "data/live/injury_report_live.csv"
 FIRST_LIVE_DAY = date(2025, 12, 22)   # data-956Jc.csv ends 2025-12-21
-REPORT_TIME = (17, 0)                 # use each day's 5:00 PM (US Eastern) report, before most tip-offs
+# Reports (US Eastern) to read each day. 5:00 PM is before most tip-offs; 11:30 AM catches
+# early games (Christmas Day, weekend matinees) that the 5 PM report no longer lists.
+REPORT_TIMES = [(11, 30), (17, 0)]
+REFETCH_DAYS = 2                      # re-read the last 2 days in case a report was late
 COLUMNS = ["PLAYER", "STATUS", "REASON", "TEAM", "GAME", "DATE"]
 
 
@@ -37,14 +40,21 @@ def update_games():
 
 
 def report_for_day(day):
-    """One day's 5 PM injury report in our column format, or None if there isn't one
-    (no games that day, All-Star break, off-season, or the NBA changed the format)."""
+    """One day's injury reports (REPORT_TIMES) in our column format, or None if there are
+    none (no games that day, All-Star break, off-season, or the NBA changed the format)."""
+    frames = [f for f in (report_at(day, t) for t in REPORT_TIMES) if f is not None]
+    if not frames:
+        return None
+    return pd.concat(frames, ignore_index=True).drop_duplicates(["PLAYER", "STATUS", "DATE"], keep="last")
+
+
+def report_at(day, time):
     from nbainjuries import injury
-    stamp = datetime(day.year, day.month, day.day, *REPORT_TIME)
+    stamp = datetime(day.year, day.month, day.day, *time)
     try:
         raw = injury.get_reportdata(stamp, return_df=True)
-    except Exception as err:          # missing report: skip the day, but say why
-        print(f"  {day}: no report ({type(err).__name__})")
+    except Exception as err:          # missing report: skip it, but say why
+        print(f"  {day} {time[0]}:{time[1]:02d}: no report ({type(err).__name__})")
         return None
     if raw is None or raw.empty:
         return None
@@ -52,8 +62,9 @@ def report_for_day(day):
         "PLAYER": raw["Player Name"],
         "STATUS": raw["Current Status"],
         "REASON": raw["Reason"],
-        "TEAM": raw["Team"],
-        "GAME": raw["Matchup"],
+        # like the date, team and matchup are only printed on a group's first row
+        "TEAM": raw["Team"].replace("", None).ffill(),
+        "GAME": raw["Matchup"].replace("", None).ffill(),
         # The PDF only prints the game date on the first row of each game, so
         # carry it down; any row still missing gets the report's own date.
         "DATE": (pd.to_datetime(raw["Game Date"], errors="coerce").ffill()
@@ -67,7 +78,7 @@ def update_injury_reports(today=None):
     if os.path.exists(LIVE_REPORT_FILE):
         have = pd.read_csv(LIVE_REPORT_FILE)
         last = pd.to_datetime(have["DATE"], format="%m/%d/%Y").max().date()
-        start = last + timedelta(days=1)
+        start = last - timedelta(days=REFETCH_DAYS - 1)
     else:
         have = pd.DataFrame(columns=COLUMNS)
         start = FIRST_LIVE_DAY
@@ -83,7 +94,8 @@ def update_injury_reports(today=None):
         day += timedelta(days=1)
 
     if new:
-        combined = pd.concat([have] + new, ignore_index=True).drop_duplicates()
+        combined = pd.concat([have] + new, ignore_index=True).drop_duplicates(
+            ["PLAYER", "STATUS", "DATE"], keep="last")
         os.makedirs(os.path.dirname(LIVE_REPORT_FILE), exist_ok=True)
         combined.to_csv(LIVE_REPORT_FILE, index=False)
     print(f"Injury reports: {sum(len(n) for n in new):,} new rows ({start} to {today})")

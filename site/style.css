@@ -150,3 +150,15 @@ input:focus, select:focus { outline: none; border-bottom-width: 2px; }
   .bar { width: 50px; }
   .figure-value { font-size: 44px; }
 }
+
+/* ---------- The lines ---------- */
+.lines h3 { font-size: 19px; margin: 34px 0 4px; }
+.section-note { color: var(--muted); font-size: 14.5px; margin: 4px 0 12px; max-width: 62ch; }
+.odds { color: var(--muted); font-size: 12.5px; }
+.alt-lines { max-width: 460px; }
+.alt-lines table { margin-top: 6px; }
+.status { font: 600 11px var(--mono); letter-spacing: .04em; text-transform: uppercase;
+  padding: 1px 5px; border: 1px solid currentColor; vertical-align: 2px; }
+.s-out { color: var(--accent); }
+.s-doubtful, .s-questionable { color: var(--muted); }
+.detail .alt-lines td { padding: 6px 8px; background: none; border-bottom: 1px solid var(--hair); }

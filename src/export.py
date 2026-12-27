@@ -120,6 +120,21 @@ def history_point(person_id, date, risk, mins, injured, logged):
             "injured": None if pd.isna(injured) else int(injured)}
 
 
+def current_status(person_id, last_game, report, data_end):
+    """Latest injury-report status after the player's last game (within 3 days of the
+    newest report), e.g. {"status": "Out", "date": ..., "reason": ...}, or None."""
+    rp = report[(report["personId"] == person_id) & (report["date"] > last_game)
+                & (report["date"] >= data_end - pd.Timedelta(days=3))
+                & (report["reason_category"] == "Injury/Illness")]
+    if rp.empty:
+        return None
+    r = rp.sort_values("date").iloc[-1]
+    if r["status"] not in ("Out", "Doubtful", "Questionable"):
+        return None
+    return {"status": r["status"], "date": r["date"].strftime("%Y-%m-%d"),
+            "reason": str(r["reason_detail"])[:60]}
+
+
 def main():
     everything = pd.read_pickle(MODEL_TABLE)
     df = load_model_table()
@@ -187,6 +202,7 @@ def main():
             "risk_history": [history_point(row["personId"], d, r, m, y, logged)
                              for d, r, m, y in zip(h["date"], h["risk"], h["minutes"], h[TARGET])],
             "injuries": recent_injuries(row["personId"], transactions, report),
+            "status": current_status(row["personId"], row["date"], report, report["date"].max()),
         })
 
     ranks = pd.Series([p["risk"] for p in players]).rank(pct=True)
