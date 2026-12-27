@@ -135,13 +135,11 @@ function renderSpecials() {
   const ms = [...state.markets.values()].filter((m) => m.kind === "injured_7d")
     .sort((a, b) => b.fair - a.fair);
   if (!ms.length) return `<div class="empty">No 7-day specials today.</div>`;
-  return `<p class="blurb">The ${ms.length} healthy players the model rates most likely to start a new injury
-    absence in the next 7 days. Yes only, like a sportsbook special: if he does, each contract pays 100 coins.</p>
+  return `<p class="blurb">Will this player start a new injury absence in the 7 days from ${openingDay(state.lines)}?
+    Yes only: each contract pays 100 coins if it happens, nothing if it doesn't.</p>
     <div class="cards">${ms.map((m) => {
       const p = state.byPlayer.get(m.player_id);
       return `<article class="card"><div><div class="nm">${esc(m.player_name)}</div><div class="tm">${esc(m.team)}</div></div>
-        <div class="meter" aria-hidden="true"><i style="width:${Math.min(100, m.fair * 2)}%"></i></div>
-        <div class="row"><span>Model risk</span><b>${m.fair.toFixed(1)}%</b></div>
         <div class="row"><span>Games left</span><b>${p ? p.games_left : "—"}</b></div>
         ${priceButton(m, "yes")}${holdingNote(m)}</article>`;
     }).join("")}</div>`;
@@ -153,7 +151,6 @@ function holdingNote(m) {
 }
 
 function renderOverUnder(kind) {
-  const what = kind === "games_missed" ? "games missed" : "new injury absences";
   let players = state.lines.players.filter((p) => p[kind].lines.length);
   const q = state.query.trim().toLowerCase();
   if (q) players = players.filter((p) => p.name.toLowerCase().includes(q) || p.team.toLowerCase().includes(q));
@@ -176,14 +173,17 @@ function renderOverUnder(kind) {
       return `<tr class="alt"><td></td><td class="line-cell">${l.line.toFixed(1)}</td>
         <td><div class="pair">${priceButton(m, "yes", true)}${priceButton(m, "no", true)}</div></td><td></td></tr>`;
     }).join("") : "";
-    return `<tr><td class="player"><b>${esc(p.name)}</b><small>${esc(p.team)} · ${p.games_left} games left · model avg ${kind === "games_missed" ? p.expected_games_missed : "—"}</small></td>
+    return `<tr><td class="player"><b>${esc(p.name)}</b><small>${esc(p.team)} · ${p.games_left} games left</small></td>
       <td class="line-cell">${p[kind].main.toFixed(1)}</td>
       <td><div class="pair">${priceButton(main, "yes", true)}${priceButton(main, "no", true)}</div></td>
       <td><button type="button" class="expand" data-expand="${p.id}" aria-expanded="${open}"
         aria-label="${open ? "Hide" : "Show"} alternate lines for ${esc(p.name)}">${open ? "−" : "+"}</button></td></tr>${alts}`;
   }).join("");
-  return `<p class="blurb">Over/Under on ${what} from ${openingDay(state.lines)} to the end of the ${season} regular season,
-    from 5,000 simulated seasons per player. Press + for alternate lines.</p>
+  const blurb = kind === "games_missed"
+    ? "Total games this player misses through injury"
+    : "Number of separate new injury absences this player has";
+  return `<p class="blurb">${blurb} from ${openingDay(state.lines)} to the end of the ${season} regular season.
+    Over or Under the line; a winning contract pays 100 coins. Press + for alternate lines.</p>
     <div class="controls">
       <input type="search" id="q" placeholder="Search player or team" value="${esc(state.query)}" aria-label="Search player or team">
       <select id="team" aria-label="Team"><option value="">All teams</option>${teams.map((t) =>
