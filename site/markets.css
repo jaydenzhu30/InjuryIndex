@@ -29,8 +29,10 @@ button { font: inherit; color: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 600 19px var(--serif); }
 .brand b { color: var(--brand); font-weight: 700; }
 .mark { width: 26px; height: 26px; }
-.back { color: var(--muted); text-decoration: none; font-size: 14px; }
-.back:hover { color: var(--text); }
+.nav-button { font: 600 14px var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: #f3efe6; border: 2px solid #f3efe6; border-radius: 6px; padding: 7px 16px; white-space: nowrap; }
+.nav-button:hover { background: #f3efe6; color: var(--bg); }
+.nav-button:focus-visible { outline: 2px solid var(--yes); outline-offset: 3px; }
 .account { margin-left: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .balance { font: 600 15px var(--mono); padding: 6px 10px; border: 1px solid var(--line); background: var(--panel); }
 .balance small { color: var(--muted); font-weight: 400; margin-left: 4px; }

@@ -48,6 +48,15 @@ BASE_HALF_SPREAD = 0.02
 N_SIMS = 5000
 TOP_7D = 15
 SEED = 0
+# Season-long markets only on regulars: the top MARKET_PLAYERS by minutes per game over the
+# last 12 months, with at least MIN_GAMES games in that time. Fewer, better-known markets.
+MARKET_PLAYERS = 80
+MIN_GAMES = 20
+# Alternate lines: one either side of the main line, and only where Over is 20-80% likely.
+# Far-out lines are where the simulator is least reliable (its tails were overconfident in
+# the backtest), and cheap-looking Unders there would be the easiest money on the board.
+N_ALTS = 1
+ALT_RANGE = (0.20, 0.80)
 
 
 def priced(fair, extra=0.0):
@@ -66,15 +75,15 @@ def yes_only(fair, extra=0.0):
             "odds": round(1 / ask, 2)}
 
 
-def over_under(samples, extra, n_alts=2):
-    """Main x.5 line (Over chance nearest 50%) and alternates either side."""
+def over_under(samples, extra, n_alts=N_ALTS):
+    """Main x.5 line (Over chance nearest 50%) and alternates either side, inside ALT_RANGE."""
     top = int(np.percentile(samples, 99)) + 1
     lines = np.arange(0.5, max(top, 1) + 0.5, 1.0)
     p_over = np.array([(samples > l).mean() for l in lines])
     main = int(np.argmin(np.abs(p_over - 0.5)))
     step = max(1, int(round(lines[main] / 5)))          # alternates spread out on bigger lines
     keep = [i for i in range(main - n_alts * step, main + n_alts * step + 1, step)
-            if 0 <= i < len(lines)]
+            if 0 <= i < len(lines) and (i == main or ALT_RANGE[0] <= p_over[i] <= ALT_RANGE[1])]
     return {"main": float(lines[main]),
             "lines": [{"line": float(lines[i]), **priced(float(np.clip(p_over[i], 0.001, 0.999)), extra)}
                       for i in keep]}
@@ -87,11 +96,27 @@ def remaining_games(games, season):
     return (SEASON_GAMES - played).clip(lower=0)
 
 
-def build_lines(players, sampler_for, rng):
+def regulars(games, data_end, n=MARKET_PLAYERS, min_games=MIN_GAMES):
+    """personIds of the n players with the most minutes per game over the last 12 months."""
+    g = games[(games["day"] > data_end - pd.Timedelta(days=365)) & games["gameType"].isin(GAME_TYPES)]
+    mpg = g.groupby("personId")["minutes"].agg(["mean", "size"])
+    return set(mpg[mpg["size"] >= min_games].nlargest(n, "mean").index)
+
+
+def build_lines(players, sampler_for, rng, season_ids):
     """players: DataFrame with personId, name, team, p7 (7-day risk) and remaining games."""
     top = set(players.nlargest(TOP_7D, "p7")["personId"])
     out = []
     for r in players.itertuples():
+        if r.personId not in top and r.personId not in season_ids:
+            continue
+        if r.personId not in season_ids:          # 7-day special only
+            out.append({"id": int(r.personId), "name": r.name, "team": r.team, "games_left": int(r.remaining),
+                        "risk_7d": round(r.p7 * 100, 1),
+                        "injured_7d": yes_only(r.p7, 0.01 if r.p7 > 0.20 else 0.0),
+                        "games_missed": {"main": None, "lines": []}, "new_injuries": {"main": None, "lines": []},
+                        "expected_games_missed": None})
+            continue
         missed, injuries = simulate_player(r.p7, int(r.remaining), sampler_for({}), rng, n_sims=N_SIMS)
         out.append({
             "id": int(r.personId), "name": r.name, "team": r.team, "games_left": int(r.remaining),
@@ -120,7 +145,8 @@ if __name__ == "__main__":
     players = players[players["remaining"] > 0]
     sampler_for = duration_model(durations, games, season, today, HALF_LIFE, CURRENT_WEIGHT)
 
-    lines = build_lines(players, sampler_for, rng)
+    season_ids = regulars(games, pd.Timestamp(site["data_through"]))
+    lines = build_lines(players, sampler_for, rng, season_ids)
     out = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "data_through": site["data_through"],
            "season": site["season"], "half_spread_cents": BASE_HALF_SPREAD * 100, "players": lines}
     os.makedirs(os.path.dirname(OUTPUT), exist_ok=True)
@@ -128,7 +154,7 @@ if __name__ == "__main__":
         json.dump(out, f, indent=1)
 
     print(f"Priced {len(lines)} players -> {OUTPUT}\n")
-    for p in sorted(lines, key=lambda p: -p["risk_7d"])[:8]:
+    for p in sorted([p for p in lines if p["games_missed"]["lines"]], key=lambda p: -p["risk_7d"])[:8]:
         gm, ni, y = p["games_missed"], p["new_injuries"], p["injured_7d"]
         main_gm = next(l for l in gm["lines"] if l["line"] == gm["main"])
         yes = f"7-day Yes {y['ask']}c ({y['odds']})" if y else "7-day: not offered"

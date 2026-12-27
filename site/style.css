@@ -23,14 +23,14 @@ a { color: inherit; }
 
 /* Masthead: newspaper-style, thick rule over thin rule */
 .masthead { border-bottom: 3px double var(--rule); padding: 18px 0 12px; }
-.masthead-row { display: flex; align-items: baseline; gap: 32px; flex-wrap: wrap; }
+.masthead-row { display: flex; align-items: center; gap: 12px 26px; flex-wrap: wrap; }
 .wordmark { font-weight: 700; font-size: 26px; letter-spacing: -0.02em; text-decoration: none;
   display: inline-flex; align-items: center; gap: 10px; }
 .wordmark .mark { width: 30px; height: 30px; flex: none; }
 nav { display: flex; gap: 22px; font-size: 15px; }
 nav a { text-decoration: none; border-bottom: 1px solid transparent; }
 nav a:hover { border-bottom-color: var(--ink); }
-.edition { margin: 0 0 0 auto; font: 13px var(--mono); color: var(--muted); }
+.edition { margin: 0 0 0 auto; font: 12px var(--mono); color: var(--muted); }
 
 /* Lede */
 .lede { padding: 56px 0 48px; border-bottom: 1px solid var(--rule); }
@@ -146,7 +146,6 @@ input:focus, select:focus { outline: none; border-bottom-width: 2px; }
   .hide-sm { display: none; }
   .detail-grid { grid-template-columns: 1fr; gap: 22px; }
   .steps { grid-template-columns: 1fr; }
-  .edition { margin-left: 0; width: 100%; }
   .bar { width: 50px; }
   .figure-value { font-size: 44px; }
 }
@@ -157,4 +156,13 @@ input:focus, select:focus { outline: none; border-bottom-width: 2px; }
 .s-out { color: var(--accent); }
 .s-doubtful, .s-questionable { color: var(--muted); }
 
-.nav-markets { color: var(--accent); font-weight: 600; }
+.nav-button { font: 600 15px var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  border: 2px solid var(--ink); border-radius: 6px; padding: 8px 18px; white-space: nowrap; }
+.nav-button:hover { background: var(--ink); color: var(--paper); }
+.nav-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+@media (max-width: 1000px) {
+  .edition { margin-left: 0; order: 3; width: 100%; }
+  .nav-button { margin-left: auto; order: 1; }
+  .masthead nav { order: 2; width: 100%; }
+}

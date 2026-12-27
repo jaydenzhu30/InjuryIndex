@@ -241,5 +241,10 @@ grant execute on function public.leaderboard() to anon, authenticated;
 grant execute on function public.settle_market(text, smallint), public.roll_markets(date) to service_role;
 grant select, insert, update, delete on public.markets, public.positions, public.trades, public.profiles to service_role;
 
+-- Read access for the website (row-level security above still limits which rows).
+grant usage on schema public to anon, authenticated;
+grant select on public.markets to anon, authenticated;
+grant select on public.profiles, public.positions, public.trades to authenticated;
+
 -- Tell the API to pick up the new tables straight away.
 notify pgrst, 'reload schema';
