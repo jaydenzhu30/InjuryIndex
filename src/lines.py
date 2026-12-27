@@ -60,8 +60,10 @@ def priced(fair, extra=0.0):
 
 def yes_only(fair, extra=0.0):
     """Sell-side only: the price to buy Yes, and its decimal odds."""
-    _, ask = quote(fair, 0, BASE_HALF_SPREAD + extra, 0.0)
-    return {"fair": round(fair * 100, 1), "ask": round(ask * 100, 1), "odds": round(1 / ask, 2)}
+    bid, ask = quote(fair, 0, BASE_HALF_SPREAD + extra, 0.0)
+    # bid isn't shown as a price to buy, but it's what we pay to buy a position back
+    return {"fair": round(fair * 100, 1), "bid": round(bid * 100, 1), "ask": round(ask * 100, 1),
+            "odds": round(1 / ask, 2)}
 
 
 def over_under(samples, extra, n_alts=2):
