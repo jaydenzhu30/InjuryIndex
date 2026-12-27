@@ -239,3 +239,7 @@ grant execute on function public.leaderboard() to anon, authenticated;
 
 -- The daily job's secret (service_role) key runs settlement and the morning roll.
 grant execute on function public.settle_market(text, smallint), public.roll_markets(date) to service_role;
+grant select, insert, update, delete on public.markets, public.positions, public.trades, public.profiles to service_role;
+
+-- Tell the API to pick up the new tables straight away.
+notify pgrst, 'reload schema';

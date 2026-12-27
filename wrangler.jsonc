@@ -1,0 +1,8 @@
+// Cloudflare hosting: serve the static site in ./site (no server code).
+{
+  "name": "injuryindex",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
