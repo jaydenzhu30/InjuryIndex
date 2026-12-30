@@ -9,14 +9,6 @@ absence within the next 7 days**. Those probabilities then serve as fair value f
 prop market: binary contracts quoted with a bid/ask spread, priced over a whole season by Monte Carlo
 simulation, and settled automatically against the official NBA injury report.
 
-The project is built like a small trading desk:
-
-- **Signal:** a forecasting model, tested only on seasons it never saw.
-- **Calibration:** checks that the probabilities mean what they say. If they don't, a market maker loses money.
-- **Pricing:** turns one probability into prices for longer-dated and path-dependent contracts.
-- **Execution:** spreads sized from a backtest against informed flow.
-- **Production:** a daily job with tests, versioned outputs and automatic settlement.
-
 ---
 
 ## Results at a glance
@@ -37,8 +29,7 @@ by a model trained only on earlier seasons.
 - **Calibration:** in the top risk decile, the raw model predicted 22.4% against 19.1% observed.
   After Platt scaling it predicts 20.5% against 19.0%.
 
-**Market making, backtest.** A simulated quoting desk faces a mix of noise traders, informed traders
-and a rival market maker, and is scored on season P&L by half-spread:
+**Market making, backtest.** 
 
 | Half-spread | P&L | Sharpe |
 |---|---|---|
@@ -48,33 +39,18 @@ and a rival market maker, and is scored on season P&L by half-spread:
 | 3¢ | +360 | 3.1 |
 | 4¢ | +234 | 3.1 |
 
-Tight quotes get picked off by informed flow (adverse selection), and wide quotes lose volume to the
-rival. The live market uses a **2¢ base half-spread**, plus 1¢ where the backtests show the model is
+The live market uses a **2¢ base half-spread**, plus 1¢ where the backtests show the model is
 least reliable.
 
 ---
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Kaggle box scores] --> C[Clean + join on personId]
-    B[Official NBA injury report PDFs] --> C
-    C --> D[Labels: new absence within 7 days]
-    D --> E[Features: workload, schedule, history, age]
-    E --> F[Logistic regression, recency-weighted]
-    F --> G[Platt scaling + in-season Bayesian update]
-    G --> H[players.json: board on the website]
-    G --> I[Season Monte Carlo + Kaplan-Meier durations]
-    I --> J[Quote: bid / ask around fair value]
-    J --> K[(Supabase: markets, positions, trades)]
-    K --> L[Daily settlement against the injury report]
-```
 
 ### 1. Data (`data.py`, `injuries.py`, `update_data.py`, `build_dataset.py`)
 - **Sources:** game logs come from a Kaggle dataset. Injuries come from NBA transaction logs and, since 2025, the
   official league injury report, which is parsed from PDFs twice a day.
-- **Joins use `personId`, never names.** About 300 players share a name with someone else.
+- **Joins use `personId`** About 300 players share a name with someone else, so we use a player's unique playerId
 - **Records kept:** only games actually played, with preseason and All-Star games removed.
 - **Reason filter:** only "Injury/Illness" counts. Rest, injury management, G League assignments,
   suspensions and health-and-safety protocols are excluded.
@@ -86,22 +62,20 @@ flowchart LR
   So are games where the team has no game left to miss.
 - **Features:** minutes load (3/7/15-game averages, acute:chronic workload ratio), rest and
   back-to-backs, age, career games, and injury history (last 365 days, career, time since last absence).
-- **No leakage:** every feature uses only information available before tip-off. Unit tests check that
-  changing tonight's game cannot change tonight's inputs.
-
+- **No leakage:** every feature uses only information available before tip-off.
+  
 ### 3. Model and validation (`models.py`, `evaluate.py`)
 - **Walk-forward by season.** Neighbouring games are almost identical, so a random split would leak.
 - **Settings:** hyperparameters (the recency half-life and boosting settings) are chosen on 2016–18 validation seasons.
   The 2019–25 test seasons are scored **once**, at the end.
 - **Logistic regression ties gradient boosting** and was chosen because every coefficient can be explained.
-- **Recency weighting:** older seasons are down-weighted with a 0.5-season half-life, because the league changes.
+- **Recency weighting:** older seasons are down-weighted with a 0.5-season half-life, because the league changes (pace, playstyle).
 
 ### 4. Calibration (`calibrate.py`)
 - **Shape:** Platt scaling, fitted each season on earlier seasons' out-of-sample predictions.
 - **Level:** an in-season Bayesian update that shrinks the model's base rate toward what's been observed so far:
   `p = (injuries so far + k · model rate) / (games so far + k)`, with k = 1,000 picked on validation.
-- **Why this matters:** price = probability, so a 2-point bias at the top of the book is a 2¢
-  mispricing that informed traders would collect.
+
 
 ### 5. Pricing (`durations.py`, `season_sim.py`, `lines.py`)
 - **Contracts**, each paying 100 if it settles Yes:
@@ -118,7 +92,7 @@ flowchart LR
 - **Backtest:** on 2019–24, using nested walk-forward tuning, the season Brier score is 0.194.
 - **Coverage:** season markets are limited to the top 80 players by minutes, and alternate lines are kept only where
   Over is 20–80% likely. The simulator's tails were overconfident in the backtest, so far-out lines
-  would be the easiest money on the board.
+  would be the easiest money on the board and were thus removed.
 
 ### 6. Quoting (`market.py`)
 ```python
@@ -156,24 +130,5 @@ instead of hedging it.
 - **The market is not live liquidity.** Counterparties in the backtest are simulated, and the live
   site is play money with a single dealer.
 
----
 
-## Run it locally
 
-```bash
-pip install -r requirements-windows.txt   # or requirements-ci.txt on Linux
-python src/build_dataset.py      # data/processed/model_table.pkl
-python src/evaluate.py           # walk-forward results
-python src/export.py             # site/data/players.json
-python src/durations.py          # absence durations + Kaplan-Meier
-python src/lines.py              # site/data/lines.json
-pytest -q
-```
-Open `site/index.html` with any static server. The markets page runs read-only until
-`site/config.js` has Supabase keys.
-
-Modelling decisions and the reasons behind them are logged in [`docs/DECISIONS.md`](docs/DECISIONS.md).
-
----
-
-*Play money only. No real-money wagering, no prizes, not betting advice.*
