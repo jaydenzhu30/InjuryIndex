@@ -15560,10 +15560,14 @@ PLAYER,STATUS,REASON,TEAM,GAME,DATE
 "Payton II, Gary",Questionable,Injury/Illness - Left Knee Effusion / Swelling,Golden State Warriors,HOU@GSW,12/30/2026
 "Porzingis, Kristaps",Out,Not With Team,Golden State Warriors,HOU@GSW,12/30/2026
 "Richard, Will",Questionable,Injury/Illness - Left Low Back Soreness,Golden State Warriors,HOU@GSW,12/30/2026
+"Fox, De'Aaron",Out,Injury/Illness - Right Hamstring Strain,San Antonio Spurs,SAS@CHA,12/31/2026
+"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,San Antonio Spurs,SAS@CHA,12/31/2026
+"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,San Antonio Spurs,SAS@CHA,12/31/2026
 "Ajayi, Michael",Out,G League - Two-Way,Charlotte Hornets,SAS@CHA,12/31/2026
 "Hall, PJ",Out,G League - Two-Way,Charlotte Hornets,SAS@CHA,12/31/2026
 "Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain,Charlotte Hornets,SAS@CHA,12/31/2026
 "White, Coby",Out,Injury/Illness - Left Groin Strain,Charlotte Hornets,SAS@CHA,12/31/2026
+"Williams, Grant",Out,Personal Reasons,Charlotte Hornets,SAS@CHA,12/31/2026
 "Beal, Bradley",Out,Injury/Illness - Right Knee Injury Management,LA Clippers,LAC@CLE,12/31/2026
 "Garland, Darius",Questionable,Injury/Illness - Left Ankle Sprain,LA Clippers,LAC@CLE,12/31/2026
 "Martinelli, Nick",Out,G League - Two-Way,LA Clippers,LAC@CLE,12/31/2026
@@ -15598,3 +15602,34 @@ PLAYER,STATUS,REASON,TEAM,GAME,DATE
 "Jackson, Quenton",Out,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),Indiana Pacers,ORL@IND,12/31/2026
 "McConnell, T.J.",Questionable,Injury/Illness - Left Hamstring Injury Management,Indiana Pacers,ORL@IND,12/31/2026
 "Sheppard, Ben",Out,Injury/Illness - Left Meniscus Surgery,Indiana Pacers,ORL@IND,12/31/2026
+"Brazile, Trevon",Out,Injury/Illness - Right Thumb Sprain,Denver Nuggets,DEN@MIN,12/31/2026
+"Hachimura, Rui",Out,Injury/Illness - Illness,Denver Nuggets,DEN@MIN,12/31/2026
+"Jones Jr., Derrick",Out,Injury/Illness - Right Adductor Strain,Denver Nuggets,DEN@MIN,12/31/2026
+"Jones, Spencer",Out,Injury/Illness - Left Thumb Sprain,Denver Nuggets,DEN@MIN,12/31/2026
+"Beringer, Joan",Out,Injury/Illness - Left Knee Sprain,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Clark, Jaylen",Out,Injury/Illness - Right Hamstring Strain,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Edwards, Anthony",Out,Injury/Illness - Right Knee Arthroscopy,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Hyland, Bones",Out,Injury/Illness - Right Ankle Sprain,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Kuminga, Jonathan",Out,Injury/Illness - Right Shoulder Sprain,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Shannon Jr, Terrence",Out,Injury/Illness - Left Wrist Contusion,Minnesota Timberwolves,DEN@MIN,12/31/2026
+"Johnson, Chaney",Out,G League - Two-Way,Brooklyn Nets,BKN@SAC,12/31/2026
+"Powell, Drake",Out,G League - On Assignment,Brooklyn Nets,BKN@SAC,12/31/2026
+"Saraf, Ben",Out,G League - On Assignment,Brooklyn Nets,BKN@SAC,12/31/2026
+"Traore, Nolan",Out,Injury/Illness - Right Hamstring Strain,Brooklyn Nets,BKN@SAC,12/31/2026
+"Black, Leaky",Out,Injury/Illness - Left Plantar Fasciitis,Sacramento Kings,BKN@SAC,12/31/2026
+"Hunter, De'Andre",Questionable,Injury/Illness - Right Hip Soreness / Tightness,Sacramento Kings,BKN@SAC,12/31/2026
+"Mogbo, Jonathan",Out,G League - Two-Way,Sacramento Kings,BKN@SAC,12/31/2026
+"Murray, Keegan",Questionable,Injury/Illness - Left Ankle Injury Management,Sacramento Kings,BKN@SAC,12/31/2026
+"Pedulla, Sean",Out,G League - Two-Way,Sacramento Kings,BKN@SAC,12/31/2026
+"Simmons, Ben",Out,Injury/Illness - Right Achilles Tendon Repair / Surgery,Sacramento Kings,BKN@SAC,12/31/2026
+"Vincent, Gabe",Out,Injury/Illness - Right MCL Sprain,Sacramento Kings,BKN@SAC,12/31/2026
+"Carr, Cameron",Probable,Injury/Illness - Right Hip Contusion,Los Angeles Lakers,LAL@NOP,12/31/2026
+"Grimes, Quentin",Available,Injury/Illness - Right Finger Splint,Los Angeles Lakers,LAL@NOP,12/31/2026
+"Thiero, Adou",Available,Injury/Illness - Face Mask,Los Angeles Lakers,LAL@NOP,12/31/2026
+"Donaldson, Tre",Out,G League - Two-Way,Miami Heat,MIA@OKC,12/31/2026
+"Goldin, Vladislav",Out,G League - Two-Way,Miami Heat,MIA@OKC,12/31/2026
+"Holmgren, Chet",Out,Injury/Illness - Right Knee/ Injury Recovery,Oklahoma City Thunder,MIA@OKC,12/31/2026
+"Mitchell, Ajay",Out,Injury/Illness - Left Knee/ Torn ACL- MCL,Oklahoma City Thunder,MIA@OKC,12/31/2026
+"Sorber, Thomas",Out,Injury/Illness - Right Knee Surgery,Oklahoma City Thunder,MIA@OKC,12/31/2026
+"Wallace, Cason",Out,Injury/Illness - Left Shoulder Surgery,Oklahoma City Thunder,MIA@OKC,12/31/2026
+"Williams, Jalen",Out,Injury/Illness - Left Ankle Surgery,Oklahoma City Thunder,MIA@OKC,12/31/2026
