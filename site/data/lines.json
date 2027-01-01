@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 19:23",
- "data_through": "2026-12-30",
+ "generated": "2027-01-01 19:21",
+ "data_through": "2026-12-31",
  "season": "2026-27",
  "half_spread_cents": 2.0,
  "players": [
@@ -9,39 +9,39 @@
    "name": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "games_left": 48,
-   "risk_7d": 25.8,
+   "risk_7d": 25.9,
    "injured_7d": {
-    "fair": 25.8,
-    "bid": 22.8,
-    "ask": 28.8,
-    "odds": 3.47
+    "fair": 25.9,
+    "bid": 22.9,
+    "ask": 28.9,
+    "odds": 3.46
    },
    "games_missed": {
     "main": 14.5,
     "lines": [
      {
       "line": 11.5,
-      "fair": 59.9,
-      "bid": 56.9,
-      "ask": 62.9,
-      "odds_yes": 1.59,
-      "odds_no": 2.32
+      "fair": 59.6,
+      "bid": 56.6,
+      "ask": 62.6,
+      "odds_yes": 1.6,
+      "odds_no": 2.31
      },
      {
       "line": 14.5,
-      "fair": 49.6,
-      "bid": 46.6,
-      "ask": 52.6,
-      "odds_yes": 1.9,
-      "odds_no": 1.87
+      "fair": 49.0,
+      "bid": 46.0,
+      "ask": 52.0,
+      "odds_yes": 1.92,
+      "odds_no": 1.85
      },
      {
       "line": 17.5,
-      "fair": 39.9,
-      "bid": 36.9,
-      "ask": 42.9,
-      "odds_yes": 2.33,
-      "odds_no": 1.58
+      "fair": 39.4,
+      "bid": 36.4,
+      "ask": 42.4,
+      "odds_yes": 2.36,
+      "odds_no": 1.57
      }
     ]
    },
@@ -58,27 +58,91 @@
      },
      {
       "line": 3.5,
-      "fair": 29.0,
-      "bid": 26.0,
-      "ask": 32.0,
-      "odds_yes": 3.13,
-      "odds_no": 1.35
+      "fair": 29.4,
+      "bid": 26.4,
+      "ask": 32.4,
+      "odds_yes": 3.09,
+      "odds_no": 1.36
      }
     ]
    },
    "expected_games_missed": 16.5
   },
   {
+   "id": 1629029,
+   "name": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "games_left": 48,
+   "risk_7d": 25.9,
+   "injured_7d": {
+    "fair": 25.9,
+    "bid": 22.9,
+    "ask": 28.9,
+    "odds": 3.46
+   },
+   "games_missed": {
+    "main": 13.5,
+    "lines": [
+     {
+      "line": 10.5,
+      "fair": 62.7,
+      "bid": 59.7,
+      "ask": 65.7,
+      "odds_yes": 1.52,
+      "odds_no": 2.48
+     },
+     {
+      "line": 13.5,
+      "fair": 51.5,
+      "bid": 48.5,
+      "ask": 54.5,
+      "odds_yes": 1.83,
+      "odds_no": 1.94
+     },
+     {
+      "line": 16.5,
+      "fair": 41.2,
+      "bid": 38.2,
+      "ask": 44.2,
+      "odds_yes": 2.26,
+      "odds_no": 1.62
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 54.8,
+      "bid": 51.8,
+      "ask": 57.8,
+      "odds_yes": 1.73,
+      "odds_no": 2.08
+     },
+     {
+      "line": 3.5,
+      "fair": 27.6,
+      "bid": 24.6,
+      "ask": 30.6,
+      "odds_yes": 3.26,
+      "odds_no": 1.33
+     }
+    ]
+   },
+   "expected_games_missed": 16.2
+  },
+  {
    "id": 1627936,
    "name": "Alex Caruso",
    "team": "Oklahoma City Thunder",
-   "games_left": 51,
-   "risk_7d": 21.8,
+   "games_left": 50,
+   "risk_7d": 25.0,
    "injured_7d": {
-    "fair": 21.8,
-    "bid": 18.8,
-    "ask": 24.8,
-    "odds": 4.03
+    "fair": 25.0,
+    "bid": 22.0,
+    "ask": 28.0,
+    "odds": 3.57
    },
    "games_missed": {
     "main": null,
@@ -94,40 +158,40 @@
    "id": 203507,
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
-   "games_left": 49,
-   "risk_7d": 20.5,
+   "games_left": 48,
+   "risk_7d": 21.5,
    "injured_7d": {
-    "fair": 20.5,
-    "bid": 17.5,
-    "ask": 23.5,
-    "odds": 4.26
+    "fair": 21.5,
+    "bid": 18.5,
+    "ask": 24.5,
+    "odds": 4.08
    },
    "games_missed": {
     "main": 11.5,
     "lines": [
      {
       "line": 9.5,
-      "fair": 56.5,
-      "bid": 53.5,
-      "ask": 59.5,
-      "odds_yes": 1.68,
-      "odds_no": 2.15
+      "fair": 58.0,
+      "bid": 55.0,
+      "ask": 61.0,
+      "odds_yes": 1.64,
+      "odds_no": 2.22
      },
      {
       "line": 11.5,
-      "fair": 49.6,
-      "bid": 46.6,
-      "ask": 52.6,
-      "odds_yes": 1.9,
-      "odds_no": 1.87
+      "fair": 51.0,
+      "bid": 48.0,
+      "ask": 54.0,
+      "odds_yes": 1.85,
+      "odds_no": 1.92
      },
      {
       "line": 13.5,
-      "fair": 42.8,
-      "bid": 39.8,
-      "ask": 45.8,
-      "odds_yes": 2.19,
-      "odds_no": 1.66
+      "fair": 43.8,
+      "bid": 40.8,
+      "ask": 46.8,
+      "odds_yes": 2.14,
+      "odds_no": 1.69
      }
     ]
    },
@@ -136,110 +200,54 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 73.7,
-      "bid": 70.7,
-      "ask": 76.7,
-      "odds_yes": 1.3,
-      "odds_no": 3.42
+      "fair": 74.5,
+      "bid": 71.5,
+      "ask": 77.5,
+      "odds_yes": 1.29,
+      "odds_no": 3.5
      },
      {
       "line": 2.5,
-      "fair": 42.4,
-      "bid": 39.4,
-      "ask": 45.4,
-      "odds_yes": 2.2,
-      "odds_no": 1.65
+      "fair": 44.5,
+      "bid": 41.5,
+      "ask": 47.5,
+      "odds_yes": 2.11,
+      "odds_no": 1.71
+     },
+     {
+      "line": 3.5,
+      "fair": 20.1,
+      "bid": 17.1,
+      "ask": 23.1,
+      "odds_yes": 4.33,
+      "odds_no": 1.21
      }
     ]
    },
-   "expected_games_missed": 13.9
+   "expected_games_missed": 14.3
   },
   {
-   "id": 1629029,
-   "name": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "games_left": 49,
-   "risk_7d": 19.7,
+   "id": 1628374,
+   "name": "Lauri Markkanen",
+   "team": "Utah Jazz",
+   "games_left": 48,
+   "risk_7d": 17.0,
    "injured_7d": {
-    "fair": 19.7,
-    "bid": 17.7,
-    "ask": 21.7,
-    "odds": 4.61
-   },
-   "games_missed": {
-    "main": 10.5,
-    "lines": [
-     {
-      "line": 8.5,
-      "fair": 57.2,
-      "bid": 54.2,
-      "ask": 60.2,
-      "odds_yes": 1.66,
-      "odds_no": 2.18
-     },
-     {
-      "line": 10.5,
-      "fair": 50.5,
-      "bid": 47.5,
-      "ask": 53.5,
-      "odds_yes": 1.87,
-      "odds_no": 1.9
-     },
-     {
-      "line": 12.5,
-      "fair": 42.9,
-      "bid": 39.9,
-      "ask": 45.9,
-      "odds_yes": 2.18,
-      "odds_no": 1.66
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 71.4,
-      "bid": 68.4,
-      "ask": 74.4,
-      "odds_yes": 1.34,
-      "odds_no": 3.17
-     },
-     {
-      "line": 2.5,
-      "fair": 40.1,
-      "bid": 37.1,
-      "ask": 43.1,
-      "odds_yes": 2.32,
-      "odds_no": 1.59
-     }
-    ]
-   },
-   "expected_games_missed": 13.4
-  },
-  {
-   "id": 1628384,
-   "name": "OG Anunoby",
-   "team": "New York Knicks",
-   "games_left": 49,
-   "risk_7d": 16.9,
-   "injured_7d": {
-    "fair": 16.9,
-    "bid": 14.9,
-    "ask": 18.9,
-    "odds": 5.29
+    "fair": 17.0,
+    "bid": 15.0,
+    "ask": 19.0,
+    "odds": 5.26
    },
    "games_missed": {
     "main": 8.5,
     "lines": [
      {
       "line": 6.5,
-      "fair": 58.2,
-      "bid": 55.2,
-      "ask": 61.2,
-      "odds_yes": 1.63,
-      "odds_no": 2.23
+      "fair": 57.6,
+      "bid": 54.6,
+      "ask": 60.6,
+      "odds_yes": 1.65,
+      "odds_no": 2.2
      },
      {
       "line": 8.5,
@@ -251,11 +259,11 @@
      },
      {
       "line": 10.5,
-      "fair": 42.3,
-      "bid": 39.3,
-      "ask": 45.3,
-      "odds_yes": 2.21,
-      "odds_no": 1.65
+      "fair": 42.1,
+      "bid": 39.1,
+      "ask": 45.1,
+      "odds_yes": 2.22,
+      "odds_no": 1.64
      }
     ]
    },
@@ -264,75 +272,11 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 64.3,
-      "bid": 61.3,
-      "ask": 67.3,
-      "odds_yes": 1.49,
-      "odds_no": 2.58
-     },
-     {
-      "line": 2.5,
-      "fair": 31.3,
-      "bid": 28.3,
-      "ask": 34.3,
-      "odds_yes": 2.91,
-      "odds_no": 1.4
-     }
-    ]
-   },
-   "expected_games_missed": 11.8
-  },
-  {
-   "id": 1628374,
-   "name": "Lauri Markkanen",
-   "team": "Utah Jazz",
-   "games_left": 48,
-   "risk_7d": 16.9,
-   "injured_7d": {
-    "fair": 16.9,
-    "bid": 14.9,
-    "ask": 18.9,
-    "odds": 5.29
-   },
-   "games_missed": {
-    "main": 8.5,
-    "lines": [
-     {
-      "line": 6.5,
-      "fair": 56.7,
-      "bid": 53.7,
-      "ask": 59.7,
-      "odds_yes": 1.67,
-      "odds_no": 2.16
-     },
-     {
-      "line": 8.5,
-      "fair": 48.4,
-      "bid": 45.4,
-      "ask": 51.4,
-      "odds_yes": 1.95,
-      "odds_no": 1.83
-     },
-     {
-      "line": 10.5,
-      "fair": 41.1,
-      "bid": 38.1,
-      "ask": 44.1,
-      "odds_yes": 2.27,
-      "odds_no": 1.61
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 61.8,
-      "bid": 58.8,
-      "ask": 64.8,
-      "odds_yes": 1.54,
-      "odds_no": 2.43
+      "fair": 62.8,
+      "bid": 59.8,
+      "ask": 65.8,
+      "odds_yes": 1.52,
+      "odds_no": 2.49
      },
      {
       "line": 2.5,
@@ -344,7 +288,7 @@
      }
     ]
    },
-   "expected_games_missed": 11.4
+   "expected_games_missed": 11.6
   },
   {
    "id": 1629630,
@@ -363,27 +307,27 @@
     "lines": [
      {
       "line": 6.5,
-      "fair": 58.4,
-      "bid": 55.4,
-      "ask": 61.4,
-      "odds_yes": 1.63,
-      "odds_no": 2.24
+      "fair": 58.0,
+      "bid": 55.0,
+      "ask": 61.0,
+      "odds_yes": 1.64,
+      "odds_no": 2.22
      },
      {
       "line": 8.5,
-      "fair": 50.0,
-      "bid": 47.0,
-      "ask": 53.0,
-      "odds_yes": 1.89,
+      "fair": 50.1,
+      "bid": 47.1,
+      "ask": 53.1,
+      "odds_yes": 1.88,
       "odds_no": 1.89
      },
      {
       "line": 10.5,
-      "fair": 42.5,
-      "bid": 39.5,
-      "ask": 45.5,
-      "odds_yes": 2.2,
-      "odds_no": 1.65
+      "fair": 42.7,
+      "bid": 39.7,
+      "ask": 45.7,
+      "odds_yes": 2.19,
+      "odds_no": 1.66
      }
     ]
    },
@@ -392,35 +336,35 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 62.2,
-      "bid": 59.2,
-      "ask": 65.2,
-      "odds_yes": 1.53,
-      "odds_no": 2.45
+      "fair": 62.7,
+      "bid": 59.7,
+      "ask": 65.7,
+      "odds_yes": 1.52,
+      "odds_no": 2.48
      },
      {
       "line": 2.5,
-      "fair": 30.6,
-      "bid": 27.6,
-      "ask": 33.6,
-      "odds_yes": 2.97,
-      "odds_no": 1.38
+      "fair": 31.2,
+      "bid": 28.2,
+      "ask": 34.2,
+      "odds_yes": 2.93,
+      "odds_no": 1.39
      }
     ]
    },
-   "expected_games_missed": 11.8
+   "expected_games_missed": 11.7
   },
   {
    "id": 1628960,
    "name": "Grayson Allen",
    "team": "Charlotte Hornets",
-   "games_left": 50,
-   "risk_7d": 15.3,
+   "games_left": 49,
+   "risk_7d": 15.8,
    "injured_7d": {
-    "fair": 15.3,
-    "bid": 13.3,
-    "ask": 17.3,
-    "odds": 5.78
+    "fair": 15.8,
+    "bid": 13.8,
+    "ask": 17.8,
+    "odds": 5.62
    },
    "games_missed": {
     "main": null,
@@ -431,6 +375,70 @@
     "lines": []
    },
    "expected_games_missed": null
+  },
+  {
+   "id": 1629639,
+   "name": "Tyler Herro",
+   "team": "Milwaukee Bucks",
+   "games_left": 48,
+   "risk_7d": 15.3,
+   "injured_7d": {
+    "fair": 15.3,
+    "bid": 13.3,
+    "ask": 17.3,
+    "odds": 5.78
+   },
+   "games_missed": {
+    "main": 7.5,
+    "lines": [
+     {
+      "line": 5.5,
+      "fair": 56.8,
+      "bid": 53.8,
+      "ask": 59.8,
+      "odds_yes": 1.67,
+      "odds_no": 2.16
+     },
+     {
+      "line": 7.5,
+      "fair": 48.1,
+      "bid": 45.1,
+      "ask": 51.1,
+      "odds_yes": 1.96,
+      "odds_no": 1.82
+     },
+     {
+      "line": 9.5,
+      "fair": 41.7,
+      "bid": 38.7,
+      "ask": 44.7,
+      "odds_yes": 2.24,
+      "odds_no": 1.63
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 56.4,
+      "bid": 53.4,
+      "ask": 59.4,
+      "odds_yes": 1.68,
+      "odds_no": 2.15
+     },
+     {
+      "line": 2.5,
+      "fair": 24.6,
+      "bid": 21.6,
+      "ask": 27.6,
+      "odds_yes": 3.63,
+      "odds_no": 1.28
+     }
+    ]
+   },
+   "expected_games_missed": 10.6
   },
   {
    "id": 1642867,
@@ -467,31 +475,31 @@
     "odds": 5.88
    },
    "games_missed": {
-    "main": 7.5,
+    "main": 6.5,
     "lines": [
      {
       "line": 5.5,
-      "fair": 56.8,
-      "bid": 53.8,
-      "ask": 59.8,
-      "odds_yes": 1.67,
-      "odds_no": 2.17
+      "fair": 56.5,
+      "bid": 53.5,
+      "ask": 59.5,
+      "odds_yes": 1.68,
+      "odds_no": 2.15
+     },
+     {
+      "line": 6.5,
+      "fair": 52.1,
+      "bid": 49.1,
+      "ask": 55.1,
+      "odds_yes": 1.81,
+      "odds_no": 1.96
      },
      {
       "line": 7.5,
-      "fair": 48.0,
-      "bid": 45.0,
-      "ask": 51.0,
-      "odds_yes": 1.96,
-      "odds_no": 1.82
-     },
-     {
-      "line": 9.5,
-      "fair": 40.0,
-      "bid": 37.0,
-      "ask": 43.0,
-      "odds_yes": 2.33,
-      "odds_no": 1.59
+      "fair": 47.6,
+      "bid": 44.6,
+      "ask": 50.6,
+      "odds_yes": 1.98,
+      "odds_no": 1.81
      }
     ]
    },
@@ -500,29 +508,51 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 56.1,
-      "bid": 53.1,
-      "ask": 59.1,
-      "odds_yes": 1.69,
-      "odds_no": 2.13
+      "fair": 55.6,
+      "bid": 52.6,
+      "ask": 58.6,
+      "odds_yes": 1.71,
+      "odds_no": 2.11
      },
      {
       "line": 2.5,
-      "fair": 24.4,
-      "bid": 21.4,
-      "ask": 27.4,
-      "odds_yes": 3.65,
-      "odds_no": 1.27
+      "fair": 24.7,
+      "bid": 21.7,
+      "ask": 27.7,
+      "odds_yes": 3.62,
+      "odds_no": 1.28
      }
     ]
    },
    "expected_games_missed": 10.4
   },
   {
-   "id": 1629639,
-   "name": "Tyler Herro",
-   "team": "Milwaukee Bucks",
-   "games_left": 49,
+   "id": 1630174,
+   "name": "Aaron Nesmith",
+   "team": "Indiana Pacers",
+   "games_left": 48,
+   "risk_7d": 15.0,
+   "injured_7d": {
+    "fair": 15.0,
+    "bid": 13.0,
+    "ask": 17.0,
+    "odds": 5.88
+   },
+   "games_missed": {
+    "main": null,
+    "lines": []
+   },
+   "new_injuries": {
+    "main": null,
+    "lines": []
+   },
+   "expected_games_missed": null
+  },
+  {
+   "id": 1628983,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "Oklahoma City Thunder",
+   "games_left": 50,
    "risk_7d": 14.5,
    "injured_7d": {
     "fair": 14.5,
@@ -535,153 +565,25 @@
     "lines": [
      {
       "line": 5.5,
-      "fair": 54.6,
-      "bid": 51.6,
-      "ask": 57.6,
-      "odds_yes": 1.74,
-      "odds_no": 2.07
+      "fair": 55.8,
+      "bid": 52.8,
+      "ask": 58.8,
+      "odds_yes": 1.7,
+      "odds_no": 2.12
      },
      {
       "line": 6.5,
-      "fair": 49.8,
-      "bid": 46.8,
-      "ask": 52.8,
-      "odds_yes": 1.89,
-      "odds_no": 1.88
+      "fair": 51.1,
+      "bid": 48.1,
+      "ask": 54.1,
+      "odds_yes": 1.85,
+      "odds_no": 1.93
      },
      {
       "line": 7.5,
-      "fair": 45.5,
-      "bid": 42.5,
-      "ask": 48.5,
-      "odds_yes": 2.06,
-      "odds_no": 1.74
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 54.9,
-      "bid": 51.9,
-      "ask": 57.9,
-      "odds_yes": 1.73,
-      "odds_no": 2.08
-     },
-     {
-      "line": 2.5,
-      "fair": 23.7,
-      "bid": 20.7,
-      "ask": 26.7,
-      "odds_yes": 3.74,
-      "odds_no": 1.26
-     }
-    ]
-   },
-   "expected_games_missed": 10.3
-  },
-  {
-   "id": 1630530,
-   "name": "Trey Murphy III",
-   "team": "Brooklyn Nets",
-   "games_left": 49,
-   "risk_7d": 14.3,
-   "injured_7d": {
-    "fair": 14.3,
-    "bid": 12.3,
-    "ask": 16.3,
-    "odds": 6.13
-   },
-   "games_missed": {
-    "main": 6.5,
-    "lines": [
-     {
-      "line": 5.5,
-      "fair": 54.1,
-      "bid": 51.1,
-      "ask": 57.1,
-      "odds_yes": 1.75,
-      "odds_no": 2.04
-     },
-     {
-      "line": 6.5,
-      "fair": 49.5,
-      "bid": 46.5,
-      "ask": 52.5,
-      "odds_yes": 1.9,
-      "odds_no": 1.87
-     },
-     {
-      "line": 7.5,
-      "fair": 45.3,
-      "bid": 42.3,
-      "ask": 48.3,
-      "odds_yes": 2.07,
-      "odds_no": 1.73
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 53.8,
-      "bid": 50.8,
-      "ask": 56.8,
-      "odds_yes": 1.76,
-      "odds_no": 2.03
-     },
-     {
-      "line": 2.5,
-      "fair": 22.8,
-      "bid": 19.8,
-      "ask": 25.8,
-      "odds_yes": 3.88,
-      "odds_no": 1.25
-     }
-    ]
-   },
-   "expected_games_missed": 10.1
-  },
-  {
-   "id": 1630170,
-   "name": "Devin Vassell",
-   "team": "San Antonio Spurs",
-   "games_left": 47,
-   "risk_7d": 14.0,
-   "injured_7d": {
-    "fair": 14.0,
-    "bid": 12.0,
-    "ask": 16.0,
-    "odds": 6.25
-   },
-   "games_missed": {
-    "main": 5.5,
-    "lines": [
-     {
-      "line": 4.5,
-      "fair": 57.3,
-      "bid": 54.3,
-      "ask": 60.3,
-      "odds_yes": 1.66,
-      "odds_no": 2.19
-     },
-     {
-      "line": 5.5,
-      "fair": 51.9,
-      "bid": 48.9,
-      "ask": 54.9,
-      "odds_yes": 1.82,
-      "odds_no": 1.96
-     },
-     {
-      "line": 6.5,
-      "fair": 47.5,
-      "bid": 44.5,
-      "ask": 50.5,
+      "fair": 47.4,
+      "bid": 44.4,
+      "ask": 50.4,
       "odds_yes": 1.98,
       "odds_no": 1.8
      }
@@ -692,23 +594,143 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 50.5,
-      "bid": 47.5,
-      "ask": 53.5,
-      "odds_yes": 1.87,
-      "odds_no": 1.91
+      "fair": 56.3,
+      "bid": 53.3,
+      "ask": 59.3,
+      "odds_yes": 1.69,
+      "odds_no": 2.14
      },
      {
       "line": 2.5,
-      "fair": 20.8,
-      "bid": 17.8,
-      "ask": 23.8,
-      "odds_yes": 4.2,
+      "fair": 23.6,
+      "bid": 20.6,
+      "ask": 26.6,
+      "odds_yes": 3.76,
+      "odds_no": 1.26
+     }
+    ]
+   },
+   "expected_games_missed": 10.5
+  },
+  {
+   "id": 1630170,
+   "name": "Devin Vassell",
+   "team": "San Antonio Spurs",
+   "games_left": 46,
+   "risk_7d": 13.8,
+   "injured_7d": {
+    "fair": 13.8,
+    "bid": 11.8,
+    "ask": 15.8,
+    "odds": 6.33
+   },
+   "games_missed": {
+    "main": 5.5,
+    "lines": [
+     {
+      "line": 4.5,
+      "fair": 55.4,
+      "bid": 52.4,
+      "ask": 58.4,
+      "odds_yes": 1.71,
+      "odds_no": 2.1
+     },
+     {
+      "line": 5.5,
+      "fair": 49.4,
+      "bid": 46.4,
+      "ask": 52.4,
+      "odds_yes": 1.91,
+      "odds_no": 1.87
+     },
+     {
+      "line": 6.5,
+      "fair": 45.9,
+      "bid": 42.9,
+      "ask": 48.9,
+      "odds_yes": 2.04,
+      "odds_no": 1.75
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 49.0,
+      "bid": 46.0,
+      "ask": 52.0,
+      "odds_yes": 1.92,
+      "odds_no": 1.85
+     }
+    ]
+   },
+   "expected_games_missed": 9.0
+  },
+  {
+   "id": 1630530,
+   "name": "Trey Murphy III",
+   "team": "Brooklyn Nets",
+   "games_left": 48,
+   "risk_7d": 13.8,
+   "injured_7d": {
+    "fair": 13.8,
+    "bid": 11.8,
+    "ask": 15.8,
+    "odds": 6.33
+   },
+   "games_missed": {
+    "main": 6.5,
+    "lines": [
+     {
+      "line": 5.5,
+      "fair": 52.4,
+      "bid": 49.4,
+      "ask": 55.4,
+      "odds_yes": 1.8,
+      "odds_no": 1.98
+     },
+     {
+      "line": 6.5,
+      "fair": 48.1,
+      "bid": 45.1,
+      "ask": 51.1,
+      "odds_yes": 1.96,
+      "odds_no": 1.82
+     },
+     {
+      "line": 7.5,
+      "fair": 43.9,
+      "bid": 40.9,
+      "ask": 46.9,
+      "odds_yes": 2.13,
+      "odds_no": 1.69
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 50.9,
+      "bid": 47.9,
+      "ask": 53.9,
+      "odds_yes": 1.86,
+      "odds_no": 1.92
+     },
+     {
+      "line": 2.5,
+      "fair": 20.7,
+      "bid": 17.7,
+      "ask": 23.7,
+      "odds_yes": 4.22,
       "odds_no": 1.22
      }
     ]
    },
-   "expected_games_missed": 9.5
+   "expected_games_missed": 9.7
   },
   {
    "id": 203076,
@@ -727,27 +749,27 @@
     "lines": [
      {
       "line": 4.5,
-      "fair": 55.5,
-      "bid": 52.5,
-      "ask": 58.5,
-      "odds_yes": 1.71,
-      "odds_no": 2.11
+      "fair": 55.2,
+      "bid": 52.2,
+      "ask": 58.2,
+      "odds_yes": 1.72,
+      "odds_no": 2.09
      },
      {
       "line": 5.5,
-      "fair": 50.9,
-      "bid": 47.9,
-      "ask": 53.9,
-      "odds_yes": 1.85,
-      "odds_no": 1.92
+      "fair": 49.9,
+      "bid": 46.9,
+      "ask": 52.9,
+      "odds_yes": 1.89,
+      "odds_no": 1.88
      },
      {
       "line": 6.5,
-      "fair": 46.6,
-      "bid": 43.6,
-      "ask": 49.6,
-      "odds_yes": 2.02,
-      "odds_no": 1.77
+      "fair": 45.4,
+      "bid": 42.4,
+      "ask": 48.4,
+      "odds_yes": 2.06,
+      "odds_no": 1.74
      }
     ]
    },
@@ -756,155 +778,74 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 49.2,
-      "bid": 46.2,
-      "ask": 52.2,
-      "odds_yes": 1.92,
-      "odds_no": 1.86
-     }
-    ]
-   },
-   "expected_games_missed": 9.3
-  },
-  {
-   "id": 1630174,
-   "name": "Aaron Nesmith",
-   "team": "Indiana Pacers",
-   "games_left": 49,
-   "risk_7d": 13.5,
-   "injured_7d": {
-    "fair": 13.5,
-    "bid": 11.5,
-    "ask": 15.5,
-    "odds": 6.45
-   },
-   "games_missed": {
-    "main": null,
-    "lines": []
-   },
-   "new_injuries": {
-    "main": null,
-    "lines": []
-   },
-   "expected_games_missed": null
-  },
-  {
-   "id": 1628983,
-   "name": "Shai Gilgeous-Alexander",
-   "team": "Oklahoma City Thunder",
-   "games_left": 51,
-   "risk_7d": 13.2,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 5.5,
-    "lines": [
-     {
-      "line": 4.5,
-      "fair": 56.7,
-      "bid": 53.7,
-      "ask": 59.7,
-      "odds_yes": 1.68,
-      "odds_no": 2.16
-     },
-     {
-      "line": 5.5,
-      "fair": 50.9,
-      "bid": 47.9,
-      "ask": 53.9,
-      "odds_yes": 1.86,
-      "odds_no": 1.92
-     },
-     {
-      "line": 6.5,
-      "fair": 47.0,
-      "bid": 44.0,
-      "ask": 50.0,
-      "odds_yes": 2.0,
-      "odds_no": 1.78
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 51.5,
-      "bid": 48.5,
-      "ask": 54.5,
-      "odds_yes": 1.83,
-      "odds_no": 1.94
+      "fair": 50.2,
+      "bid": 47.2,
+      "ask": 53.2,
+      "odds_yes": 1.88,
+      "odds_no": 1.89
      },
      {
       "line": 2.5,
-      "fair": 21.8,
-      "bid": 18.8,
-      "ask": 24.8,
-      "odds_yes": 4.03,
-      "odds_no": 1.23
-     }
-    ]
-   },
-   "expected_games_missed": 9.5
-  },
-  {
-   "id": 203897,
-   "name": "Zach LaVine",
-   "team": "Sacramento Kings",
-   "games_left": 51,
-   "risk_7d": 12.9,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 5.5,
-    "lines": [
-     {
-      "line": 4.5,
-      "fair": 56.4,
-      "bid": 53.4,
-      "ask": 59.4,
-      "odds_yes": 1.68,
-      "odds_no": 2.15
-     },
-     {
-      "line": 5.5,
-      "fair": 51.4,
-      "bid": 48.4,
-      "ask": 54.4,
-      "odds_yes": 1.84,
-      "odds_no": 1.94
-     },
-     {
-      "line": 6.5,
-      "fair": 47.6,
-      "bid": 44.6,
-      "ask": 50.6,
-      "odds_yes": 1.98,
-      "odds_no": 1.8
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 51.1,
-      "bid": 48.1,
-      "ask": 54.1,
-      "odds_yes": 1.85,
-      "odds_no": 1.93
-     },
-     {
-      "line": 2.5,
-      "fair": 20.5,
-      "bid": 17.5,
-      "ask": 23.5,
-      "odds_yes": 4.25,
+      "fair": 20.1,
+      "bid": 17.1,
+      "ask": 23.1,
+      "odds_yes": 4.33,
       "odds_no": 1.21
      }
     ]
    },
-   "expected_games_missed": 9.7
+   "expected_games_missed": 9.1
+  },
+  {
+   "id": 1627742,
+   "name": "Brandon Ingram",
+   "team": "LA Clippers",
+   "games_left": 49,
+   "risk_7d": 12.6,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 5.5,
+    "lines": [
+     {
+      "line": 4.5,
+      "fair": 53.7,
+      "bid": 50.7,
+      "ask": 56.7,
+      "odds_yes": 1.76,
+      "odds_no": 2.03
+     },
+     {
+      "line": 5.5,
+      "fair": 48.8,
+      "bid": 45.8,
+      "ask": 51.8,
+      "odds_yes": 1.93,
+      "odds_no": 1.84
+     },
+     {
+      "line": 6.5,
+      "fair": 44.2,
+      "bid": 41.2,
+      "ask": 47.2,
+      "odds_yes": 2.12,
+      "odds_no": 1.7
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 47.3,
+      "bid": 44.3,
+      "ask": 50.3,
+      "odds_yes": 1.99,
+      "odds_no": 1.79
+     }
+    ]
+   },
+   "expected_games_missed": 8.9
   },
   {
    "id": 1629628,
@@ -918,19 +859,19 @@
     "lines": [
      {
       "line": 4.5,
-      "fair": 54.2,
-      "bid": 51.2,
-      "ask": 57.2,
-      "odds_yes": 1.75,
-      "odds_no": 2.05
+      "fair": 53.4,
+      "bid": 50.4,
+      "ask": 56.4,
+      "odds_yes": 1.77,
+      "odds_no": 2.02
      },
      {
       "line": 5.5,
-      "fair": 49.0,
-      "bid": 46.0,
-      "ask": 52.0,
-      "odds_yes": 1.92,
-      "odds_no": 1.85
+      "fair": 48.7,
+      "bid": 45.7,
+      "ask": 51.7,
+      "odds_yes": 1.94,
+      "odds_no": 1.84
      },
      {
       "line": 6.5,
@@ -938,7 +879,7 @@
       "bid": 41.7,
       "ask": 47.7,
       "odds_yes": 2.1,
-      "odds_no": 1.71
+      "odds_no": 1.72
      }
     ]
    },
@@ -947,41 +888,41 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 47.5,
-      "bid": 44.5,
-      "ask": 50.5,
-      "odds_yes": 1.98,
-      "odds_no": 1.8
+      "fair": 48.7,
+      "bid": 45.7,
+      "ask": 51.7,
+      "odds_yes": 1.93,
+      "odds_no": 1.84
      }
     ]
    },
-   "expected_games_missed": 9.1
+   "expected_games_missed": 9.2
   },
   {
-   "id": 1626164,
-   "name": "Devin Booker",
-   "team": "Phoenix Suns",
-   "games_left": 50,
-   "risk_7d": 12.3,
+   "id": 1629614,
+   "name": "Andrew Nembhard",
+   "team": "Indiana Pacers",
+   "games_left": 48,
+   "risk_7d": 12.4,
    "injured_7d": null,
    "games_missed": {
     "main": 5.5,
     "lines": [
      {
       "line": 4.5,
-      "fair": 53.1,
-      "bid": 50.1,
-      "ask": 56.1,
+      "fair": 53.3,
+      "bid": 50.3,
+      "ask": 56.3,
       "odds_yes": 1.78,
-      "odds_no": 2.0
+      "odds_no": 2.01
      },
      {
       "line": 5.5,
-      "fair": 48.0,
-      "bid": 45.0,
-      "ask": 51.0,
-      "odds_yes": 1.96,
-      "odds_no": 1.82
+      "fair": 48.6,
+      "bid": 45.6,
+      "ask": 51.6,
+      "odds_yes": 1.94,
+      "odds_no": 1.84
      },
      {
       "line": 6.5,
@@ -998,33 +939,84 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 46.3,
-      "bid": 43.3,
-      "ask": 49.3,
-      "odds_yes": 2.03,
-      "odds_no": 1.76
+      "fair": 44.4,
+      "bid": 41.4,
+      "ask": 47.4,
+      "odds_yes": 2.11,
+      "odds_no": 1.71
      }
     ]
    },
-   "expected_games_missed": 9.0
+   "expected_games_missed": 8.9
   },
   {
-   "id": 1628404,
-   "name": "Josh Hart",
-   "team": "New York Knicks",
-   "games_left": 49,
-   "risk_7d": 12.1,
+   "id": 203897,
+   "name": "Zach LaVine",
+   "team": "Sacramento Kings",
+   "games_left": 50,
+   "risk_7d": 12.2,
    "injured_7d": null,
    "games_missed": {
     "main": 4.5,
     "lines": [
      {
       "line": 3.5,
-      "fair": 58.0,
-      "bid": 55.0,
-      "ask": 61.0,
+      "fair": 58.3,
+      "bid": 55.3,
+      "ask": 61.3,
+      "odds_yes": 1.63,
+      "odds_no": 2.24
+     },
+     {
+      "line": 4.5,
+      "fair": 52.5,
+      "bid": 49.5,
+      "ask": 55.5,
+      "odds_yes": 1.8,
+      "odds_no": 1.98
+     },
+     {
+      "line": 5.5,
+      "fair": 46.9,
+      "bid": 43.9,
+      "ask": 49.9,
+      "odds_yes": 2.0,
+      "odds_no": 1.78
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 46.1,
+      "bid": 43.1,
+      "ask": 49.1,
+      "odds_yes": 2.04,
+      "odds_no": 1.76
+     }
+    ]
+   },
+   "expected_games_missed": 8.8
+  },
+  {
+   "id": 1630596,
+   "name": "Evan Mobley",
+   "team": "Cleveland Cavaliers",
+   "games_left": 49,
+   "risk_7d": 12.0,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 4.5,
+    "lines": [
+     {
+      "line": 3.5,
+      "fair": 58.1,
+      "bid": 55.1,
+      "ask": 61.1,
       "odds_yes": 1.64,
-      "odds_no": 2.22
+      "odds_no": 2.23
      },
      {
       "line": 4.5,
@@ -1036,419 +1028,11 @@
      },
      {
       "line": 5.5,
-      "fair": 47.1,
-      "bid": 44.1,
-      "ask": 50.1,
+      "fair": 47.3,
+      "bid": 44.3,
+      "ask": 50.3,
       "odds_yes": 1.99,
       "odds_no": 1.79
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 44.7,
-      "bid": 41.7,
-      "ask": 47.7,
-      "odds_yes": 2.1,
-      "odds_no": 1.71
-     }
-    ]
-   },
-   "expected_games_missed": 8.6
-  },
-  {
-   "id": 1629614,
-   "name": "Andrew Nembhard",
-   "team": "Indiana Pacers",
-   "games_left": 49,
-   "risk_7d": 11.9,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 58.0,
-      "bid": 55.0,
-      "ask": 61.0,
-      "odds_yes": 1.64,
-      "odds_no": 2.22
-     },
-     {
-      "line": 4.5,
-      "fair": 51.8,
-      "bid": 48.8,
-      "ask": 54.8,
-      "odds_yes": 1.82,
-      "odds_no": 1.95
-     },
-     {
-      "line": 5.5,
-      "fair": 47.6,
-      "bid": 44.6,
-      "ask": 50.6,
-      "odds_yes": 1.98,
-      "odds_no": 1.81
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 45.5,
-      "bid": 42.5,
-      "ask": 48.5,
-      "odds_yes": 2.06,
-      "odds_no": 1.74
-     }
-    ]
-   },
-   "expected_games_missed": 8.8
-  },
-  {
-   "id": 1627742,
-   "name": "Brandon Ingram",
-   "team": "LA Clippers",
-   "games_left": 50,
-   "risk_7d": 11.7,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 56.4,
-      "bid": 53.4,
-      "ask": 59.4,
-      "odds_yes": 1.68,
-      "odds_no": 2.15
-     },
-     {
-      "line": 4.5,
-      "fair": 50.8,
-      "bid": 47.8,
-      "ask": 53.8,
-      "odds_yes": 1.86,
-      "odds_no": 1.92
-     },
-     {
-      "line": 5.5,
-      "fair": 46.1,
-      "bid": 43.1,
-      "ask": 49.1,
-      "odds_yes": 2.04,
-      "odds_no": 1.76
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 46.0,
-      "bid": 43.0,
-      "ask": 49.0,
-      "odds_yes": 2.04,
-      "odds_no": 1.76
-     }
-    ]
-   },
-   "expected_games_missed": 8.5
-  },
-  {
-   "id": 1630596,
-   "name": "Evan Mobley",
-   "team": "Cleveland Cavaliers",
-   "games_left": 50,
-   "risk_7d": 11.5,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 5.5,
-    "lines": [
-     {
-      "line": 4.5,
-      "fair": 52.6,
-      "bid": 49.6,
-      "ask": 55.6,
-      "odds_yes": 1.8,
-      "odds_no": 1.98
-     },
-     {
-      "line": 5.5,
-      "fair": 47.9,
-      "bid": 44.9,
-      "ask": 50.9,
-      "odds_yes": 1.97,
-      "odds_no": 1.81
-     },
-     {
-      "line": 6.5,
-      "fair": 43.5,
-      "bid": 40.5,
-      "ask": 46.5,
-      "odds_yes": 2.15,
-      "odds_no": 1.68
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 45.1,
-      "bid": 42.1,
-      "ask": 48.1,
-      "odds_yes": 2.08,
-      "odds_no": 1.73
-     }
-    ]
-   },
-   "expected_games_missed": 8.8
-  },
-  {
-   "id": 1628401,
-   "name": "Derrick White",
-   "team": "Boston Celtics",
-   "games_left": 49,
-   "risk_7d": 11.3,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 54.7,
-      "bid": 51.7,
-      "ask": 57.7,
-      "odds_yes": 1.73,
-      "odds_no": 2.07
-     },
-     {
-      "line": 4.5,
-      "fair": 49.1,
-      "bid": 46.1,
-      "ask": 52.1,
-      "odds_yes": 1.92,
-      "odds_no": 1.85
-     },
-     {
-      "line": 5.5,
-      "fair": 44.6,
-      "bid": 41.6,
-      "ask": 47.6,
-      "odds_yes": 2.1,
-      "odds_no": 1.71
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 41.6,
-      "bid": 38.6,
-      "ask": 44.6,
-      "odds_yes": 2.24,
-      "odds_no": 1.63
-     }
-    ]
-   },
-   "expected_games_missed": 8.3
-  },
-  {
-   "id": 1628378,
-   "name": "Donovan Mitchell",
-   "team": "Cleveland Cavaliers",
-   "games_left": 50,
-   "risk_7d": 11.1,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 55.5,
-      "bid": 52.5,
-      "ask": 58.5,
-      "odds_yes": 1.71,
-      "odds_no": 2.11
-     },
-     {
-      "line": 4.5,
-      "fair": 50.0,
-      "bid": 47.0,
-      "ask": 53.0,
-      "odds_yes": 1.89,
-      "odds_no": 1.89
-     },
-     {
-      "line": 5.5,
-      "fair": 45.6,
-      "bid": 42.6,
-      "ask": 48.6,
-      "odds_yes": 2.06,
-      "odds_no": 1.74
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 42.7,
-      "bid": 39.7,
-      "ask": 45.7,
-      "odds_yes": 2.19,
-      "odds_no": 1.66
-     }
-    ]
-   },
-   "expected_games_missed": 8.3
-  },
-  {
-   "id": 1628369,
-   "name": "Jayson Tatum",
-   "team": "Boston Celtics",
-   "games_left": 49,
-   "risk_7d": 11.1,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 54.2,
-      "bid": 51.2,
-      "ask": 57.2,
-      "odds_yes": 1.75,
-      "odds_no": 2.05
-     },
-     {
-      "line": 4.5,
-      "fair": 49.0,
-      "bid": 46.0,
-      "ask": 52.0,
-      "odds_yes": 1.92,
-      "odds_no": 1.85
-     },
-     {
-      "line": 5.5,
-      "fair": 44.3,
-      "bid": 41.3,
-      "ask": 47.3,
-      "odds_yes": 2.12,
-      "odds_no": 1.7
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 41.7,
-      "bid": 38.7,
-      "ask": 44.7,
-      "odds_yes": 2.24,
-      "odds_no": 1.63
-     }
-    ]
-   },
-   "expected_games_missed": 8.2
-  },
-  {
-   "id": 1641710,
-   "name": "Anthony Black",
-   "team": "Orlando Magic",
-   "games_left": 50,
-   "risk_7d": 10.9,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 54.1,
-      "bid": 51.1,
-      "ask": 57.1,
-      "odds_yes": 1.75,
-      "odds_no": 2.05
-     },
-     {
-      "line": 4.5,
-      "fair": 48.5,
-      "bid": 45.5,
-      "ask": 51.5,
-      "odds_yes": 1.94,
-      "odds_no": 1.84
-     },
-     {
-      "line": 5.5,
-      "fair": 44.0,
-      "bid": 41.0,
-      "ask": 47.0,
-      "odds_yes": 2.13,
-      "odds_no": 1.7
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 42.2,
-      "bid": 39.2,
-      "ask": 45.2,
-      "odds_yes": 2.21,
-      "odds_no": 1.64
-     }
-    ]
-   },
-   "expected_games_missed": 8.2
-  },
-  {
-   "id": 1642843,
-   "name": "Cooper Flagg",
-   "team": "Dallas Mavericks",
-   "games_left": 52,
-   "risk_7d": 10.8,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 4.5,
-    "lines": [
-     {
-      "line": 3.5,
-      "fair": 54.9,
-      "bid": 51.9,
-      "ask": 57.9,
-      "odds_yes": 1.73,
-      "odds_no": 2.08
-     },
-     {
-      "line": 4.5,
-      "fair": 49.4,
-      "bid": 46.4,
-      "ask": 52.4,
-      "odds_yes": 1.91,
-      "odds_no": 1.87
-     },
-     {
-      "line": 5.5,
-      "fair": 44.7,
-      "bid": 41.7,
-      "ask": 47.7,
-      "odds_yes": 2.1,
-      "odds_no": 1.72
      }
     ]
    },
@@ -1465,41 +1049,194 @@
      }
     ]
    },
-   "expected_games_missed": 8.4
+   "expected_games_missed": 8.6
   },
   {
-   "id": 202331,
-   "name": "Paul George",
-   "team": "Boston Celtics",
+   "id": 1628378,
+   "name": "Donovan Mitchell",
+   "team": "Cleveland Cavaliers",
    "games_left": 49,
-   "risk_7d": 10.6,
+   "risk_7d": 11.7,
    "injured_7d": null,
    "games_missed": {
-    "main": 3.5,
+    "main": 4.5,
     "lines": [
      {
-      "line": 2.5,
-      "fair": 57.4,
-      "bid": 54.4,
-      "ask": 60.4,
-      "odds_yes": 1.66,
-      "odds_no": 2.19
-     },
-     {
       "line": 3.5,
-      "fair": 51.0,
-      "bid": 48.0,
-      "ask": 54.0,
-      "odds_yes": 1.85,
-      "odds_no": 1.92
+      "fair": 56.5,
+      "bid": 53.5,
+      "ask": 59.5,
+      "odds_yes": 1.68,
+      "odds_no": 2.15
      },
      {
       "line": 4.5,
-      "fair": 45.5,
-      "bid": 42.5,
-      "ask": 48.5,
-      "odds_yes": 2.06,
-      "odds_no": 1.74
+      "fair": 51.3,
+      "bid": 48.3,
+      "ask": 54.3,
+      "odds_yes": 1.84,
+      "odds_no": 1.93
+     },
+     {
+      "line": 5.5,
+      "fair": 46.5,
+      "bid": 43.5,
+      "ask": 49.5,
+      "odds_yes": 2.02,
+      "odds_no": 1.77
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 44.4,
+      "bid": 41.4,
+      "ask": 47.4,
+      "odds_yes": 2.11,
+      "odds_no": 1.71
+     }
+    ]
+   },
+   "expected_games_missed": 8.6
+  },
+  {
+   "id": 1628401,
+   "name": "Derrick White",
+   "team": "Boston Celtics",
+   "games_left": 49,
+   "risk_7d": 11.3,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 4.5,
+    "lines": [
+     {
+      "line": 3.5,
+      "fair": 54.4,
+      "bid": 51.4,
+      "ask": 57.4,
+      "odds_yes": 1.74,
+      "odds_no": 2.06
+     },
+     {
+      "line": 4.5,
+      "fair": 48.9,
+      "bid": 45.9,
+      "ask": 51.9,
+      "odds_yes": 1.93,
+      "odds_no": 1.85
+     },
+     {
+      "line": 5.5,
+      "fair": 44.0,
+      "bid": 41.0,
+      "ask": 47.0,
+      "odds_yes": 2.13,
+      "odds_no": 1.7
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 41.9,
+      "bid": 38.9,
+      "ask": 44.9,
+      "odds_yes": 2.23,
+      "odds_no": 1.64
+     }
+    ]
+   },
+   "expected_games_missed": 8.2
+  },
+  {
+   "id": 1628369,
+   "name": "Jayson Tatum",
+   "team": "Boston Celtics",
+   "games_left": 49,
+   "risk_7d": 11.0,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 4.5,
+    "lines": [
+     {
+      "line": 3.5,
+      "fair": 54.1,
+      "bid": 51.1,
+      "ask": 57.1,
+      "odds_yes": 1.75,
+      "odds_no": 2.04
+     },
+     {
+      "line": 4.5,
+      "fair": 48.6,
+      "bid": 45.6,
+      "ask": 51.6,
+      "odds_yes": 1.94,
+      "odds_no": 1.84
+     },
+     {
+      "line": 5.5,
+      "fair": 43.6,
+      "bid": 40.6,
+      "ask": 46.6,
+      "odds_yes": 2.14,
+      "odds_no": 1.68
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 41.4,
+      "bid": 38.4,
+      "ask": 44.4,
+      "odds_yes": 2.25,
+      "odds_no": 1.62
+     }
+    ]
+   },
+   "expected_games_missed": 8.2
+  },
+  {
+   "id": 1626164,
+   "name": "Devin Booker",
+   "team": "Phoenix Suns",
+   "games_left": 49,
+   "risk_7d": 10.8,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 4.5,
+    "lines": [
+     {
+      "line": 3.5,
+      "fair": 53.4,
+      "bid": 50.4,
+      "ask": 56.4,
+      "odds_yes": 1.77,
+      "odds_no": 2.02
+     },
+     {
+      "line": 4.5,
+      "fair": 48.0,
+      "bid": 45.0,
+      "ask": 51.0,
+      "odds_yes": 1.96,
+      "odds_no": 1.82
+     },
+     {
+      "line": 5.5,
+      "fair": 43.1,
+      "bid": 40.1,
+      "ask": 46.1,
+      "odds_yes": 2.17,
+      "odds_no": 1.67
      }
     ]
    },
@@ -1508,23 +1245,200 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 77.9,
-      "bid": 74.9,
-      "ask": 80.9,
-      "odds_yes": 1.24,
-      "odds_no": 3.99
+      "fair": 79.2,
+      "bid": 76.2,
+      "ask": 82.2,
+      "odds_yes": 1.22,
+      "odds_no": 4.2
+     },
+     {
+      "line": 1.5,
+      "fair": 39.8,
+      "bid": 36.8,
+      "ask": 42.8,
+      "odds_yes": 2.34,
+      "odds_no": 1.58
+     }
+    ]
+   },
+   "expected_games_missed": 7.9
+  },
+  {
+   "id": 202331,
+   "name": "Paul George",
+   "team": "Boston Celtics",
+   "games_left": 49,
+   "risk_7d": 10.7,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 58.9,
+      "bid": 55.9,
+      "ask": 61.9,
+      "odds_yes": 1.62,
+      "odds_no": 2.27
+     },
+     {
+      "line": 3.5,
+      "fair": 52.1,
+      "bid": 49.1,
+      "ask": 55.1,
+      "odds_yes": 1.82,
+      "odds_no": 1.96
+     },
+     {
+      "line": 4.5,
+      "fair": 46.4,
+      "bid": 43.4,
+      "ask": 49.4,
+      "odds_yes": 2.02,
+      "odds_no": 1.77
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 78.6,
+      "bid": 75.6,
+      "ask": 81.6,
+      "odds_yes": 1.23,
+      "odds_no": 4.1
      },
      {
       "line": 1.5,
       "fair": 39.1,
       "bid": 36.1,
       "ask": 42.1,
-      "odds_yes": 2.38,
-      "odds_no": 1.56
+      "odds_yes": 2.37,
+      "odds_no": 1.57
      }
     ]
    },
-   "expected_games_missed": 7.5
+   "expected_games_missed": 7.8
+  },
+  {
+   "id": 1641710,
+   "name": "Anthony Black",
+   "team": "Orlando Magic",
+   "games_left": 49,
+   "risk_7d": 10.7,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 4.5,
+    "lines": [
+     {
+      "line": 3.5,
+      "fair": 53.6,
+      "bid": 50.6,
+      "ask": 56.6,
+      "odds_yes": 1.77,
+      "odds_no": 2.03
+     },
+     {
+      "line": 4.5,
+      "fair": 47.8,
+      "bid": 44.8,
+      "ask": 50.8,
+      "odds_yes": 1.97,
+      "odds_no": 1.81
+     },
+     {
+      "line": 5.5,
+      "fair": 42.8,
+      "bid": 39.8,
+      "ask": 45.8,
+      "odds_yes": 2.18,
+      "odds_no": 1.66
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 79.7,
+      "bid": 76.7,
+      "ask": 82.7,
+      "odds_yes": 1.21,
+      "odds_no": 4.28
+     },
+     {
+      "line": 1.5,
+      "fair": 40.4,
+      "bid": 37.4,
+      "ask": 43.4,
+      "odds_yes": 2.31,
+      "odds_no": 1.6
+     }
+    ]
+   },
+   "expected_games_missed": 7.8
+  },
+  {
+   "id": 1628404,
+   "name": "Josh Hart",
+   "team": "New York Knicks",
+   "games_left": 48,
+   "risk_7d": 10.6,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 58.9,
+      "bid": 55.9,
+      "ask": 61.9,
+      "odds_yes": 1.62,
+      "odds_no": 2.27
+     },
+     {
+      "line": 3.5,
+      "fair": 51.8,
+      "bid": 48.8,
+      "ask": 54.8,
+      "odds_yes": 1.82,
+      "odds_no": 1.95
+     },
+     {
+      "line": 4.5,
+      "fair": 46.6,
+      "bid": 43.6,
+      "ask": 49.6,
+      "odds_yes": 2.02,
+      "odds_no": 1.77
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 78.6,
+      "bid": 75.6,
+      "ask": 81.6,
+      "odds_yes": 1.23,
+      "odds_no": 4.1
+     },
+     {
+      "line": 1.5,
+      "fair": 38.3,
+      "bid": 35.3,
+      "ask": 41.3,
+      "odds_yes": 2.42,
+      "odds_no": 1.55
+     }
+    ]
+   },
+   "expected_games_missed": 7.9
   },
   {
    "id": 1630193,
@@ -1538,27 +1452,27 @@
     "lines": [
      {
       "line": 2.5,
-      "fair": 58.2,
-      "bid": 55.2,
-      "ask": 61.2,
-      "odds_yes": 1.64,
-      "odds_no": 2.23
+      "fair": 59.9,
+      "bid": 56.9,
+      "ask": 62.9,
+      "odds_yes": 1.59,
+      "odds_no": 2.32
      },
      {
       "line": 3.5,
-      "fair": 51.8,
-      "bid": 48.8,
-      "ask": 54.8,
-      "odds_yes": 1.82,
-      "odds_no": 1.95
+      "fair": 52.4,
+      "bid": 49.4,
+      "ask": 55.4,
+      "odds_yes": 1.81,
+      "odds_no": 1.98
      },
      {
       "line": 4.5,
-      "fair": 46.3,
-      "bid": 43.3,
-      "ask": 49.3,
-      "odds_yes": 2.03,
-      "odds_no": 1.76
+      "fair": 46.6,
+      "bid": 43.6,
+      "ask": 49.6,
+      "odds_yes": 2.02,
+      "odds_no": 1.77
      }
     ]
    },
@@ -1567,29 +1481,29 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 79.0,
-      "bid": 76.0,
-      "ask": 82.0,
-      "odds_yes": 1.22,
-      "odds_no": 4.17
+      "fair": 79.8,
+      "bid": 76.8,
+      "ask": 82.8,
+      "odds_yes": 1.21,
+      "odds_no": 4.3
      },
      {
       "line": 1.5,
-      "fair": 38.8,
-      "bid": 35.8,
-      "ask": 41.8,
-      "odds_yes": 2.39,
-      "odds_no": 1.56
+      "fair": 38.6,
+      "bid": 35.6,
+      "ask": 41.6,
+      "odds_yes": 2.4,
+      "odds_no": 1.55
      }
     ]
    },
-   "expected_games_missed": 7.7
+   "expected_games_missed": 8.0
   },
   {
-   "id": 201142,
-   "name": "Kevin Durant",
-   "team": "Houston Rockets",
-   "games_left": 49,
+   "id": 1629027,
+   "name": "Trae Young",
+   "team": "Washington Wizards",
+   "games_left": 48,
    "risk_7d": 10.2,
    "injured_7d": null,
    "games_missed": {
@@ -1597,27 +1511,145 @@
     "lines": [
      {
       "line": 2.5,
-      "fair": 58.1,
-      "bid": 55.1,
-      "ask": 61.1,
-      "odds_yes": 1.64,
-      "odds_no": 2.23
+      "fair": 56.3,
+      "bid": 53.3,
+      "ask": 59.3,
+      "odds_yes": 1.69,
+      "odds_no": 2.14
      },
      {
       "line": 3.5,
-      "fair": 50.8,
-      "bid": 47.8,
-      "ask": 53.8,
-      "odds_yes": 1.86,
-      "odds_no": 1.91
+      "fair": 49.9,
+      "bid": 46.9,
+      "ask": 52.9,
+      "odds_yes": 1.89,
+      "odds_no": 1.88
      },
      {
       "line": 4.5,
-      "fair": 45.4,
-      "bid": 42.4,
-      "ask": 48.4,
-      "odds_yes": 2.07,
-      "odds_no": 1.74
+      "fair": 44.6,
+      "bid": 41.6,
+      "ask": 47.6,
+      "odds_yes": 2.1,
+      "odds_no": 1.71
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 77.2,
+      "bid": 74.2,
+      "ask": 80.2,
+      "odds_yes": 1.25,
+      "odds_no": 3.88
+     },
+     {
+      "line": 1.5,
+      "fair": 35.9,
+      "bid": 32.9,
+      "ask": 38.9,
+      "odds_yes": 2.57,
+      "odds_no": 1.49
+     }
+    ]
+   },
+   "expected_games_missed": 7.1
+  },
+  {
+   "id": 201142,
+   "name": "Kevin Durant",
+   "team": "Houston Rockets",
+   "games_left": 49,
+   "risk_7d": 10.1,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 55.5,
+      "bid": 52.5,
+      "ask": 58.5,
+      "odds_yes": 1.71,
+      "odds_no": 2.1
+     },
+     {
+      "line": 3.5,
+      "fair": 48.7,
+      "bid": 45.7,
+      "ask": 51.7,
+      "odds_yes": 1.93,
+      "odds_no": 1.84
+     },
+     {
+      "line": 4.5,
+      "fair": 43.3,
+      "bid": 40.3,
+      "ask": 46.3,
+      "odds_yes": 2.16,
+      "odds_no": 1.68
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 76.7,
+      "bid": 73.7,
+      "ask": 79.7,
+      "odds_yes": 1.25,
+      "odds_no": 3.81
+     },
+     {
+      "line": 1.5,
+      "fair": 35.6,
+      "bid": 32.6,
+      "ask": 38.6,
+      "odds_yes": 2.59,
+      "odds_no": 1.48
+     }
+    ]
+   },
+   "expected_games_missed": 7.2
+  },
+  {
+   "id": 1627750,
+   "name": "Jamal Murray",
+   "team": "Denver Nuggets",
+   "games_left": 50,
+   "risk_7d": 10.1,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 57.0,
+      "bid": 54.0,
+      "ask": 60.0,
+      "odds_yes": 1.67,
+      "odds_no": 2.18
+     },
+     {
+      "line": 3.5,
+      "fair": 50.4,
+      "bid": 47.4,
+      "ask": 53.4,
+      "odds_yes": 1.87,
+      "odds_no": 1.9
+     },
+     {
+      "line": 4.5,
+      "fair": 44.9,
+      "bid": 41.9,
+      "ask": 47.9,
+      "odds_yes": 2.09,
+      "odds_no": 1.72
      }
     ]
    },
@@ -1634,108 +1666,49 @@
      },
      {
       "line": 1.5,
-      "fair": 37.0,
-      "bid": 34.0,
-      "ask": 40.0,
-      "odds_yes": 2.5,
-      "odds_no": 1.52
+      "fair": 36.9,
+      "bid": 33.9,
+      "ask": 39.9,
+      "odds_yes": 2.51,
+      "odds_no": 1.51
      }
     ]
    },
    "expected_games_missed": 7.5
   },
   {
-   "id": 1629027,
-   "name": "Trae Young",
-   "team": "Washington Wizards",
-   "games_left": 48,
-   "risk_7d": 10.2,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 3.5,
-    "lines": [
-     {
-      "line": 2.5,
-      "fair": 56.6,
-      "bid": 53.6,
-      "ask": 59.6,
-      "odds_yes": 1.68,
-      "odds_no": 2.16
-     },
-     {
-      "line": 3.5,
-      "fair": 49.6,
-      "bid": 46.6,
-      "ask": 52.6,
-      "odds_yes": 1.9,
-      "odds_no": 1.87
-     },
-     {
-      "line": 4.5,
-      "fair": 43.6,
-      "bid": 40.6,
-      "ask": 46.6,
-      "odds_yes": 2.15,
-      "odds_no": 1.68
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 76.3,
-      "bid": 73.3,
-      "ask": 79.3,
-      "odds_yes": 1.26,
-      "odds_no": 3.74
-     },
-     {
-      "line": 1.5,
-      "fair": 36.2,
-      "bid": 33.2,
-      "ask": 39.2,
-      "odds_yes": 2.55,
-      "odds_no": 1.5
-     }
-    ]
-   },
-   "expected_games_missed": 7.4
-  },
-  {
    "id": 1630168,
    "name": "Onyeka Okongwu",
    "team": "Atlanta Hawks",
-   "games_left": 51,
-   "risk_7d": 9.8,
+   "games_left": 50,
+   "risk_7d": 10.0,
    "injured_7d": null,
    "games_missed": {
     "main": 3.5,
     "lines": [
      {
       "line": 2.5,
-      "fair": 57.7,
-      "bid": 54.7,
-      "ask": 60.7,
-      "odds_yes": 1.65,
-      "odds_no": 2.21
+      "fair": 58.8,
+      "bid": 55.8,
+      "ask": 61.8,
+      "odds_yes": 1.62,
+      "odds_no": 2.26
      },
      {
       "line": 3.5,
-      "fair": 50.2,
-      "bid": 47.2,
-      "ask": 53.2,
-      "odds_yes": 1.88,
-      "odds_no": 1.9
+      "fair": 51.6,
+      "bid": 48.6,
+      "ask": 54.6,
+      "odds_yes": 1.83,
+      "odds_no": 1.94
      },
      {
       "line": 4.5,
-      "fair": 45.0,
-      "bid": 42.0,
-      "ask": 48.0,
-      "odds_yes": 2.08,
-      "odds_no": 1.72
+      "fair": 45.6,
+      "bid": 42.6,
+      "ask": 48.6,
+      "odds_yes": 2.06,
+      "odds_no": 1.74
      }
     ]
    },
@@ -1744,88 +1717,29 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 79.1,
-      "bid": 76.1,
-      "ask": 82.1,
-      "odds_yes": 1.22,
-      "odds_no": 4.18
+      "fair": 77.9,
+      "bid": 74.9,
+      "ask": 80.9,
+      "odds_yes": 1.24,
+      "odds_no": 3.98
      },
      {
       "line": 1.5,
-      "fair": 37.8,
-      "bid": 34.8,
-      "ask": 40.8,
-      "odds_yes": 2.45,
-      "odds_no": 1.53
+      "fair": 38.2,
+      "bid": 35.2,
+      "ask": 41.2,
+      "odds_yes": 2.43,
+      "odds_no": 1.54
      }
     ]
    },
    "expected_games_missed": 7.6
   },
   {
-   "id": 1641706,
-   "name": "Brandon Miller",
-   "team": "Charlotte Hornets",
-   "games_left": 50,
-   "risk_7d": 9.7,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 3.5,
-    "lines": [
-     {
-      "line": 2.5,
-      "fair": 56.2,
-      "bid": 53.2,
-      "ask": 59.2,
-      "odds_yes": 1.69,
-      "odds_no": 2.14
-     },
-     {
-      "line": 3.5,
-      "fair": 49.0,
-      "bid": 46.0,
-      "ask": 52.0,
-      "odds_yes": 1.92,
-      "odds_no": 1.85
-     },
-     {
-      "line": 4.5,
-      "fair": 44.0,
-      "bid": 41.0,
-      "ask": 47.0,
-      "odds_yes": 2.13,
-      "odds_no": 1.69
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 76.8,
-      "bid": 73.8,
-      "ask": 79.8,
-      "odds_yes": 1.25,
-      "odds_no": 3.82
-     },
-     {
-      "line": 1.5,
-      "fair": 36.4,
-      "bid": 33.4,
-      "ask": 39.4,
-      "odds_yes": 2.54,
-      "odds_no": 1.5
-     }
-    ]
-   },
-   "expected_games_missed": 7.3
-  },
-  {
-   "id": 1630217,
-   "name": "Desmond Bane",
-   "team": "Orlando Magic",
-   "games_left": 50,
+   "id": 1630245,
+   "name": "Ayo Dosunmu",
+   "team": "Minnesota Timberwolves",
+   "games_left": 48,
    "risk_7d": 9.6,
    "injured_7d": null,
    "games_missed": {
@@ -1833,27 +1747,27 @@
     "lines": [
      {
       "line": 2.5,
-      "fair": 55.3,
-      "bid": 52.3,
-      "ask": 58.3,
-      "odds_yes": 1.72,
-      "odds_no": 2.09
+      "fair": 54.4,
+      "bid": 51.4,
+      "ask": 57.4,
+      "odds_yes": 1.74,
+      "odds_no": 2.06
      },
      {
       "line": 3.5,
-      "fair": 48.5,
-      "bid": 45.5,
-      "ask": 51.5,
-      "odds_yes": 1.94,
-      "odds_no": 1.84
+      "fair": 47.9,
+      "bid": 44.9,
+      "ask": 50.9,
+      "odds_yes": 1.97,
+      "odds_no": 1.81
      },
      {
       "line": 4.5,
-      "fair": 43.4,
-      "bid": 40.4,
-      "ask": 46.4,
-      "odds_yes": 2.15,
-      "odds_no": 1.68
+      "fair": 41.7,
+      "bid": 38.7,
+      "ask": 44.7,
+      "odds_yes": 2.24,
+      "odds_no": 1.63
      }
     ]
    },
@@ -1862,23 +1776,82 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 76.0,
-      "bid": 73.0,
-      "ask": 79.0,
-      "odds_yes": 1.27,
-      "odds_no": 3.7
+      "fair": 74.9,
+      "bid": 71.9,
+      "ask": 77.9,
+      "odds_yes": 1.28,
+      "odds_no": 3.56
      },
      {
       "line": 1.5,
-      "fair": 34.9,
-      "bid": 31.9,
-      "ask": 37.9,
-      "odds_yes": 2.64,
-      "odds_no": 1.47
+      "fair": 33.8,
+      "bid": 30.8,
+      "ask": 36.8,
+      "odds_yes": 2.72,
+      "odds_no": 1.45
      }
     ]
    },
-   "expected_games_missed": 7.3
+   "expected_games_missed": 6.8
+  },
+  {
+   "id": 1630559,
+   "name": "Austin Reaves",
+   "team": "Los Angeles Lakers",
+   "games_left": 48,
+   "risk_7d": 9.6,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 54.3,
+      "bid": 51.3,
+      "ask": 57.3,
+      "odds_yes": 1.75,
+      "odds_no": 2.05
+     },
+     {
+      "line": 3.5,
+      "fair": 46.8,
+      "bid": 43.8,
+      "ask": 49.8,
+      "odds_yes": 2.01,
+      "odds_no": 1.78
+     },
+     {
+      "line": 4.5,
+      "fair": 42.0,
+      "bid": 39.0,
+      "ask": 45.0,
+      "odds_yes": 2.22,
+      "odds_no": 1.64
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 75.2,
+      "bid": 72.2,
+      "ask": 78.2,
+      "odds_yes": 1.28,
+      "odds_no": 3.6
+     },
+     {
+      "line": 1.5,
+      "fair": 33.1,
+      "bid": 30.1,
+      "ask": 36.1,
+      "odds_yes": 2.77,
+      "odds_no": 1.43
+     }
+    ]
+   },
+   "expected_games_missed": 6.9
   },
   {
    "id": 1630166,
@@ -1892,27 +1865,27 @@
     "lines": [
      {
       "line": 2.5,
-      "fair": 55.9,
-      "bid": 52.9,
-      "ask": 58.9,
-      "odds_yes": 1.7,
-      "odds_no": 2.12
+      "fair": 54.9,
+      "bid": 51.9,
+      "ask": 57.9,
+      "odds_yes": 1.73,
+      "odds_no": 2.08
      },
      {
       "line": 3.5,
-      "fair": 49.3,
-      "bid": 46.3,
-      "ask": 52.3,
-      "odds_yes": 1.91,
-      "odds_no": 1.86
+      "fair": 47.8,
+      "bid": 44.8,
+      "ask": 50.8,
+      "odds_yes": 1.97,
+      "odds_no": 1.81
      },
      {
       "line": 4.5,
-      "fair": 43.8,
-      "bid": 40.8,
-      "ask": 46.8,
-      "odds_yes": 2.14,
-      "odds_no": 1.69
+      "fair": 42.4,
+      "bid": 39.4,
+      "ask": 45.4,
+      "odds_yes": 2.2,
+      "odds_no": 1.65
      }
     ]
    },
@@ -1921,41 +1894,218 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 75.6,
-      "bid": 72.6,
-      "ask": 78.6,
+      "fair": 75.7,
+      "bid": 72.7,
+      "ask": 78.7,
       "odds_yes": 1.27,
-      "odds_no": 3.65
+      "odds_no": 3.66
      },
      {
       "line": 1.5,
-      "fair": 34.9,
-      "bid": 31.9,
-      "ask": 37.9,
-      "odds_yes": 2.64,
+      "fair": 35.1,
+      "bid": 32.1,
+      "ask": 38.1,
+      "odds_yes": 2.62,
       "odds_no": 1.47
      }
     ]
    },
-   "expected_games_missed": 7.2
+   "expected_games_missed": 7.3
   },
   {
-   "id": 1628973,
-   "name": "Jalen Brunson",
-   "team": "New York Knicks",
+   "id": 1631117,
+   "name": "Walker Kessler",
+   "team": "Los Angeles Lakers",
+   "games_left": 48,
+   "risk_7d": 9.2,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 3.5,
+    "lines": [
+     {
+      "line": 2.5,
+      "fair": 54.2,
+      "bid": 51.2,
+      "ask": 57.2,
+      "odds_yes": 1.75,
+      "odds_no": 2.05
+     },
+     {
+      "line": 3.5,
+      "fair": 46.8,
+      "bid": 43.8,
+      "ask": 49.8,
+      "odds_yes": 2.01,
+      "odds_no": 1.78
+     },
+     {
+      "line": 4.5,
+      "fair": 41.6,
+      "bid": 38.6,
+      "ask": 44.6,
+      "odds_yes": 2.24,
+      "odds_no": 1.63
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 75.0,
+      "bid": 72.0,
+      "ask": 78.0,
+      "odds_yes": 1.28,
+      "odds_no": 3.57
+     },
+     {
+      "line": 1.5,
+      "fair": 32.5,
+      "bid": 29.5,
+      "ask": 35.5,
+      "odds_yes": 2.82,
+      "odds_no": 1.42
+     }
+    ]
+   },
+   "expected_games_missed": 6.9
+  },
+  {
+   "id": 1641706,
+   "name": "Brandon Miller",
+   "team": "Charlotte Hornets",
    "games_left": 49,
-   "risk_7d": 9.3,
+   "risk_7d": 9.1,
    "injured_7d": null,
    "games_missed": {
     "main": 2.5,
     "lines": [
      {
       "line": 1.5,
-      "fair": 61.4,
-      "bid": 58.4,
-      "ask": 64.4,
-      "odds_yes": 1.55,
-      "odds_no": 2.4
+      "fair": 60.4,
+      "bid": 57.4,
+      "ask": 63.4,
+      "odds_yes": 1.58,
+      "odds_no": 2.35
+     },
+     {
+      "line": 2.5,
+      "fair": 52.7,
+      "bid": 49.7,
+      "ask": 55.7,
+      "odds_yes": 1.8,
+      "odds_no": 1.99
+     },
+     {
+      "line": 3.5,
+      "fair": 45.6,
+      "bid": 42.6,
+      "ask": 48.6,
+      "odds_yes": 2.06,
+      "odds_no": 1.74
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 72.5,
+      "bid": 69.5,
+      "ask": 75.5,
+      "odds_yes": 1.32,
+      "odds_no": 3.28
+     },
+     {
+      "line": 1.5,
+      "fair": 31.5,
+      "bid": 28.5,
+      "ask": 34.5,
+      "odds_yes": 2.9,
+      "odds_no": 1.4
+     }
+    ]
+   },
+   "expected_games_missed": 6.7
+  },
+  {
+   "id": 1641764,
+   "name": "Brandin Podziemski",
+   "team": "Golden State Warriors",
+   "games_left": 48,
+   "risk_7d": 9.0,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 60.8,
+      "bid": 57.8,
+      "ask": 63.8,
+      "odds_yes": 1.57,
+      "odds_no": 2.37
+     },
+     {
+      "line": 2.5,
+      "fair": 52.8,
+      "bid": 49.8,
+      "ask": 55.8,
+      "odds_yes": 1.79,
+      "odds_no": 1.99
+     },
+     {
+      "line": 3.5,
+      "fair": 45.4,
+      "bid": 42.4,
+      "ask": 48.4,
+      "odds_yes": 2.07,
+      "odds_no": 1.74
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 73.9,
+      "bid": 70.9,
+      "ask": 76.9,
+      "odds_yes": 1.3,
+      "odds_no": 3.43
+     },
+     {
+      "line": 1.5,
+      "fair": 30.3,
+      "bid": 27.3,
+      "ask": 33.3,
+      "odds_yes": 3.0,
+      "odds_no": 1.38
+     }
+    ]
+   },
+   "expected_games_missed": 6.4
+  },
+  {
+   "id": 1630217,
+   "name": "Desmond Bane",
+   "team": "Orlando Magic",
+   "games_left": 49,
+   "risk_7d": 9.0,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 61.1,
+      "bid": 58.1,
+      "ask": 64.1,
+      "odds_yes": 1.56,
+      "odds_no": 2.39
      },
      {
       "line": 2.5,
@@ -1967,70 +2117,11 @@
      },
      {
       "line": 3.5,
-      "fair": 46.1,
-      "bid": 43.1,
-      "ask": 49.1,
-      "odds_yes": 2.04,
-      "odds_no": 1.76
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 73.4,
-      "bid": 70.4,
-      "ask": 76.4,
-      "odds_yes": 1.31,
-      "odds_no": 3.38
-     },
-     {
-      "line": 1.5,
-      "fair": 32.2,
-      "bid": 29.2,
-      "ask": 35.2,
-      "odds_yes": 2.84,
-      "odds_no": 1.41
-     }
-    ]
-   },
-   "expected_games_missed": 6.6
-  },
-  {
-   "id": 1631117,
-   "name": "Walker Kessler",
-   "team": "Los Angeles Lakers",
-   "games_left": 49,
-   "risk_7d": 9.2,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 3.5,
-    "lines": [
-     {
-      "line": 2.5,
-      "fair": 53.3,
-      "bid": 50.3,
-      "ask": 56.3,
-      "odds_yes": 1.77,
-      "odds_no": 2.01
-     },
-     {
-      "line": 3.5,
-      "fair": 47.1,
-      "bid": 44.1,
-      "ask": 50.1,
-      "odds_yes": 1.99,
-      "odds_no": 1.79
-     },
-     {
-      "line": 4.5,
-      "fair": 41.4,
-      "bid": 38.4,
-      "ask": 44.4,
-      "odds_yes": 2.25,
-      "odds_no": 1.62
+      "fair": 46.4,
+      "bid": 43.4,
+      "ask": 49.4,
+      "odds_yes": 2.03,
+      "odds_no": 1.77
      }
     ]
    },
@@ -2047,251 +2138,15 @@
      },
      {
       "line": 1.5,
-      "fair": 33.4,
-      "bid": 30.4,
-      "ask": 36.4,
-      "odds_yes": 2.75,
-      "odds_no": 1.44
-     }
-    ]
-   },
-   "expected_games_missed": 6.8
-  },
-  {
-   "id": 1630559,
-   "name": "Austin Reaves",
-   "team": "Los Angeles Lakers",
-   "games_left": 49,
-   "risk_7d": 9.1,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 61.0,
-      "bid": 58.0,
-      "ask": 64.0,
-      "odds_yes": 1.56,
-      "odds_no": 2.38
-     },
-     {
-      "line": 2.5,
-      "fair": 51.8,
-      "bid": 48.8,
-      "ask": 54.8,
-      "odds_yes": 1.83,
-      "odds_no": 1.95
-     },
-     {
-      "line": 3.5,
-      "fair": 45.2,
-      "bid": 42.2,
-      "ask": 48.2,
-      "odds_yes": 2.07,
-      "odds_no": 1.73
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 73.2,
-      "bid": 70.2,
-      "ask": 76.2,
-      "odds_yes": 1.31,
-      "odds_no": 3.36
-     },
-     {
-      "line": 1.5,
-      "fair": 31.9,
-      "bid": 28.9,
-      "ask": 34.9,
-      "odds_yes": 2.87,
+      "fair": 32.0,
+      "bid": 29.0,
+      "ask": 35.0,
+      "odds_yes": 2.86,
       "odds_no": 1.41
      }
     ]
    },
-   "expected_games_missed": 6.6
-  },
-  {
-   "id": 1629627,
-   "name": "Zion Williamson",
-   "team": "New Orleans Pelicans",
-   "games_left": 47,
-   "risk_7d": 9.1,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 58.7,
-      "bid": 55.7,
-      "ask": 61.7,
-      "odds_yes": 1.62,
-      "odds_no": 2.26
-     },
-     {
-      "line": 2.5,
-      "fair": 49.9,
-      "bid": 46.9,
-      "ask": 52.9,
-      "odds_yes": 1.89,
-      "odds_no": 1.88
-     },
-     {
-      "line": 3.5,
-      "fair": 43.1,
-      "bid": 40.1,
-      "ask": 46.1,
-      "odds_yes": 2.17,
-      "odds_no": 1.67
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 71.5,
-      "bid": 68.5,
-      "ask": 74.5,
-      "odds_yes": 1.34,
-      "odds_no": 3.18
-     },
-     {
-      "line": 1.5,
-      "fair": 29.0,
-      "bid": 26.0,
-      "ask": 32.0,
-      "odds_yes": 3.13,
-      "odds_no": 1.35
-     }
-    ]
-   },
-   "expected_games_missed": 6.2
-  },
-  {
-   "id": 1642264,
-   "name": "Stephon Castle",
-   "team": "San Antonio Spurs",
-   "games_left": 47,
-   "risk_7d": 9.0,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 59.1,
-      "bid": 56.1,
-      "ask": 62.1,
-      "odds_yes": 1.61,
-      "odds_no": 2.28
-     },
-     {
-      "line": 2.5,
-      "fair": 50.5,
-      "bid": 47.5,
-      "ask": 53.5,
-      "odds_yes": 1.87,
-      "odds_no": 1.9
-     },
-     {
-      "line": 3.5,
-      "fair": 44.7,
-      "bid": 41.7,
-      "ask": 47.7,
-      "odds_yes": 2.09,
-      "odds_no": 1.72
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 71.4,
-      "bid": 68.4,
-      "ask": 74.4,
-      "odds_yes": 1.34,
-      "odds_no": 3.16
-     },
-     {
-      "line": 1.5,
-      "fair": 29.9,
-      "bid": 26.9,
-      "ask": 32.9,
-      "odds_yes": 3.04,
-      "odds_no": 1.37
-     }
-    ]
-   },
-   "expected_games_missed": 6.4
-  },
-  {
-   "id": 1641764,
-   "name": "Brandin Podziemski",
-   "team": "Golden State Warriors",
-   "games_left": 48,
-   "risk_7d": 8.9,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 60.8,
-      "bid": 57.8,
-      "ask": 63.8,
-      "odds_yes": 1.57,
-      "odds_no": 2.37
-     },
-     {
-      "line": 2.5,
-      "fair": 51.8,
-      "bid": 48.8,
-      "ask": 54.8,
-      "odds_yes": 1.82,
-      "odds_no": 1.95
-     },
-     {
-      "line": 3.5,
-      "fair": 45.1,
-      "bid": 42.1,
-      "ask": 48.1,
-      "odds_yes": 2.08,
-      "odds_no": 1.73
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 73.1,
-      "bid": 70.1,
-      "ask": 76.1,
-      "odds_yes": 1.31,
-      "odds_no": 3.34
-     },
-     {
-      "line": 1.5,
-      "fair": 30.8,
-      "bid": 27.8,
-      "ask": 33.8,
-      "odds_yes": 2.96,
-      "odds_no": 1.39
-     }
-    ]
-   },
-   "expected_games_missed": 6.5
+   "expected_games_missed": 6.7
   },
   {
    "id": 1630202,
@@ -2309,82 +2164,23 @@
       "bid": 56.8,
       "ask": 62.8,
       "odds_yes": 1.59,
-      "odds_no": 2.31
+      "odds_no": 2.32
      },
      {
       "line": 2.5,
-      "fair": 52.0,
-      "bid": 49.0,
-      "ask": 55.0,
-      "odds_yes": 1.82,
-      "odds_no": 1.96
+      "fair": 51.3,
+      "bid": 48.3,
+      "ask": 54.3,
+      "odds_yes": 1.84,
+      "odds_no": 1.93
      },
      {
       "line": 3.5,
-      "fair": 45.9,
-      "bid": 42.9,
-      "ask": 48.9,
-      "odds_yes": 2.04,
-      "odds_no": 1.75
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 72.7,
-      "bid": 69.7,
-      "ask": 75.7,
-      "odds_yes": 1.32,
-      "odds_no": 3.3
-     },
-     {
-      "line": 1.5,
-      "fair": 30.8,
-      "bid": 27.8,
-      "ask": 33.8,
-      "odds_yes": 2.96,
-      "odds_no": 1.38
-     }
-    ]
-   },
-   "expected_games_missed": 6.7
-  },
-  {
-   "id": 1627750,
-   "name": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "games_left": 51,
-   "risk_7d": 8.6,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 60.7,
-      "bid": 57.7,
-      "ask": 63.7,
-      "odds_yes": 1.57,
-      "odds_no": 2.36
-     },
-     {
-      "line": 2.5,
-      "fair": 52.2,
-      "bid": 49.2,
-      "ask": 55.2,
-      "odds_yes": 1.81,
-      "odds_no": 1.97
-     },
-     {
-      "line": 3.5,
-      "fair": 45.9,
-      "bid": 42.9,
-      "ask": 48.9,
-      "odds_yes": 2.04,
-      "odds_no": 1.75
+      "fair": 44.6,
+      "bid": 41.6,
+      "ask": 47.6,
+      "odds_yes": 2.1,
+      "odds_no": 1.71
      }
     ]
    },
@@ -2401,65 +2197,6 @@
      },
      {
       "line": 1.5,
-      "fair": 31.7,
-      "bid": 28.7,
-      "ask": 34.7,
-      "odds_yes": 2.88,
-      "odds_no": 1.4
-     }
-    ]
-   },
-   "expected_games_missed": 6.8
-  },
-  {
-   "id": 1629636,
-   "name": "Darius Garland",
-   "team": "LA Clippers",
-   "games_left": 50,
-   "risk_7d": 8.4,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 59.4,
-      "bid": 56.4,
-      "ask": 62.4,
-      "odds_yes": 1.6,
-      "odds_no": 2.29
-     },
-     {
-      "line": 2.5,
-      "fair": 50.8,
-      "bid": 47.8,
-      "ask": 53.8,
-      "odds_yes": 1.86,
-      "odds_no": 1.91
-     },
-     {
-      "line": 3.5,
-      "fair": 44.4,
-      "bid": 41.4,
-      "ask": 47.4,
-      "odds_yes": 2.11,
-      "odds_no": 1.71
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 71.3,
-      "bid": 68.3,
-      "ask": 74.3,
-      "odds_yes": 1.35,
-      "odds_no": 3.16
-     },
-     {
-      "line": 1.5,
       "fair": 30.3,
       "bid": 27.3,
       "ask": 33.3,
@@ -2468,7 +2205,184 @@
      }
     ]
    },
-   "expected_games_missed": 6.6
+   "expected_games_missed": 6.4
+  },
+  {
+   "id": 1642264,
+   "name": "Stephon Castle",
+   "team": "San Antonio Spurs",
+   "games_left": 46,
+   "risk_7d": 8.8,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 57.2,
+      "bid": 54.2,
+      "ask": 60.2,
+      "odds_yes": 1.66,
+      "odds_no": 2.18
+     },
+     {
+      "line": 2.5,
+      "fair": 49.1,
+      "bid": 46.1,
+      "ask": 52.1,
+      "odds_yes": 1.92,
+      "odds_no": 1.86
+     },
+     {
+      "line": 3.5,
+      "fair": 42.3,
+      "bid": 39.3,
+      "ask": 45.3,
+      "odds_yes": 2.21,
+      "odds_no": 1.65
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 70.1,
+      "bid": 67.1,
+      "ask": 73.1,
+      "odds_yes": 1.37,
+      "odds_no": 3.04
+     },
+     {
+      "line": 1.5,
+      "fair": 27.0,
+      "bid": 24.0,
+      "ask": 30.0,
+      "odds_yes": 3.33,
+      "odds_no": 1.32
+     }
+    ]
+   },
+   "expected_games_missed": 6.0
+  },
+  {
+   "id": 1629008,
+   "name": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
+   "games_left": 46,
+   "risk_7d": 8.5,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 56.5,
+      "bid": 53.5,
+      "ask": 59.5,
+      "odds_yes": 1.68,
+      "odds_no": 2.15
+     },
+     {
+      "line": 2.5,
+      "fair": 48.5,
+      "bid": 45.5,
+      "ask": 51.5,
+      "odds_yes": 1.94,
+      "odds_no": 1.83
+     },
+     {
+      "line": 3.5,
+      "fair": 41.1,
+      "bid": 38.1,
+      "ask": 44.1,
+      "odds_yes": 2.27,
+      "odds_no": 1.61
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 70.0,
+      "bid": 67.0,
+      "ask": 73.0,
+      "odds_yes": 1.37,
+      "odds_no": 3.03
+     },
+     {
+      "line": 1.5,
+      "fair": 26.4,
+      "bid": 23.4,
+      "ask": 29.4,
+      "odds_yes": 3.41,
+      "odds_no": 1.3
+     }
+    ]
+   },
+   "expected_games_missed": 5.9
+  },
+  {
+   "id": 1628973,
+   "name": "Jalen Brunson",
+   "team": "New York Knicks",
+   "games_left": 48,
+   "risk_7d": 8.3,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 57.8,
+      "bid": 54.8,
+      "ask": 60.8,
+      "odds_yes": 1.64,
+      "odds_no": 2.21
+     },
+     {
+      "line": 2.5,
+      "fair": 49.7,
+      "bid": 46.7,
+      "ask": 52.7,
+      "odds_yes": 1.9,
+      "odds_no": 1.87
+     },
+     {
+      "line": 3.5,
+      "fair": 43.3,
+      "bid": 40.3,
+      "ask": 46.3,
+      "odds_yes": 2.16,
+      "odds_no": 1.68
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 69.8,
+      "bid": 66.8,
+      "ask": 72.8,
+      "odds_yes": 1.37,
+      "odds_no": 3.02
+     },
+     {
+      "line": 1.5,
+      "fair": 27.5,
+      "bid": 24.5,
+      "ask": 30.5,
+      "odds_yes": 3.28,
+      "odds_no": 1.32
+     }
+    ]
+   },
+   "expected_games_missed": 6.1
   },
   {
    "id": 1630578,
@@ -2482,27 +2396,27 @@
     "lines": [
      {
       "line": 1.5,
-      "fair": 54.9,
-      "bid": 51.9,
-      "ask": 57.9,
-      "odds_yes": 1.73,
-      "odds_no": 2.08
+      "fair": 55.2,
+      "bid": 52.2,
+      "ask": 58.2,
+      "odds_yes": 1.72,
+      "odds_no": 2.09
      },
      {
       "line": 2.5,
-      "fair": 46.1,
-      "bid": 43.1,
-      "ask": 49.1,
-      "odds_yes": 2.04,
-      "odds_no": 1.76
+      "fair": 47.4,
+      "bid": 44.4,
+      "ask": 50.4,
+      "odds_yes": 1.98,
+      "odds_no": 1.8
      },
      {
       "line": 3.5,
-      "fair": 39.6,
-      "bid": 36.6,
-      "ask": 42.6,
-      "odds_yes": 2.35,
-      "odds_no": 1.58
+      "fair": 41.0,
+      "bid": 38.0,
+      "ask": 44.0,
+      "odds_yes": 2.27,
+      "odds_no": 1.61
      }
     ]
    },
@@ -2511,57 +2425,116 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 67.7,
-      "bid": 64.7,
-      "ask": 70.7,
+      "fair": 68.0,
+      "bid": 65.0,
+      "ask": 71.0,
       "odds_yes": 1.41,
-      "odds_no": 2.83
+      "odds_no": 2.86
      },
      {
       "line": 1.5,
-      "fair": 24.9,
-      "bid": 21.9,
-      "ask": 27.9,
-      "odds_yes": 3.59,
-      "odds_no": 1.28
+      "fair": 25.5,
+      "bid": 22.5,
+      "ask": 28.5,
+      "odds_yes": 3.51,
+      "odds_no": 1.29
      }
     ]
    },
-   "expected_games_missed": 5.8
+   "expected_games_missed": 6.1
   },
   {
-   "id": 1643407,
-   "name": "AJ Dybantsa",
-   "team": "Washington Wizards",
-   "games_left": 48,
-   "risk_7d": 7.6,
+   "id": 1630700,
+   "name": "Dyson Daniels",
+   "team": "Atlanta Hawks",
+   "games_left": 50,
+   "risk_7d": 7.7,
    "injured_7d": null,
    "games_missed": {
-    "main": 1.5,
+    "main": 2.5,
     "lines": [
      {
-      "line": 0.5,
-      "fair": 66.1,
-      "bid": 63.1,
-      "ask": 69.1,
-      "odds_yes": 1.45,
-      "odds_no": 2.71
-     },
-     {
       "line": 1.5,
-      "fair": 53.4,
-      "bid": 50.4,
-      "ask": 56.4,
-      "odds_yes": 1.77,
-      "odds_no": 2.02
+      "fair": 57.1,
+      "bid": 54.1,
+      "ask": 60.1,
+      "odds_yes": 1.66,
+      "odds_no": 2.18
      },
      {
       "line": 2.5,
-      "fair": 44.8,
-      "bid": 41.8,
-      "ask": 47.8,
-      "odds_yes": 2.09,
-      "odds_no": 1.72
+      "fair": 48.6,
+      "bid": 45.6,
+      "ask": 51.6,
+      "odds_yes": 1.94,
+      "odds_no": 1.84
+     },
+     {
+      "line": 3.5,
+      "fair": 42.0,
+      "bid": 39.0,
+      "ask": 45.0,
+      "odds_yes": 2.22,
+      "odds_no": 1.64
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 70.3,
+      "bid": 67.3,
+      "ask": 73.3,
+      "odds_yes": 1.36,
+      "odds_no": 3.06
+     },
+     {
+      "line": 1.5,
+      "fair": 26.3,
+      "bid": 23.3,
+      "ask": 29.3,
+      "odds_yes": 3.41,
+      "odds_no": 1.3
+     }
+    ]
+   },
+   "expected_games_missed": 6.1
+  },
+  {
+   "id": 1627783,
+   "name": "Pascal Siakam",
+   "team": "Indiana Pacers",
+   "games_left": 48,
+   "risk_7d": 7.7,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 54.4,
+      "bid": 51.4,
+      "ask": 57.4,
+      "odds_yes": 1.74,
+      "odds_no": 2.06
+     },
+     {
+      "line": 2.5,
+      "fair": 45.8,
+      "bid": 42.8,
+      "ask": 48.8,
+      "odds_yes": 2.05,
+      "odds_no": 1.75
+     },
+     {
+      "line": 3.5,
+      "fair": 39.3,
+      "bid": 36.3,
+      "ask": 42.3,
+      "odds_yes": 2.37,
+      "odds_no": 1.57
      }
     ]
    },
@@ -2578,65 +2551,6 @@
      },
      {
       "line": 1.5,
-      "fair": 24.6,
-      "bid": 21.6,
-      "ask": 27.6,
-      "odds_yes": 3.62,
-      "odds_no": 1.28
-     }
-    ]
-   },
-   "expected_games_missed": 5.6
-  },
-  {
-   "id": 1630700,
-   "name": "Dyson Daniels",
-   "team": "Atlanta Hawks",
-   "games_left": 51,
-   "risk_7d": 7.4,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 2.5,
-    "lines": [
-     {
-      "line": 1.5,
-      "fair": 55.1,
-      "bid": 52.1,
-      "ask": 58.1,
-      "odds_yes": 1.72,
-      "odds_no": 2.09
-     },
-     {
-      "line": 2.5,
-      "fair": 47.9,
-      "bid": 44.9,
-      "ask": 50.9,
-      "odds_yes": 1.97,
-      "odds_no": 1.81
-     },
-     {
-      "line": 3.5,
-      "fair": 41.9,
-      "bid": 38.9,
-      "ask": 44.9,
-      "odds_yes": 2.23,
-      "odds_no": 1.64
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 68.4,
-      "bid": 65.4,
-      "ask": 71.4,
-      "odds_yes": 1.4,
-      "odds_no": 2.89
-     },
-     {
-      "line": 1.5,
       "fair": 25.2,
       "bid": 22.2,
       "ask": 28.2,
@@ -2645,41 +2559,41 @@
      }
     ]
    },
-   "expected_games_missed": 6.0
+   "expected_games_missed": 5.7
   },
   {
-   "id": 1631099,
-   "name": "Keegan Murray",
-   "team": "Sacramento Kings",
-   "games_left": 51,
-   "risk_7d": 7.3,
+   "id": 1643407,
+   "name": "AJ Dybantsa",
+   "team": "Washington Wizards",
+   "games_left": 48,
+   "risk_7d": 7.6,
    "injured_7d": null,
    "games_missed": {
-    "main": 2.5,
+    "main": 1.5,
     "lines": [
      {
+      "line": 0.5,
+      "fair": 65.8,
+      "bid": 62.8,
+      "ask": 68.8,
+      "odds_yes": 1.45,
+      "odds_no": 2.69
+     },
+     {
       "line": 1.5,
-      "fair": 54.4,
-      "bid": 51.4,
-      "ask": 57.4,
-      "odds_yes": 1.74,
-      "odds_no": 2.06
+      "fair": 53.0,
+      "bid": 50.0,
+      "ask": 56.0,
+      "odds_yes": 1.79,
+      "odds_no": 2.0
      },
      {
       "line": 2.5,
-      "fair": 46.9,
-      "bid": 43.9,
-      "ask": 49.9,
-      "odds_yes": 2.01,
-      "odds_no": 1.78
-     },
-     {
-      "line": 3.5,
-      "fair": 40.3,
-      "bid": 37.3,
-      "ask": 43.3,
-      "odds_yes": 2.31,
-      "odds_no": 1.59
+      "fair": 44.7,
+      "bid": 41.7,
+      "ask": 47.7,
+      "odds_yes": 2.1,
+      "odds_no": 1.72
      }
     ]
    },
@@ -2688,49 +2602,167 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 67.0,
-      "bid": 64.0,
-      "ask": 70.0,
-      "odds_yes": 1.43,
-      "odds_no": 2.78
+      "fair": 66.1,
+      "bid": 63.1,
+      "ask": 69.1,
+      "odds_yes": 1.45,
+      "odds_no": 2.71
      },
      {
       "line": 1.5,
-      "fair": 25.9,
-      "bid": 22.9,
-      "ask": 28.9,
-      "odds_yes": 3.46,
-      "odds_no": 1.3
+      "fair": 24.7,
+      "bid": 21.7,
+      "ask": 27.7,
+      "odds_yes": 3.61,
+      "odds_no": 1.28
+     }
+    ]
+   },
+   "expected_games_missed": 5.5
+  },
+  {
+   "id": 203999,
+   "name": "Nikola Jokic",
+   "team": "Denver Nuggets",
+   "games_left": 50,
+   "risk_7d": 7.5,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 2.5,
+    "lines": [
+     {
+      "line": 1.5,
+      "fair": 54.7,
+      "bid": 51.7,
+      "ask": 57.7,
+      "odds_yes": 1.73,
+      "odds_no": 2.07
+     },
+     {
+      "line": 2.5,
+      "fair": 46.5,
+      "bid": 43.5,
+      "ask": 49.5,
+      "odds_yes": 2.02,
+      "odds_no": 1.77
+     },
+     {
+      "line": 3.5,
+      "fair": 39.6,
+      "bid": 36.6,
+      "ask": 42.6,
+      "odds_yes": 2.35,
+      "odds_no": 1.58
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 67.9,
+      "bid": 64.9,
+      "ask": 70.9,
+      "odds_yes": 1.41,
+      "odds_no": 2.85
+     },
+     {
+      "line": 1.5,
+      "fair": 26.4,
+      "bid": 23.4,
+      "ask": 29.4,
+      "odds_yes": 3.4,
+      "odds_no": 1.31
      }
     ]
    },
    "expected_games_missed": 5.8
   },
   {
-   "id": 203944,
-   "name": "Julius Randle",
-   "team": "Brooklyn Nets",
-   "games_left": 49,
-   "risk_7d": 7.3,
+   "id": 1630183,
+   "name": "Jaden McDaniels",
+   "team": "Minnesota Timberwolves",
+   "games_left": 48,
+   "risk_7d": 7.4,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 65.3,
-      "bid": 62.3,
-      "ask": 68.3,
+      "fair": 65.6,
+      "bid": 62.6,
+      "ask": 68.6,
       "odds_yes": 1.46,
-      "odds_no": 2.65
+      "odds_no": 2.67
      },
      {
       "line": 1.5,
-      "fair": 51.4,
-      "bid": 48.4,
-      "ask": 54.4,
-      "odds_yes": 1.84,
-      "odds_no": 1.94
+      "fair": 53.6,
+      "bid": 50.6,
+      "ask": 56.6,
+      "odds_yes": 1.77,
+      "odds_no": 2.03
+     },
+     {
+      "line": 2.5,
+      "fair": 45.3,
+      "bid": 42.3,
+      "ask": 48.3,
+      "odds_yes": 2.07,
+      "odds_no": 1.73
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 65.8,
+      "bid": 62.8,
+      "ask": 68.8,
+      "odds_yes": 1.45,
+      "odds_no": 2.69
+     },
+     {
+      "line": 1.5,
+      "fair": 23.5,
+      "bid": 20.5,
+      "ask": 26.5,
+      "odds_yes": 3.78,
+      "odds_no": 1.26
+     }
+    ]
+   },
+   "expected_games_missed": 5.6
+  },
+  {
+   "id": 1630178,
+   "name": "Tyrese Maxey",
+   "team": "Philadelphia 76ers",
+   "games_left": 48,
+   "risk_7d": 7.2,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 63.5,
+      "bid": 60.5,
+      "ask": 66.5,
+      "odds_yes": 1.5,
+      "odds_no": 2.53
+     },
+     {
+      "line": 1.5,
+      "fair": 51.1,
+      "bid": 48.1,
+      "ask": 54.1,
+      "odds_yes": 1.85,
+      "odds_no": 1.93
      },
      {
       "line": 2.5,
@@ -2747,82 +2779,23 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 65.4,
-      "bid": 62.4,
-      "ask": 68.4,
-      "odds_yes": 1.46,
-      "odds_no": 2.66
+      "fair": 63.7,
+      "bid": 60.7,
+      "ask": 66.7,
+      "odds_yes": 1.5,
+      "odds_no": 2.54
      },
      {
       "line": 1.5,
-      "fair": 22.9,
-      "bid": 19.9,
-      "ask": 25.9,
-      "odds_yes": 3.86,
-      "odds_no": 1.25
-     }
-    ]
-   },
-   "expected_games_missed": 5.4
-  },
-  {
-   "id": 1630178,
-   "name": "Tyrese Maxey",
-   "team": "Philadelphia 76ers",
-   "games_left": 48,
-   "risk_7d": 7.2,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 63.1,
-      "bid": 60.1,
-      "ask": 66.1,
-      "odds_yes": 1.51,
-      "odds_no": 2.51
-     },
-     {
-      "line": 1.5,
-      "fair": 50.8,
-      "bid": 47.8,
-      "ask": 53.8,
-      "odds_yes": 1.86,
-      "odds_no": 1.92
-     },
-     {
-      "line": 2.5,
-      "fair": 43.5,
-      "bid": 40.5,
-      "ask": 46.5,
-      "odds_yes": 2.15,
-      "odds_no": 1.68
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 63.3,
-      "bid": 60.3,
-      "ask": 66.3,
-      "odds_yes": 1.51,
-      "odds_no": 2.52
-     },
-     {
-      "line": 1.5,
-      "fair": 22.2,
-      "bid": 19.2,
-      "ask": 25.2,
-      "odds_yes": 3.97,
+      "fair": 22.5,
+      "bid": 19.5,
+      "ask": 25.5,
+      "odds_yes": 3.92,
       "odds_no": 1.24
      }
     ]
    },
-   "expected_games_missed": 5.2
+   "expected_games_missed": 5.4
   },
   {
    "id": 1631095,
@@ -2836,137 +2809,19 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 64.0,
-      "bid": 61.0,
-      "ask": 67.0,
-      "odds_yes": 1.49,
-      "odds_no": 2.57
-     },
-     {
-      "line": 1.5,
-      "fair": 51.2,
-      "bid": 48.2,
-      "ask": 54.2,
-      "odds_yes": 1.84,
-      "odds_no": 1.93
-     },
-     {
-      "line": 2.5,
-      "fair": 42.7,
-      "bid": 39.7,
-      "ask": 45.7,
-      "odds_yes": 2.19,
-      "odds_no": 1.66
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 64.2,
-      "bid": 61.2,
-      "ask": 67.2,
-      "odds_yes": 1.49,
-      "odds_no": 2.58
-     },
-     {
-      "line": 1.5,
-      "fair": 22.4,
-      "bid": 19.4,
-      "ask": 25.4,
-      "odds_yes": 3.94,
-      "odds_no": 1.24
-     }
-    ]
-   },
-   "expected_games_missed": 5.4
-  },
-  {
-   "id": 1627783,
-   "name": "Pascal Siakam",
-   "team": "Indiana Pacers",
-   "games_left": 49,
-   "risk_7d": 7.0,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 63.3,
-      "bid": 60.3,
-      "ask": 66.3,
-      "odds_yes": 1.51,
-      "odds_no": 2.52
-     },
-     {
-      "line": 1.5,
-      "fair": 50.8,
-      "bid": 47.8,
-      "ask": 53.8,
-      "odds_yes": 1.86,
-      "odds_no": 1.92
-     },
-     {
-      "line": 2.5,
-      "fair": 42.7,
-      "bid": 39.7,
-      "ask": 45.7,
-      "odds_yes": 2.19,
-      "odds_no": 1.66
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 63.5,
-      "bid": 60.5,
-      "ask": 66.5,
-      "odds_yes": 1.5,
-      "odds_no": 2.53
-     },
-     {
-      "line": 1.5,
-      "fair": 22.0,
-      "bid": 19.0,
-      "ask": 25.0,
-      "odds_yes": 4.0,
-      "odds_no": 1.23
-     }
-    ]
-   },
-   "expected_games_missed": 5.3
-  },
-  {
-   "id": 1630558,
-   "name": "Davion Mitchell",
-   "team": "Miami Heat",
-   "games_left": 49,
-   "risk_7d": 6.9,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
       "fair": 62.9,
       "bid": 59.9,
       "ask": 65.9,
       "odds_yes": 1.52,
-      "odds_no": 2.49
+      "odds_no": 2.5
      },
      {
       "line": 1.5,
-      "fair": 49.9,
-      "bid": 46.9,
-      "ask": 52.9,
-      "odds_yes": 1.89,
-      "odds_no": 1.88
+      "fair": 50.1,
+      "bid": 47.1,
+      "ask": 53.1,
+      "odds_yes": 1.88,
+      "odds_no": 1.89
      },
      {
       "line": 2.5,
@@ -2991,10 +2846,10 @@
      },
      {
       "line": 1.5,
-      "fair": 22.1,
-      "bid": 19.1,
-      "ask": 25.1,
-      "odds_yes": 3.98,
+      "fair": 22.2,
+      "bid": 19.2,
+      "ask": 25.2,
+      "odds_yes": 3.97,
       "odds_no": 1.24
      }
     ]
@@ -3002,38 +2857,38 @@
    "expected_games_missed": 5.3
   },
   {
-   "id": 1630183,
-   "name": "Jaden McDaniels",
-   "team": "Minnesota Timberwolves",
-   "games_left": 49,
-   "risk_7d": 6.6,
+   "id": 203944,
+   "name": "Julius Randle",
+   "team": "Brooklyn Nets",
+   "games_left": 48,
+   "risk_7d": 7.1,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 61.4,
-      "bid": 58.4,
-      "ask": 64.4,
-      "odds_yes": 1.55,
-      "odds_no": 2.4
+      "fair": 62.7,
+      "bid": 59.7,
+      "ask": 65.7,
+      "odds_yes": 1.52,
+      "odds_no": 2.48
      },
      {
       "line": 1.5,
-      "fair": 48.1,
-      "bid": 45.1,
-      "ask": 51.1,
-      "odds_yes": 1.96,
-      "odds_no": 1.82
+      "fair": 50.2,
+      "bid": 47.2,
+      "ask": 53.2,
+      "odds_yes": 1.88,
+      "odds_no": 1.89
      },
      {
       "line": 2.5,
-      "fair": 40.6,
-      "bid": 37.6,
-      "ask": 43.6,
-      "odds_yes": 2.29,
-      "odds_no": 1.6
+      "fair": 41.9,
+      "bid": 38.9,
+      "ask": 44.9,
+      "odds_yes": 2.23,
+      "odds_no": 1.64
      }
     ]
    },
@@ -3042,23 +2897,200 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 61.6,
-      "bid": 58.6,
-      "ask": 64.6,
-      "odds_yes": 1.55,
-      "odds_no": 2.42
+      "fair": 62.9,
+      "bid": 59.9,
+      "ask": 65.9,
+      "odds_yes": 1.52,
+      "odds_no": 2.5
      },
      {
       "line": 1.5,
-      "fair": 20.0,
-      "bid": 17.0,
-      "ask": 23.0,
-      "odds_yes": 4.34,
+      "fair": 21.4,
+      "bid": 18.4,
+      "ask": 24.4,
+      "odds_yes": 4.09,
+      "odds_no": 1.23
+     }
+    ]
+   },
+   "expected_games_missed": 5.0
+  },
+  {
+   "id": 1630558,
+   "name": "Davion Mitchell",
+   "team": "Miami Heat",
+   "games_left": 48,
+   "risk_7d": 7.1,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.2,
+      "bid": 59.2,
+      "ask": 65.2,
+      "odds_yes": 1.53,
+      "odds_no": 2.45
+     },
+     {
+      "line": 1.5,
+      "fair": 49.7,
+      "bid": 46.7,
+      "ask": 52.7,
+      "odds_yes": 1.9,
+      "odds_no": 1.88
+     },
+     {
+      "line": 2.5,
+      "fair": 41.5,
+      "bid": 38.5,
+      "ask": 44.5,
+      "odds_yes": 2.25,
+      "odds_no": 1.63
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.4,
+      "bid": 59.4,
+      "ask": 65.4,
+      "odds_yes": 1.53,
+      "odds_no": 2.46
+     },
+     {
+      "line": 1.5,
+      "fair": 20.8,
+      "bid": 17.8,
+      "ask": 23.8,
+      "odds_yes": 4.2,
+      "odds_no": 1.22
+     }
+    ]
+   },
+   "expected_games_missed": 5.1
+  },
+  {
+   "id": 203497,
+   "name": "Rudy Gobert",
+   "team": "Minnesota Timberwolves",
+   "games_left": 48,
+   "risk_7d": 6.8,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.2,
+      "bid": 59.2,
+      "ask": 65.2,
+      "odds_yes": 1.53,
+      "odds_no": 2.45
+     },
+     {
+      "line": 1.5,
+      "fair": 49.1,
+      "bid": 46.1,
+      "ask": 52.1,
+      "odds_yes": 1.92,
+      "odds_no": 1.85
+     },
+     {
+      "line": 2.5,
+      "fair": 41.2,
+      "bid": 38.2,
+      "ask": 44.2,
+      "odds_yes": 2.26,
+      "odds_no": 1.62
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.4,
+      "bid": 59.4,
+      "ask": 65.4,
+      "odds_yes": 1.53,
+      "odds_no": 2.46
+     },
+     {
+      "line": 1.5,
+      "fair": 20.1,
+      "bid": 17.1,
+      "ask": 23.1,
+      "odds_yes": 4.33,
       "odds_no": 1.21
      }
     ]
    },
    "expected_games_missed": 5.0
+  },
+  {
+   "id": 1629636,
+   "name": "Darius Garland",
+   "team": "LA Clippers",
+   "games_left": 49,
+   "risk_7d": 6.7,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 1.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.3,
+      "bid": 59.3,
+      "ask": 65.3,
+      "odds_yes": 1.53,
+      "odds_no": 2.46
+     },
+     {
+      "line": 1.5,
+      "fair": 49.3,
+      "bid": 46.3,
+      "ask": 52.3,
+      "odds_yes": 1.91,
+      "odds_no": 1.86
+     },
+     {
+      "line": 2.5,
+      "fair": 42.1,
+      "bid": 39.1,
+      "ask": 45.1,
+      "odds_yes": 2.22,
+      "odds_no": 1.64
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 62.4,
+      "bid": 59.4,
+      "ask": 65.4,
+      "odds_yes": 1.53,
+      "odds_no": 2.46
+     },
+     {
+      "line": 1.5,
+      "fair": 21.4,
+      "bid": 18.4,
+      "ask": 24.4,
+      "odds_yes": 4.1,
+      "odds_no": 1.23
+     }
+    ]
+   },
+   "expected_games_missed": 5.2
   },
   {
    "id": 1642845,
@@ -3080,46 +3112,24 @@
      },
      {
       "line": 1.5,
-      "fair": 48.7,
-      "bid": 45.7,
-      "ask": 51.7,
+      "fair": 48.5,
+      "bid": 45.5,
+      "ask": 51.5,
       "odds_yes": 1.94,
       "odds_no": 1.84
      },
      {
       "line": 2.5,
-      "fair": 40.4,
-      "bid": 37.4,
-      "ask": 43.4,
-      "odds_yes": 2.3,
-      "odds_no": 1.6
+      "fair": 39.8,
+      "bid": 36.8,
+      "ask": 42.8,
+      "odds_yes": 2.34,
+      "odds_no": 1.58
      }
     ]
    },
    "new_injuries": {
     "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 61.3,
-      "bid": 58.3,
-      "ask": 64.3,
-      "odds_yes": 1.55,
-      "odds_no": 2.4
-     }
-    ]
-   },
-   "expected_games_missed": 5.0
-  },
-  {
-   "id": 203999,
-   "name": "Nikola Jokic",
-   "team": "Denver Nuggets",
-   "games_left": 51,
-   "risk_7d": 6.5,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
     "lines": [
      {
       "line": 0.5,
@@ -3131,77 +3141,48 @@
      },
      {
       "line": 1.5,
-      "fair": 49.2,
-      "bid": 46.2,
-      "ask": 52.2,
-      "odds_yes": 1.91,
-      "odds_no": 1.86
-     },
-     {
-      "line": 2.5,
-      "fair": 41.1,
-      "bid": 38.1,
-      "ask": 44.1,
-      "odds_yes": 2.27,
-      "odds_no": 1.61
+      "fair": 20.1,
+      "bid": 17.1,
+      "ask": 23.1,
+      "odds_yes": 4.32,
+      "odds_no": 1.21
      }
     ]
    },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 61.6,
-      "bid": 58.6,
-      "ask": 64.6,
-      "odds_yes": 1.55,
-      "odds_no": 2.41
-     },
-     {
-      "line": 1.5,
-      "fair": 20.8,
-      "bid": 17.8,
-      "ask": 23.8,
-      "odds_yes": 4.2,
-      "odds_no": 1.22
-     }
-    ]
-   },
-   "expected_games_missed": 5.1
+   "expected_games_missed": 4.9
   },
   {
-   "id": 1626157,
-   "name": "Karl-Anthony Towns",
-   "team": "New York Knicks",
+   "id": 201935,
+   "name": "James Harden",
+   "team": "Cleveland Cavaliers",
    "games_left": 49,
-   "risk_7d": 6.5,
+   "risk_7d": 6.6,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.6,
-      "bid": 57.6,
-      "ask": 63.6,
-      "odds_yes": 1.57,
-      "odds_no": 2.36
+      "fair": 61.9,
+      "bid": 58.9,
+      "ask": 64.9,
+      "odds_yes": 1.54,
+      "odds_no": 2.43
      },
      {
       "line": 1.5,
-      "fair": 48.0,
-      "bid": 45.0,
-      "ask": 51.0,
-      "odds_yes": 1.96,
-      "odds_no": 1.82
+      "fair": 49.2,
+      "bid": 46.2,
+      "ask": 52.2,
+      "odds_yes": 1.92,
+      "odds_no": 1.86
      },
      {
       "line": 2.5,
-      "fair": 40.2,
-      "bid": 37.2,
-      "ask": 43.2,
-      "odds_yes": 2.31,
+      "fair": 40.1,
+      "bid": 37.1,
+      "ask": 43.1,
+      "odds_yes": 2.32,
       "odds_no": 1.59
      }
     ]
@@ -3211,49 +3192,57 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.8,
-      "bid": 57.8,
-      "ask": 63.8,
-      "odds_yes": 1.57,
-      "odds_no": 2.37
+      "fair": 62.1,
+      "bid": 59.1,
+      "ask": 65.1,
+      "odds_yes": 1.54,
+      "odds_no": 2.44
+     },
+     {
+      "line": 1.5,
+      "fair": 21.4,
+      "bid": 18.4,
+      "ask": 24.4,
+      "odds_yes": 4.1,
+      "odds_no": 1.23
      }
     ]
    },
    "expected_games_missed": 5.0
   },
   {
-   "id": 1641708,
-   "name": "Amen Thompson",
-   "team": "Houston Rockets",
-   "games_left": 49,
-   "risk_7d": 6.5,
+   "id": 1630180,
+   "name": "Saddiq Bey",
+   "team": "New Orleans Pelicans",
+   "games_left": 46,
+   "risk_7d": 6.6,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.6,
-      "bid": 57.6,
-      "ask": 63.6,
-      "odds_yes": 1.57,
-      "odds_no": 2.36
+      "fair": 58.5,
+      "bid": 55.5,
+      "ask": 61.5,
+      "odds_yes": 1.63,
+      "odds_no": 2.25
      },
      {
       "line": 1.5,
-      "fair": 47.9,
-      "bid": 44.9,
-      "ask": 50.9,
-      "odds_yes": 1.97,
-      "odds_no": 1.81
+      "fair": 45.4,
+      "bid": 42.4,
+      "ask": 48.4,
+      "odds_yes": 2.07,
+      "odds_no": 1.74
      },
      {
       "line": 2.5,
-      "fair": 39.7,
-      "bid": 36.7,
-      "ask": 42.7,
-      "odds_yes": 2.34,
-      "odds_no": 1.58
+      "fair": 37.7,
+      "bid": 34.7,
+      "ask": 40.7,
+      "odds_yes": 2.45,
+      "odds_no": 1.53
      }
     ]
    },
@@ -3262,73 +3251,22 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.8,
-      "bid": 57.8,
-      "ask": 63.8,
-      "odds_yes": 1.57,
-      "odds_no": 2.37
+      "fair": 58.7,
+      "bid": 55.7,
+      "ask": 61.7,
+      "odds_yes": 1.62,
+      "odds_no": 2.26
      }
     ]
    },
-   "expected_games_missed": 4.8
+   "expected_games_missed": 4.5
   },
   {
    "id": 1628389,
    "name": "Bam Adebayo",
    "team": "Miami Heat",
-   "games_left": 49,
-   "risk_7d": 6.4,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 59.7,
-      "bid": 56.7,
-      "ask": 62.7,
-      "odds_yes": 1.59,
-      "odds_no": 2.31
-     },
-     {
-      "line": 1.5,
-      "fair": 47.0,
-      "bid": 44.0,
-      "ask": 50.0,
-      "odds_yes": 2.0,
-      "odds_no": 1.79
-     },
-     {
-      "line": 2.5,
-      "fair": 39.4,
-      "bid": 36.4,
-      "ask": 42.4,
-      "odds_yes": 2.36,
-      "odds_no": 1.57
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 59.9,
-      "bid": 56.9,
-      "ask": 62.9,
-      "odds_yes": 1.59,
-      "odds_no": 2.32
-     }
-    ]
-   },
-   "expected_games_missed": 4.7
-  },
-  {
-   "id": 201935,
-   "name": "James Harden",
-   "team": "Cleveland Cavaliers",
-   "games_left": 50,
-   "risk_7d": 6.2,
+   "games_left": 48,
+   "risk_7d": 6.6,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
@@ -3339,14 +3277,14 @@
       "bid": 56.6,
       "ask": 62.6,
       "odds_yes": 1.6,
-      "odds_no": 2.31
+      "odds_no": 2.3
      },
      {
       "line": 1.5,
-      "fair": 47.3,
-      "bid": 44.3,
-      "ask": 50.3,
-      "odds_yes": 1.99,
+      "fair": 47.0,
+      "bid": 44.0,
+      "ask": 50.0,
+      "odds_yes": 2.0,
       "odds_no": 1.79
      },
      {
@@ -3364,49 +3302,49 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 59.7,
-      "bid": 56.7,
-      "ask": 62.7,
+      "fair": 59.9,
+      "bid": 56.9,
+      "ask": 62.9,
       "odds_yes": 1.59,
-      "odds_no": 2.31
+      "odds_no": 2.32
      }
     ]
    },
    "expected_games_missed": 4.8
   },
   {
-   "id": 203497,
-   "name": "Rudy Gobert",
-   "team": "Minnesota Timberwolves",
+   "id": 1641708,
+   "name": "Amen Thompson",
+   "team": "Houston Rockets",
    "games_left": 49,
-   "risk_7d": 6.2,
+   "risk_7d": 6.5,
    "injured_7d": null,
    "games_missed": {
     "main": 1.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 58.8,
-      "bid": 55.8,
-      "ask": 61.8,
-      "odds_yes": 1.62,
-      "odds_no": 2.26
+      "fair": 61.4,
+      "bid": 58.4,
+      "ask": 64.4,
+      "odds_yes": 1.55,
+      "odds_no": 2.4
      },
      {
       "line": 1.5,
-      "fair": 45.6,
-      "bid": 42.6,
-      "ask": 48.6,
-      "odds_yes": 2.06,
-      "odds_no": 1.74
+      "fair": 48.9,
+      "bid": 45.9,
+      "ask": 51.9,
+      "odds_yes": 1.93,
+      "odds_no": 1.85
      },
      {
       "line": 2.5,
-      "fair": 38.1,
-      "bid": 35.1,
-      "ask": 41.1,
-      "odds_yes": 2.43,
-      "odds_no": 1.54
+      "fair": 41.0,
+      "bid": 38.0,
+      "ask": 44.0,
+      "odds_yes": 2.27,
+      "odds_no": 1.61
      }
     ]
    },
@@ -3415,15 +3353,23 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 58.9,
-      "bid": 55.9,
-      "ask": 61.9,
-      "odds_yes": 1.62,
-      "odds_no": 2.27
+      "fair": 61.5,
+      "bid": 58.5,
+      "ask": 64.5,
+      "odds_yes": 1.55,
+      "odds_no": 2.41
+     },
+     {
+      "line": 1.5,
+      "fair": 20.7,
+      "bid": 17.7,
+      "ask": 23.7,
+      "odds_yes": 4.22,
+      "odds_no": 1.22
      }
     ]
    },
-   "expected_games_missed": 4.7
+   "expected_games_missed": 4.9
   },
   {
    "id": 1641739,
@@ -3437,27 +3383,27 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 57.5,
-      "bid": 54.5,
-      "ask": 60.5,
-      "odds_yes": 1.65,
-      "odds_no": 2.2
+      "fair": 58.2,
+      "bid": 55.2,
+      "ask": 61.2,
+      "odds_yes": 1.63,
+      "odds_no": 2.23
      },
      {
       "line": 1.5,
-      "fair": 44.9,
-      "bid": 41.9,
-      "ask": 47.9,
-      "odds_yes": 2.09,
-      "odds_no": 1.72
+      "fair": 44.3,
+      "bid": 41.3,
+      "ask": 47.3,
+      "odds_yes": 2.12,
+      "odds_no": 1.7
      },
      {
       "line": 2.5,
-      "fair": 37.2,
-      "bid": 34.2,
-      "ask": 40.2,
-      "odds_yes": 2.49,
-      "odds_no": 1.52
+      "fair": 36.5,
+      "bid": 33.5,
+      "ask": 39.5,
+      "odds_yes": 2.53,
+      "odds_no": 1.5
      }
     ]
    },
@@ -3466,21 +3412,21 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 57.7,
-      "bid": 54.7,
-      "ask": 60.7,
-      "odds_yes": 1.65,
-      "odds_no": 2.21
+      "fair": 58.5,
+      "bid": 55.5,
+      "ask": 61.5,
+      "odds_yes": 1.63,
+      "odds_no": 2.25
      }
     ]
    },
-   "expected_games_missed": 4.5
+   "expected_games_missed": 4.4
   },
   {
    "id": 1629638,
    "name": "Nickeil Alexander-Walker",
    "team": "Atlanta Hawks",
-   "games_left": 51,
+   "games_left": 50,
    "risk_7d": 6.0,
    "injured_7d": null,
    "games_missed": {
@@ -3488,27 +3434,27 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.2,
-      "bid": 57.2,
-      "ask": 63.2,
-      "odds_yes": 1.58,
-      "odds_no": 2.34
+      "fair": 59.1,
+      "bid": 56.1,
+      "ask": 62.1,
+      "odds_yes": 1.61,
+      "odds_no": 2.28
      },
      {
       "line": 1.5,
-      "fair": 47.8,
-      "bid": 44.8,
-      "ask": 50.8,
-      "odds_yes": 1.97,
-      "odds_no": 1.81
+      "fair": 45.7,
+      "bid": 42.7,
+      "ask": 48.7,
+      "odds_yes": 2.05,
+      "odds_no": 1.74
      },
      {
       "line": 2.5,
-      "fair": 40.3,
-      "bid": 37.3,
-      "ask": 43.3,
-      "odds_yes": 2.31,
-      "odds_no": 1.59
+      "fair": 38.0,
+      "bid": 35.0,
+      "ask": 41.0,
+      "odds_yes": 2.44,
+      "odds_no": 1.54
      }
     ]
    },
@@ -3517,62 +3463,11 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 60.3,
-      "bid": 57.3,
-      "ask": 63.3,
-      "odds_yes": 1.58,
-      "odds_no": 2.34
-     }
-    ]
-   },
-   "expected_games_missed": 4.9
-  },
-  {
-   "id": 1642846,
-   "name": "Ace Bailey",
-   "team": "Utah Jazz",
-   "games_left": 48,
-   "risk_7d": 6.0,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 1.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 57.2,
-      "bid": 54.2,
-      "ask": 60.2,
-      "odds_yes": 1.66,
-      "odds_no": 2.18
-     },
-     {
-      "line": 1.5,
-      "fair": 44.5,
-      "bid": 41.5,
-      "ask": 47.5,
-      "odds_yes": 2.11,
-      "odds_no": 1.71
-     },
-     {
-      "line": 2.5,
-      "fair": 36.6,
-      "bid": 33.6,
-      "ask": 39.6,
-      "odds_yes": 2.53,
-      "odds_no": 1.51
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 57.5,
-      "bid": 54.5,
-      "ask": 60.5,
-      "odds_yes": 1.65,
-      "odds_no": 2.2
+      "fair": 59.2,
+      "bid": 56.2,
+      "ask": 62.2,
+      "odds_yes": 1.61,
+      "odds_no": 2.28
      }
     ]
    },
@@ -3590,19 +3485,19 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 55.5,
-      "bid": 52.5,
-      "ask": 58.5,
-      "odds_yes": 1.71,
-      "odds_no": 2.11
+      "fair": 55.0,
+      "bid": 52.0,
+      "ask": 58.0,
+      "odds_yes": 1.72,
+      "odds_no": 2.08
      },
      {
       "line": 1.5,
-      "fair": 42.6,
-      "bid": 39.6,
-      "ask": 45.6,
-      "odds_yes": 2.19,
-      "odds_no": 1.66
+      "fair": 43.0,
+      "bid": 40.0,
+      "ask": 46.0,
+      "odds_yes": 2.17,
+      "odds_no": 1.67
      }
     ]
    },
@@ -3611,11 +3506,54 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 55.6,
-      "bid": 52.6,
-      "ask": 58.6,
-      "odds_yes": 1.71,
-      "odds_no": 2.11
+      "fair": 55.2,
+      "bid": 52.2,
+      "ask": 58.2,
+      "odds_yes": 1.72,
+      "odds_no": 2.09
+     }
+    ]
+   },
+   "expected_games_missed": 4.4
+  },
+  {
+   "id": 1626157,
+   "name": "Karl-Anthony Towns",
+   "team": "New York Knicks",
+   "games_left": 48,
+   "risk_7d": 5.7,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 54.3,
+      "bid": 51.3,
+      "ask": 57.3,
+      "odds_yes": 1.74,
+      "odds_no": 2.05
+     },
+     {
+      "line": 1.5,
+      "fair": 41.9,
+      "bid": 38.9,
+      "ask": 44.9,
+      "odds_yes": 2.23,
+      "odds_no": 1.64
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 54.5,
+      "bid": 51.5,
+      "ask": 57.5,
+      "odds_yes": 1.74,
+      "odds_no": 2.06
      }
     ]
    },
@@ -3625,111 +3563,111 @@
    "id": 1643411,
    "name": "Darius Acuff Jr.",
    "team": "Sacramento Kings",
-   "games_left": 51,
-   "risk_7d": 5.6,
+   "games_left": 50,
+   "risk_7d": 5.3,
    "injured_7d": null,
    "games_missed": {
     "main": 0.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 56.2,
-      "bid": 53.2,
-      "ask": 59.2,
-      "odds_yes": 1.69,
-      "odds_no": 2.13
-     },
-     {
-      "line": 1.5,
-      "fair": 43.3,
-      "bid": 40.3,
-      "ask": 46.3,
-      "odds_yes": 2.16,
-      "odds_no": 1.68
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 56.4,
-      "bid": 53.4,
-      "ask": 59.4,
-      "odds_yes": 1.68,
-      "odds_no": 2.15
-     }
-    ]
-   },
-   "expected_games_missed": 4.2
-  },
-  {
-   "id": 1643408,
-   "name": "Darryn Peterson",
-   "team": "Utah Jazz",
-   "games_left": 48,
-   "risk_7d": 5.4,
-   "injured_7d": null,
-   "games_missed": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 53.2,
-      "bid": 50.2,
-      "ask": 56.2,
-      "odds_yes": 1.78,
-      "odds_no": 2.01
-     },
-     {
-      "line": 1.5,
-      "fair": 41.1,
-      "bid": 38.1,
-      "ask": 44.1,
-      "odds_yes": 2.27,
-      "odds_no": 1.61
-     }
-    ]
-   },
-   "new_injuries": {
-    "main": 0.5,
-    "lines": [
-     {
-      "line": 0.5,
-      "fair": 53.3,
-      "bid": 50.3,
-      "ask": 56.3,
+      "fair": 53.6,
+      "bid": 50.6,
+      "ask": 56.6,
       "odds_yes": 1.77,
-      "odds_no": 2.01
+      "odds_no": 2.02
+     },
+     {
+      "line": 1.5,
+      "fair": 41.3,
+      "bid": 38.3,
+      "ask": 44.3,
+      "odds_yes": 2.26,
+      "odds_no": 1.62
      }
     ]
    },
-   "expected_games_missed": 4.1
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 53.7,
+      "bid": 50.7,
+      "ask": 56.7,
+      "odds_yes": 1.76,
+      "odds_no": 2.03
+     }
+    ]
+   },
+   "expected_games_missed": 4.3
   },
   {
-   "id": 1628969,
-   "name": "Mikal Bridges",
-   "team": "New York Knicks",
-   "games_left": 49,
-   "risk_7d": 4.2,
+   "id": 1631128,
+   "name": "Christian Braun",
+   "team": "Denver Nuggets",
+   "games_left": 50,
+   "risk_7d": 5.0,
    "injured_7d": null,
    "games_missed": {
     "main": 0.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 45.9,
-      "bid": 42.9,
-      "ask": 48.9,
-      "odds_yes": 2.04,
-      "odds_no": 1.75
+      "fair": 52.4,
+      "bid": 49.4,
+      "ask": 55.4,
+      "odds_yes": 1.8,
+      "odds_no": 1.98
      },
      {
       "line": 1.5,
-      "fair": 34.4,
-      "bid": 31.4,
-      "ask": 37.4,
+      "fair": 40.4,
+      "bid": 37.4,
+      "ask": 43.4,
+      "odds_yes": 2.31,
+      "odds_no": 1.6
+     }
+    ]
+   },
+   "new_injuries": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 52.7,
+      "bid": 49.7,
+      "ask": 55.7,
+      "odds_yes": 1.8,
+      "odds_no": 1.99
+     }
+    ]
+   },
+   "expected_games_missed": 4.0
+  },
+  {
+   "id": 1631099,
+   "name": "Keegan Murray",
+   "team": "Sacramento Kings",
+   "games_left": 50,
+   "risk_7d": 4.4,
+   "injured_7d": null,
+   "games_missed": {
+    "main": 0.5,
+    "lines": [
+     {
+      "line": 0.5,
+      "fair": 46.7,
+      "bid": 43.7,
+      "ask": 49.7,
+      "odds_yes": 2.01,
+      "odds_no": 1.78
+     },
+     {
+      "line": 1.5,
+      "fair": 34.5,
+      "bid": 31.5,
+      "ask": 37.5,
       "odds_yes": 2.67,
       "odds_no": 1.46
      }
@@ -3740,41 +3678,41 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 46.1,
-      "bid": 43.1,
-      "ask": 49.1,
-      "odds_yes": 2.04,
-      "odds_no": 1.76
+      "fair": 47.0,
+      "bid": 44.0,
+      "ask": 50.0,
+      "odds_yes": 2.0,
+      "odds_no": 1.79
      }
     ]
    },
-   "expected_games_missed": 3.4
+   "expected_games_missed": 3.3
   },
   {
-   "id": 1631128,
-   "name": "Christian Braun",
-   "team": "Denver Nuggets",
-   "games_left": 51,
-   "risk_7d": 3.9,
+   "id": 1628969,
+   "name": "Mikal Bridges",
+   "team": "New York Knicks",
+   "games_left": 48,
+   "risk_7d": 3.5,
    "injured_7d": null,
    "games_missed": {
     "main": 0.5,
     "lines": [
      {
       "line": 0.5,
-      "fair": 43.5,
-      "bid": 40.5,
-      "ask": 46.5,
-      "odds_yes": 2.15,
-      "odds_no": 1.68
+      "fair": 38.8,
+      "bid": 35.8,
+      "ask": 41.8,
+      "odds_yes": 2.39,
+      "odds_no": 1.56
      },
      {
       "line": 1.5,
-      "fair": 31.9,
-      "bid": 28.9,
-      "ask": 34.9,
-      "odds_yes": 2.87,
-      "odds_no": 1.41
+      "fair": 29.2,
+      "bid": 26.2,
+      "ask": 32.2,
+      "odds_yes": 3.11,
+      "odds_no": 1.35
      }
     ]
    },
@@ -3783,15 +3721,15 @@
     "lines": [
      {
       "line": 0.5,
-      "fair": 43.7,
-      "bid": 40.7,
-      "ask": 46.7,
-      "odds_yes": 2.14,
-      "odds_no": 1.69
+      "fair": 39.0,
+      "bid": 36.0,
+      "ask": 42.0,
+      "odds_yes": 2.38,
+      "odds_no": 1.56
      }
     ]
    },
-   "expected_games_missed": 3.1
+   "expected_games_missed": 2.6
   }
  ]
 }
